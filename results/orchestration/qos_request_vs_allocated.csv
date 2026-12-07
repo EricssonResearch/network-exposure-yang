@@ -1,0 +1,11 @@
+flow,demand_mbps,required_mbps,allocated_before_mbps,status_before,five_qi,requested_gbr_mbps_incl_overhead,enforced_rate_mbps,allocated_after_mbps,status_after,gbr_after_mbps
+pano-1-video,30.0,30.0,15.0,violated,2,35,35.0,30.0,satisfied,30.0
+pano-2-video,30.0,30.0,15.0,violated,2,35,35.0,30.0,satisfied,30.0
+camera-1-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-2-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-3-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-4-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-5-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-6-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-7-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,
+camera-8-video,20.0,10.0,15.0,degraded,,,,11.25,degraded,

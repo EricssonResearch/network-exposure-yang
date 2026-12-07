@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id><ncl:controller><ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>cell-ops-app</ncl:source-node>
+          <ncl:source-tp>cell-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>tsn-bridge-1</ncl:dest-node>
+          <ncl:dest-tp>tsn-bridge-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:feedback><ncl:link-id>f2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>tsn-bridge-1</ncl:source-node>
+          <ncl:source-tp>tsn-bridge-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>cell-ops-app</ncl:dest-node>
+          <ncl:dest-tp>cell-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback></ncl:network-control-loops><network><network-id>device-layer</network-id><network-types><dl:device-layer-topology/></network-types><node>
+      <node-id>tsn-switch-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>tsn-switch-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-switch-1-eth-1</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-switch-1-eth-2</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-switch-1-eth-3</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology/></network-types><supporting-network><network-ref>device-layer</network-ref></supporting-network><node>
+      <node-id>tsn-bridge-1</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>tsn-switch-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>tsn-bridge-interface</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-bridge-port-1-interface</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-bridge-port-2-interface</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tsn-bridge-port-3-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>application-layer</network-id><network-types><al:application-layer-topology/></network-types><supporting-network><network-ref>network-layer</network-ref></supporting-network><node>
+      <node-id>cell-ops-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>tsn-bridge-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>cell-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network></networks>

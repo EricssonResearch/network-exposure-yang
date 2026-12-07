@@ -1,0 +1,59 @@
+module usb3-port {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:usb3-port";
+  prefix usb3;
+
+  import usb-port {
+    prefix usb;
+  }
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import device-layer {
+    prefix dl;
+  }
+
+  organization
+    "HSN-Lab & Ericsson Research Hungary";
+  contact
+    "Editor:     Marcell Balogh
+     <mailto:balogh.marcell@edu.bme.hu>";
+  description
+    "This module augments the generic USB port with USB3.0-specific parameters.";
+
+  revision 2024-09-09 {
+    description
+      "Initial revision.";
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    when "usb:version = 'usb3.0' or usb:version = 'usb3.1' or usb:version = 'usb3.2'";
+    description
+      "USB3.0-specific attributes";
+    leaf max-current {
+      type uint16;
+      units "mA";
+      default "900";
+      description
+        "Maximum current for USB3.0 port.";
+    }
+    leaf signaling-rate {
+      type decimal64 {
+        fraction-digits 2;
+      }
+      units "Gbps";
+      default "5000";
+      description
+        "Signaling rate of USB3.0.";
+    }
+    leaf backward-compatible {
+      type boolean;
+      default "true";
+      description
+        "Indicates if USB3.0 is backward compatible with USB2.0.";
+    }
+  }
+}

@@ -1,0 +1,961 @@
+transport,variant,rep,metric,value_ms,n_http_calls
+loopback-http,single,0,"wall clock, graph input to recorded responses",55.52161199739203,1
+loopback-http,single,0,"wall clock, whole call (with closing the client and analysing the new allocation)",63.30759299453348,1
+loopback-http,single,0,sum of the stage timers,22.16,1
+loopback-http,single,0,outside the stage timers: knowledge base load,13.392825989285484,1
+loopback-http,single,0,outside the stage timers: HTTP client set-up,19.939799996791407,1
+loopback-http,single,0,outside the stage timers: HTTP client close,0.1628780155442655,1
+loopback-http,single,0,outside the stage timers: analysis of the new allocation (after the responses),7.037147006485611,1
+loopback-http,single,0,"outside the stage timers: remainder (plan report, event loop)",0.6149419864267145,1
+loopback-http,single,1,"wall clock, graph input to recorded responses",55.19564400310628,1
+loopback-http,single,1,"wall clock, whole call (with closing the client and analysing the new allocation)",63.02921799942851,1
+loopback-http,single,1,sum of the stage timers,22.47,1
+loopback-http,single,1,outside the stage timers: knowledge base load,13.090176973491907,1
+loopback-http,single,1,outside the stage timers: HTTP client set-up,19.619992992375046,1
+loopback-http,single,1,outside the stage timers: HTTP client close,0.14330301200971007,1
+loopback-http,single,1,outside the stage timers: analysis of the new allocation (after the responses),7.138682005461305,1
+loopback-http,single,1,"outside the stage timers: remainder (plan report, event loop)",0.5670630160905432,1
+loopback-http,single,2,"wall clock, graph input to recorded responses",62.34238398610614,1
+loopback-http,single,2,"wall clock, whole call (with closing the client and analysing the new allocation)",70.09327498963103,1
+loopback-http,single,2,sum of the stage timers,29.63,1
+loopback-http,single,2,outside the stage timers: knowledge base load,12.717695004539564,1
+loopback-http,single,2,outside the stage timers: HTTP client set-up,19.973237009253353,1
+loopback-http,single,2,outside the stage timers: HTTP client close,0.14653900871053338,1
+loopback-http,single,2,outside the stage timers: analysis of the new allocation (after the responses),7.020221994025633,1
+loopback-http,single,2,"outside the stage timers: remainder (plan report, event loop)",0.6055819731019483,1
+loopback-http,single,3,"wall clock, graph input to recorded responses",52.0701149944216,1
+loopback-http,single,3,"wall clock, whole call (with closing the client and analysing the new allocation)",59.94367800303735,1
+loopback-http,single,3,sum of the stage timers,18.59,1
+loopback-http,single,3,outside the stage timers: knowledge base load,13.840144994901493,1
+loopback-http,single,3,outside the stage timers: HTTP client set-up,19.620470993686467,1
+loopback-http,single,3,outside the stage timers: HTTP client close,0.13519401545636356,1
+loopback-http,single,3,outside the stage timers: analysis of the new allocation (after the responses),6.947674002731219,1
+loopback-http,single,3,"outside the stage timers: remainder (plan report, event loop)",0.8101939962618019,1
+loopback-http,single,4,"wall clock, graph input to recorded responses",52.64264001743868,1
+loopback-http,single,4,"wall clock, whole call (with closing the client and analysing the new allocation)",60.711813013767824,1
+loopback-http,single,4,sum of the stage timers,19.62,1
+loopback-http,single,4,outside the stage timers: knowledge base load,13.143882009899244,1
+loopback-http,single,4,outside the stage timers: HTTP client set-up,19.85513701220043,1
+loopback-http,single,4,outside the stage timers: HTTP client close,0.13527297414839268,1
+loopback-http,single,4,outside the stage timers: analysis of the new allocation (after the responses),7.311026973184198,1
+loopback-http,single,4,"outside the stage timers: remainder (plan report, event loop)",0.6464940443355545,1
+loopback-http,single,5,"wall clock, graph input to recorded responses",48.31291700247675,1
+loopback-http,single,5,"wall clock, whole call (with closing the client and analysing the new allocation)",56.13977901521139,1
+loopback-http,single,5,sum of the stage timers,15.56,1
+loopback-http,single,5,outside the stage timers: knowledge base load,12.624386989045888,1
+loopback-http,single,5,outside the stage timers: HTTP client set-up,20.112817001063377,1
+loopback-http,single,5,outside the stage timers: HTTP client close,0.14227101928554475,1
+loopback-http,single,5,outside the stage timers: analysis of the new allocation (after the responses),7.17145498492755,1
+loopback-http,single,5,"outside the stage timers: remainder (plan report, event loop)",0.5288490208890266,1
+loopback-http,single,6,"wall clock, graph input to recorded responses",52.515400981064886,1
+loopback-http,single,6,"wall clock, whole call (with closing the client and analysing the new allocation)",60.410835983930156,1
+loopback-http,single,6,sum of the stage timers,20.0,1
+loopback-http,single,6,outside the stage timers: knowledge base load,12.890755024272949,1
+loopback-http,single,6,outside the stage timers: HTTP client set-up,19.607669994002208,1
+loopback-http,single,6,outside the stage timers: HTTP client close,0.14313601423054934,1
+loopback-http,single,6,outside the stage timers: analysis of the new allocation (after the responses),7.157871994422749,1
+loopback-http,single,6,"outside the stage timers: remainder (plan report, event loop)",0.611402957001701,1
+loopback-http,single,7,"wall clock, graph input to recorded responses",50.48911101766862,1
+loopback-http,single,7,"wall clock, whole call (with closing the client and analysing the new allocation)",58.5414860106539,1
+loopback-http,single,7,sum of the stage timers,17.61,1
+loopback-http,single,7,outside the stage timers: knowledge base load,13.139395974576473,1
+loopback-http,single,7,outside the stage timers: HTTP client set-up,19.73081100732088,1
+loopback-http,single,7,outside the stage timers: HTTP client close,0.13601998216472566,1
+loopback-http,single,7,outside the stage timers: analysis of the new allocation (after the responses),7.276389020262286,1
+loopback-http,single,7,"outside the stage timers: remainder (plan report, event loop)",0.6488700263295328,1
+loopback-http,single,8,"wall clock, graph input to recorded responses",51.937974989414215,1
+loopback-http,single,8,"wall clock, whole call (with closing the client and analysing the new allocation)",60.288727981969714,1
+loopback-http,single,8,sum of the stage timers,18.46,1
+loopback-http,single,8,outside the stage timers: knowledge base load,13.604484003735706,1
+loopback-http,single,8,outside the stage timers: HTTP client set-up,19.870187010383233,1
+loopback-http,single,8,outside the stage timers: HTTP client close,0.14119301340542734,1
+loopback-http,single,8,outside the stage timers: analysis of the new allocation (after the responses),7.657322013983503,1
+loopback-http,single,8,"outside the stage timers: remainder (plan report, event loop)",0.5555419404618434,1
+loopback-http,single,9,"wall clock, graph input to recorded responses",49.301237013423815,1
+loopback-http,single,9,"wall clock, whole call (with closing the client and analysing the new allocation)",56.79652199614793,1
+loopback-http,single,9,sum of the stage timers,16.48,1
+loopback-http,single,9,outside the stage timers: knowledge base load,13.267197995446622,1
+loopback-http,single,9,outside the stage timers: HTTP client set-up,19.55103501677513,1
+loopback-http,single,9,outside the stage timers: HTTP client close,0.13623898848891258,1
+loopback-http,single,9,outside the stage timers: analysis of the new allocation (after the responses),6.834886007709429,1
+loopback-http,single,9,"outside the stage timers: remainder (plan report, event loop)",0.5271639877278318,1
+loopback-http,single,10,"wall clock, graph input to recorded responses",49.87541600712575,1
+loopback-http,single,10,"wall clock, whole call (with closing the client and analysing the new allocation)",57.570374017814174,1
+loopback-http,single,10,sum of the stage timers,16.61,1
+loopback-http,single,10,outside the stage timers: knowledge base load,13.99643300101161,1
+loopback-http,single,10,outside the stage timers: HTTP client set-up,19.258813990745693,1
+loopback-http,single,10,outside the stage timers: HTTP client close,0.14081099652685225,1
+loopback-http,single,10,outside the stage timers: analysis of the new allocation (after the responses),7.03475100453943,1
+loopback-http,single,10,"outside the stage timers: remainder (plan report, event loop)",0.529565024990589,1
+loopback-http,single,11,"wall clock, graph input to recorded responses",50.39277399191633,1
+loopback-http,single,11,"wall clock, whole call (with closing the client and analysing the new allocation)",57.89068999001756,1
+loopback-http,single,11,sum of the stage timers,15.65,1
+loopback-http,single,11,outside the stage timers: knowledge base load,14.752182993106544,1
+loopback-http,single,11,outside the stage timers: HTTP client set-up,19.97048599878326,1
+loopback-http,single,11,outside the stage timers: HTTP client close,0.1362409966532141,1
+loopback-http,single,11,outside the stage timers: analysis of the new allocation (after the responses),6.842962990049273,1
+loopback-http,single,11,"outside the stage timers: remainder (plan report, event loop)",0.538817011425273,1
+loopback-http,single,12,"wall clock, graph input to recorded responses",47.87610701168887,1
+loopback-http,single,12,"wall clock, whole call (with closing the client and analysing the new allocation)",55.888912989757955,1
+loopback-http,single,12,sum of the stage timers,15.17,1
+loopback-http,single,12,outside the stage timers: knowledge base load,13.30620000953786,1
+loopback-http,single,12,outside the stage timers: HTTP client set-up,19.39640098134987,1
+loopback-http,single,12,outside the stage timers: HTTP client close,0.13504200614988804,1
+loopback-http,single,12,outside the stage timers: analysis of the new allocation (after the responses),7.307894993573427,1
+loopback-http,single,12,"outside the stage timers: remainder (plan report, event loop)",0.5733749991469068,1
+loopback-http,single,13,"wall clock, graph input to recorded responses",51.655733986990526,1
+loopback-http,single,13,"wall clock, whole call (with closing the client and analysing the new allocation)",59.52835298376158,1
+loopback-http,single,13,sum of the stage timers,18.23,1
+loopback-http,single,13,outside the stage timers: knowledge base load,13.501683017238975,1
+loopback-http,single,13,outside the stage timers: HTTP client set-up,19.90153401857242,1
+loopback-http,single,13,outside the stage timers: HTTP client close,0.14425101107917726,1
+loopback-http,single,13,outside the stage timers: analysis of the new allocation (after the responses),7.126935000997037,1
+loopback-http,single,13,"outside the stage timers: remainder (plan report, event loop)",0.6239499358739664,1
+loopback-http,single,14,"wall clock, graph input to recorded responses",55.421021999791265,1
+loopback-http,single,14,"wall clock, whole call (with closing the client and analysing the new allocation)",63.48308900487609,1
+loopback-http,single,14,sum of the stage timers,22.71,1
+loopback-http,single,14,outside the stage timers: knowledge base load,13.142046984285116,1
+loopback-http,single,14,outside the stage timers: HTTP client set-up,19.552593992557377,1
+loopback-http,single,14,outside the stage timers: HTTP client close,0.13624198618344963,1
+loopback-http,single,14,outside the stage timers: analysis of the new allocation (after the responses),7.357641006819904,1
+loopback-http,single,14,"outside the stage timers: remainder (plan report, event loop)",0.5845650350302449,1
+loopback-http,single,15,"wall clock, graph input to recorded responses",51.63985799299553,1
+loopback-http,single,15,"wall clock, whole call (with closing the client and analysing the new allocation)",59.133354981895536,1
+loopback-http,single,15,sum of the stage timers,18.12,1
+loopback-http,single,15,outside the stage timers: knowledge base load,12.950120988534763,1
+loopback-http,single,15,outside the stage timers: HTTP client set-up,20.562823017826304,1
+loopback-http,single,15,outside the stage timers: HTTP client close,0.13551997835747898,1
+loopback-http,single,15,outside the stage timers: analysis of the new allocation (after the responses),6.830259022535756,1
+loopback-http,single,15,"outside the stage timers: remainder (plan report, event loop)",0.5346319746412291,1
+loopback-http,single,16,"wall clock, graph input to recorded responses",49.25354800070636,1
+loopback-http,single,16,"wall clock, whole call (with closing the client and analysing the new allocation)",57.302364002680406,1
+loopback-http,single,16,sum of the stage timers,16.4,1
+loopback-http,single,16,outside the stage timers: knowledge base load,12.846035009715706,1
+loopback-http,single,16,outside the stage timers: HTTP client set-up,19.999554002424702,1
+loopback-http,single,16,outside the stage timers: HTTP client close,0.13601500540971756,1
+loopback-http,single,16,outside the stage timers: analysis of the new allocation (after the responses),7.3828210006468,1
+loopback-http,single,16,"outside the stage timers: remainder (plan report, event loop)",0.5379389844834819,1
+loopback-http,single,17,"wall clock, graph input to recorded responses",48.169919988140464,1
+loopback-http,single,17,"wall clock, whole call (with closing the client and analysing the new allocation)",55.67763900035061,1
+loopback-http,single,17,sum of the stage timers,15.02,1
+loopback-http,single,17,outside the stage timers: knowledge base load,12.939028005348518,1
+loopback-http,single,17,outside the stage timers: HTTP client set-up,20.201601000735536,1
+loopback-http,single,17,outside the stage timers: HTTP client close,0.13500000932253897,1
+loopback-http,single,17,outside the stage timers: analysis of the new allocation (after the responses),6.869430013466626,1
+loopback-http,single,17,"outside the stage timers: remainder (plan report, event loop)",0.5125799714773933,1
+loopback-http,single,18,"wall clock, graph input to recorded responses",52.77082699467428,1
+loopback-http,single,18,"wall clock, whole call (with closing the client and analysing the new allocation)",60.44125900371,1
+loopback-http,single,18,sum of the stage timers,19.44,1
+loopback-http,single,18,outside the stage timers: knowledge base load,13.477353000780568,1
+loopback-http,single,18,outside the stage timers: HTTP client set-up,19.841966015519574,1
+loopback-http,single,18,outside the stage timers: HTTP client close,0.1382990158163011,1
+loopback-http,single,18,outside the stage timers: analysis of the new allocation (after the responses),6.99186697602272,1
+loopback-http,single,18,"outside the stage timers: remainder (plan report, event loop)",0.5517739955708407,1
+loopback-http,single,19,"wall clock, graph input to recorded responses",49.770765006542206,1
+loopback-http,single,19,"wall clock, whole call (with closing the client and analysing the new allocation)",73.26138200005516,1
+loopback-http,single,19,sum of the stage timers,16.2,1
+loopback-http,single,19,outside the stage timers: knowledge base load,13.244786008726805,1
+loopback-http,single,19,outside the stage timers: HTTP client set-up,20.309731015004218,1
+loopback-http,single,19,outside the stage timers: HTTP client close,0.2015870122704655,1
+loopback-http,single,19,outside the stage timers: analysis of the new allocation (after the responses),22.587740008020774,1
+loopback-http,single,19,"outside the stage timers: remainder (plan report, event loop)",0.7175379560328992,1
+loopback-http,single,20,"wall clock, graph input to recorded responses",55.65026999101974,1
+loopback-http,single,20,"wall clock, whole call (with closing the client and analysing the new allocation)",63.905969000188634,1
+loopback-http,single,20,sum of the stage timers,22.830000000000002,1
+loopback-http,single,20,outside the stage timers: knowledge base load,13.311785995028913,1
+loopback-http,single,20,outside the stage timers: HTTP client set-up,19.50196098187007,1
+loopback-http,single,20,outside the stage timers: HTTP client close,0.1472790027037263,1
+loopback-http,single,20,outside the stage timers: analysis of the new allocation (after the responses),7.505876972572878,1
+loopback-http,single,20,"outside the stage timers: remainder (plan report, event loop)",0.6090660480130481,1
+loopback-http,single,21,"wall clock, graph input to recorded responses",63.1355459918268,1
+loopback-http,single,21,"wall clock, whole call (with closing the client and analysing the new allocation)",70.70059998659417,1
+loopback-http,single,21,sum of the stage timers,25.33,1
+loopback-http,single,21,outside the stage timers: knowledge base load,18.081684014759958,1
+loopback-http,single,21,outside the stage timers: HTTP client set-up,19.714512978680432,1
+loopback-http,single,21,outside the stage timers: HTTP client close,0.13651899644173682,1
+loopback-http,single,21,outside the stage timers: analysis of the new allocation (after the responses),6.886155024403706,1
+loopback-http,single,21,"outside the stage timers: remainder (plan report, event loop)",0.5517289723083394,1
+loopback-http,single,22,"wall clock, graph input to recorded responses",55.873681005323306,1
+loopback-http,single,22,"wall clock, whole call (with closing the client and analysing the new allocation)",70.86694301688112,1
+loopback-http,single,22,sum of the stage timers,23.09,1
+loopback-http,single,22,outside the stage timers: knowledge base load,12.817237002309412,1
+loopback-http,single,22,outside the stage timers: HTTP client set-up,19.949870998971164,1
+loopback-http,single,22,outside the stage timers: HTTP client close,0.4183890123385936,1
+loopback-http,single,22,outside the stage timers: analysis of the new allocation (after the responses),13.732129998970777,1
+loopback-http,single,22,"outside the stage timers: remainder (plan report, event loop)",0.8593160042911734,1
+loopback-http,single,23,"wall clock, graph input to recorded responses",63.64539300557226,1
+loopback-http,single,23,"wall clock, whole call (with closing the client and analysing the new allocation)",73.69266398018226,1
+loopback-http,single,23,sum of the stage timers,30.75,1
+loopback-http,single,23,outside the stage timers: knowledge base load,12.750264984788373,1
+loopback-http,single,23,outside the stage timers: HTTP client set-up,20.13744000578299,1
+loopback-http,single,23,outside the stage timers: HTTP client close,0.3701559908222407,1
+loopback-http,single,23,outside the stage timers: analysis of the new allocation (after the responses),9.073397988686338,1
+loopback-http,single,23,"outside the stage timers: remainder (plan report, event loop)",0.6114050101023167,1
+loopback-http,single,24,"wall clock, graph input to recorded responses",51.84605301474221,1
+loopback-http,single,24,"wall clock, whole call (with closing the client and analysing the new allocation)",59.419738012366,1
+loopback-http,single,24,sum of the stage timers,16.29,1
+loopback-http,single,24,outside the stage timers: knowledge base load,15.9587110101711,1
+loopback-http,single,24,outside the stage timers: HTTP client set-up,19.59662200533785,1
+loopback-http,single,24,outside the stage timers: HTTP client close,0.13881700579077005,1
+loopback-http,single,24,outside the stage timers: analysis of the new allocation (after the responses),6.87028601532802,1
+loopback-http,single,24,"outside the stage timers: remainder (plan report, event loop)",0.565301975738258,1
+loopback-http,single,25,"wall clock, graph input to recorded responses",48.4203880187124,1
+loopback-http,single,25,"wall clock, whole call (with closing the client and analysing the new allocation)",56.37143101193942,1
+loopback-http,single,25,sum of the stage timers,15.11,1
+loopback-http,single,25,outside the stage timers: knowledge base load,13.510188000509515,1
+loopback-http,single,25,outside the stage timers: HTTP client set-up,19.78074398357421,1
+loopback-http,single,25,outside the stage timers: HTTP client close,0.18561899196356535,1
+loopback-http,single,25,outside the stage timers: analysis of the new allocation (after the responses),7.213447999674827,1
+loopback-http,single,25,"outside the stage timers: remainder (plan report, event loop)",0.5714320362173027,1
+loopback-http,single,26,"wall clock, graph input to recorded responses",49.47365098632872,1
+loopback-http,single,26,"wall clock, whole call (with closing the client and analysing the new allocation)",57.10881599225104,1
+loopback-http,single,26,sum of the stage timers,16.99,1
+loopback-http,single,26,outside the stage timers: knowledge base load,12.869683996541426,1
+loopback-http,single,26,outside the stage timers: HTTP client set-up,19.611824012827128,1
+loopback-http,single,26,outside the stage timers: HTTP client close,0.143145996844396,1
+loopback-http,single,26,outside the stage timers: analysis of the new allocation (after the responses),6.927398004336283,1
+loopback-http,single,26,"outside the stage timers: remainder (plan report, event loop)",0.5667639817018113,1
+loopback-http,single,27,"wall clock, graph input to recorded responses",51.396144001046196,1
+loopback-http,single,27,"wall clock, whole call (with closing the client and analysing the new allocation)",58.85009799385443,1
+loopback-http,single,27,sum of the stage timers,18.24,1
+loopback-http,single,27,outside the stage timers: knowledge base load,13.413026987109333,1
+loopback-http,single,27,outside the stage timers: HTTP client set-up,19.736334012122825,1
+loopback-http,single,27,outside the stage timers: HTTP client close,0.1341039896942675,1
+loopback-http,single,27,outside the stage timers: analysis of the new allocation (after the responses),6.743322999682277,1
+loopback-http,single,27,"outside the stage timers: remainder (plan report, event loop)",0.5833100052457354,1
+loopback-http,single,28,"wall clock, graph input to recorded responses",52.6595109840855,1
+loopback-http,single,28,"wall clock, whole call (with closing the client and analysing the new allocation)",60.38141800672747,1
+loopback-http,single,28,sum of the stage timers,19.419999999999998,1
+loopback-http,single,28,outside the stage timers: knowledge base load,13.293147989315912,1
+loopback-http,single,28,outside the stage timers: HTTP client set-up,19.93824099190533,1
+loopback-http,single,28,outside the stage timers: HTTP client close,0.14416800695471466,1
+loopback-http,single,28,outside the stage timers: analysis of the new allocation (after the responses),7.053715991787612,1
+loopback-http,single,28,"outside the stage timers: remainder (plan report, event loop)",0.5321450267638994,1
+loopback-http,single,29,"wall clock, graph input to recorded responses",52.45777597883716,1
+loopback-http,single,29,"wall clock, whole call (with closing the client and analysing the new allocation)",67.50993998139165,1
+loopback-http,single,29,sum of the stage timers,19.0,1
+loopback-http,single,29,outside the stage timers: knowledge base load,13.385124009801075,1
+loopback-http,single,29,outside the stage timers: HTTP client set-up,20.052919979207218,1
+loopback-http,single,29,outside the stage timers: HTTP client close,0.3677940112538636,1
+loopback-http,single,29,outside the stage timers: analysis of the new allocation (after the responses),13.889692985685542,1
+loopback-http,single,29,"outside the stage timers: remainder (plan report, event loop)",0.8144089954439551,1
+loopback-http,multi,0,"wall clock, graph input to recorded responses",56.39962400891818,3
+loopback-http,multi,0,"wall clock, whole call (with closing the client and analysing the new allocation)",64.05153998639435,3
+loopback-http,multi,0,sum of the stage timers,22.84,3
+loopback-http,multi,0,outside the stage timers: knowledge base load,13.152014027582482,3
+loopback-http,multi,0,outside the stage timers: HTTP client set-up,20.391035999637097,3
+loopback-http,multi,0,outside the stage timers: HTTP client close,0.1943219976965338,3
+loopback-http,multi,0,outside the stage timers: analysis of the new allocation (after the responses),6.843891984317452,3
+loopback-http,multi,0,"outside the stage timers: remainder (plan report, event loop)",0.6302759771607782,3
+loopback-http,multi,1,"wall clock, graph input to recorded responses",59.4656839966774,3
+loopback-http,multi,1,"wall clock, whole call (with closing the client and analysing the new allocation)",67.6139389979653,3
+loopback-http,multi,1,sum of the stage timers,25.21,3
+loopback-http,multi,1,outside the stage timers: knowledge base load,13.444464013446122,3
+loopback-http,multi,1,outside the stage timers: HTTP client set-up,20.800422003958374,3
+loopback-http,multi,1,outside the stage timers: HTTP client close,0.19183100084774196,3
+loopback-http,multi,1,outside the stage timers: analysis of the new allocation (after the responses),7.369411992840469,3
+loopback-http,multi,1,"outside the stage timers: remainder (plan report, event loop)",0.5978099868725977,3
+loopback-http,multi,2,"wall clock, graph input to recorded responses",65.94209000468254,3
+loopback-http,multi,2,"wall clock, whole call (with closing the client and analysing the new allocation)",74.12562699755654,3
+loopback-http,multi,2,sum of the stage timers,32.699999999999996,3
+loopback-http,multi,2,outside the stage timers: knowledge base load,13.493249018210918,3
+loopback-http,multi,2,outside the stage timers: HTTP client set-up,19.729847990674898,3
+loopback-http,multi,2,outside the stage timers: HTTP client close,0.2084170118905604,3
+loopback-http,multi,2,outside the stage timers: analysis of the new allocation (after the responses),7.3688619886524975,3
+loopback-http,multi,2,"outside the stage timers: remainder (plan report, event loop)",0.625250988127668,3
+loopback-http,multi,3,"wall clock, graph input to recorded responses",57.4263259768486,3
+loopback-http,multi,3,"wall clock, whole call (with closing the client and analysing the new allocation)",65.10984199121594,3
+loopback-http,multi,3,sum of the stage timers,24.38,3
+loopback-http,multi,3,outside the stage timers: knowledge base load,13.244855974335223,3
+loopback-http,multi,3,outside the stage timers: HTTP client set-up,19.78281800984405,3
+loopback-http,multi,3,outside the stage timers: HTTP client close,0.2040990220848471,3
+loopback-http,multi,3,outside the stage timers: analysis of the new allocation (after the responses),7.008913002209738,3
+loopback-http,multi,3,"outside the stage timers: remainder (plan report, event loop)",0.4891559827420906,3
+loopback-http,multi,4,"wall clock, graph input to recorded responses",53.76321900985204,3
+loopback-http,multi,4,"wall clock, whole call (with closing the client and analysing the new allocation)",61.21713400352746,3
+loopback-http,multi,4,sum of the stage timers,21.09,3
+loopback-http,multi,4,outside the stage timers: knowledge base load,13.025549007579684,3
+loopback-http,multi,4,outside the stage timers: HTTP client set-up,19.629347982117906,3
+loopback-http,multi,4,outside the stage timers: HTTP client close,0.2590299991425127,3
+loopback-http,multi,4,outside the stage timers: analysis of the new allocation (after the responses),6.773414002964273,3
+loopback-http,multi,4,"outside the stage timers: remainder (plan report, event loop)",0.4397930117230828,3
+loopback-http,multi,5,"wall clock, graph input to recorded responses",57.4892699951306,3
+loopback-http,multi,5,"wall clock, whole call (with closing the client and analysing the new allocation)",65.33619199763052,3
+loopback-http,multi,5,sum of the stage timers,22.39,3
+loopback-http,multi,5,outside the stage timers: knowledge base load,13.525878981454298,3
+loopback-http,multi,5,outside the stage timers: HTTP client set-up,21.562429988989606,3
+loopback-http,multi,5,outside the stage timers: HTTP client close,0.195085012819618,3
+loopback-http,multi,5,outside the stage timers: analysis of the new allocation (after the responses),7.101856986992061,3
+loopback-http,multi,5,"outside the stage timers: remainder (plan report, event loop)",0.5609410273749376,3
+loopback-http,multi,6,"wall clock, graph input to recorded responses",56.09222099883482,3
+loopback-http,multi,6,"wall clock, whole call (with closing the client and analysing the new allocation)",73.67356598842889,3
+loopback-http,multi,6,sum of the stage timers,23.19,3
+loopback-http,multi,6,outside the stage timers: knowledge base load,13.227127987192944,3
+loopback-http,multi,6,outside the stage timers: HTTP client set-up,19.65718501014635,3
+loopback-http,multi,6,outside the stage timers: HTTP client close,0.5296599993016571,3
+loopback-http,multi,6,outside the stage timers: analysis of the new allocation (after the responses),16.111562988953665,3
+loopback-http,multi,6,"outside the stage timers: remainder (plan report, event loop)",0.9580300028342776,3
+loopback-http,multi,7,"wall clock, graph input to recorded responses",59.86074300017208,3
+loopback-http,multi,7,"wall clock, whole call (with closing the client and analysing the new allocation)",68.14853200921789,3
+loopback-http,multi,7,sum of the stage timers,22.36,3
+loopback-http,multi,7,outside the stage timers: knowledge base load,14.655532984761521,3
+loopback-http,multi,7,outside the stage timers: HTTP client set-up,22.82239100895822,3
+loopback-http,multi,7,outside the stage timers: HTTP client close,0.20239100558683276,3
+loopback-http,multi,7,outside the stage timers: analysis of the new allocation (after the responses),7.4331659998279065,3
+loopback-http,multi,7,"outside the stage timers: remainder (plan report, event loop)",0.6750510100834077,3
+loopback-http,multi,8,"wall clock, graph input to recorded responses",68.98432597517967,3
+loopback-http,multi,8,"wall clock, whole call (with closing the client and analysing the new allocation)",89.20746299554594,3
+loopback-http,multi,8,sum of the stage timers,35.64,3
+loopback-http,multi,8,outside the stage timers: knowledge base load,13.180850975913927,3
+loopback-http,multi,8,outside the stage timers: HTTP client set-up,20.139786007348448,3
+loopback-http,multi,8,outside the stage timers: HTTP client close,0.6931790267117321,3
+loopback-http,multi,8,outside the stage timers: analysis of the new allocation (after the responses),18.800626014126465,3
+loopback-http,multi,8,"outside the stage timers: remainder (plan report, event loop)",0.7530209714453662,3
+loopback-http,multi,9,"wall clock, graph input to recorded responses",57.43270099628717,3
+loopback-http,multi,9,"wall clock, whole call (with closing the client and analysing the new allocation)",65.43298601172864,3
+loopback-http,multi,9,sum of the stage timers,24.12,3
+loopback-http,multi,9,outside the stage timers: knowledge base load,13.505684997653589,3
+loopback-http,multi,9,outside the stage timers: HTTP client set-up,19.798594992607832,3
+loopback-http,multi,9,outside the stage timers: HTTP client close,0.19792301463894546,3
+loopback-http,multi,9,outside the stage timers: analysis of the new allocation (after the responses),7.221784995635971,3
+loopback-http,multi,9,"outside the stage timers: remainder (plan report, event loop)",0.5889980111923023,3
+loopback-http,multi,10,"wall clock, graph input to recorded responses",53.318730992032215,3
+loopback-http,multi,10,"wall clock, whole call (with closing the client and analysing the new allocation)",61.494713998399675,3
+loopback-http,multi,10,sum of the stage timers,19.36,3
+loopback-http,multi,10,outside the stage timers: knowledge base load,13.049839006271213,3
+loopback-http,multi,10,outside the stage timers: HTTP client set-up,20.8946589846164,3
+loopback-http,multi,10,outside the stage timers: HTTP client close,0.1924090029206127,3
+loopback-http,multi,10,outside the stage timers: analysis of the new allocation (after the responses),7.481049018679187,3
+loopback-http,multi,10,"outside the stage timers: remainder (plan report, event loop)",0.516757985912264,3
+loopback-http,multi,11,"wall clock, graph input to recorded responses",57.5310570129659,3
+loopback-http,multi,11,"wall clock, whole call (with closing the client and analysing the new allocation)",65.53932101815008,3
+loopback-http,multi,11,sum of the stage timers,23.3,3
+loopback-http,multi,11,outside the stage timers: knowledge base load,13.390299980528653,3
+loopback-http,multi,11,outside the stage timers: HTTP client set-up,20.82985098240897,3
+loopback-http,multi,11,outside the stage timers: HTTP client close,0.20042399410158396,3
+loopback-http,multi,11,outside the stage timers: analysis of the new allocation (after the responses),7.342099008383229,3
+loopback-http,multi,11,"outside the stage timers: remainder (plan report, event loop)",0.4766470527276425,3
+loopback-http,multi,12,"wall clock, graph input to recorded responses",55.68421201314777,3
+loopback-http,multi,12,"wall clock, whole call (with closing the client and analysing the new allocation)",67.85603001480922,3
+loopback-http,multi,12,sum of the stage timers,22.07,3
+loopback-http,multi,12,outside the stage timers: knowledge base load,13.413492997642606,3
+loopback-http,multi,12,outside the stage timers: HTTP client set-up,20.17908901325427,3
+loopback-http,multi,12,outside the stage timers: HTTP client close,0.35552599001675844,3
+loopback-http,multi,12,outside the stage timers: analysis of the new allocation (after the responses),11.301011982141063,3
+loopback-http,multi,12,"outside the stage timers: remainder (plan report, event loop)",0.5369100317545232,3
+loopback-http,multi,13,"wall clock, graph input to recorded responses",59.89851598860696,3
+loopback-http,multi,13,"wall clock, whole call (with closing the client and analysing the new allocation)",67.8242220019456,3
+loopback-http,multi,13,sum of the stage timers,26.02,3
+loopback-http,multi,13,outside the stage timers: knowledge base load,13.787652016617358,3
+loopback-http,multi,13,outside the stage timers: HTTP client set-up,20.075444015674293,3
+loopback-http,multi,13,outside the stage timers: HTTP client close,0.19321401487104595,3
+loopback-http,multi,13,outside the stage timers: analysis of the new allocation (after the responses),7.300808996660635,3
+loopback-http,multi,13,"outside the stage timers: remainder (plan report, event loop)",0.4471029581222723,3
+loopback-http,multi,14,"wall clock, graph input to recorded responses",59.68579000909813,3
+loopback-http,multi,14,"wall clock, whole call (with closing the client and analysing the new allocation)",67.43471400113776,3
+loopback-http,multi,14,sum of the stage timers,24.75,3
+loopback-http,multi,14,outside the stage timers: knowledge base load,13.785480987280607,3
+loopback-http,multi,14,outside the stage timers: HTTP client set-up,21.12326998030767,3
+loopback-http,multi,14,outside the stage timers: HTTP client close,0.2703389909584075,3
+loopback-http,multi,14,outside the stage timers: analysis of the new allocation (after the responses),7.010722998529673,3
+loopback-http,multi,14,"outside the stage timers: remainder (plan report, event loop)",0.49490104406140745,3
+loopback-http,multi,15,"wall clock, graph input to recorded responses",55.90294097783044,3
+loopback-http,multi,15,"wall clock, whole call (with closing the client and analysing the new allocation)",63.7473379902076,3
+loopback-http,multi,15,sum of the stage timers,21.900000000000002,3
+loopback-http,multi,15,outside the stage timers: knowledge base load,13.703878998057917,3
+loopback-http,multi,15,outside the stage timers: HTTP client set-up,20.277832983992994,3
+loopback-http,multi,15,outside the stage timers: HTTP client close,0.24332801694981754,3
+loopback-http,multi,15,outside the stage timers: analysis of the new allocation (after the responses),7.176064013037831,3
+loopback-http,multi,15,"outside the stage timers: remainder (plan report, event loop)",0.4462339781690332,3
+loopback-http,multi,16,"wall clock, graph input to recorded responses",57.64677101979032,3
+loopback-http,multi,16,"wall clock, whole call (with closing the client and analysing the new allocation)",65.4342950147111,3
+loopback-http,multi,16,sum of the stage timers,23.27,3
+loopback-http,multi,16,outside the stage timers: knowledge base load,14.152979012578726,3
+loopback-http,multi,16,outside the stage timers: HTTP client set-up,20.20770197850652,3
+loopback-http,multi,16,outside the stage timers: HTTP client close,0.19430500105954707,3
+loopback-http,multi,16,outside the stage timers: analysis of the new allocation (after the responses),7.133478997275233,3
+loopback-http,multi,16,"outside the stage timers: remainder (plan report, event loop)",0.4758300252910743,3
+loopback-http,multi,17,"wall clock, graph input to recorded responses",59.85048500588164,3
+loopback-http,multi,17,"wall clock, whole call (with closing the client and analysing the new allocation)",69.02807898586616,3
+loopback-http,multi,17,sum of the stage timers,22.39,3
+loopback-http,multi,17,outside the stage timers: knowledge base load,13.757615990471095,3
+loopback-http,multi,17,outside the stage timers: HTTP client set-up,23.704377003014088,3
+loopback-http,multi,17,outside the stage timers: HTTP client close,0.2770699793472886,3
+loopback-http,multi,17,outside the stage timers: analysis of the new allocation (after the responses),8.434174989815801,3
+loopback-http,multi,17,"outside the stage timers: remainder (plan report, event loop)",0.4648410232178861,3
+loopback-http,multi,18,"wall clock, graph input to recorded responses",64.51459802337922,3
+loopback-http,multi,18,"wall clock, whole call (with closing the client and analysing the new allocation)",73.72953600133769,3
+loopback-http,multi,18,sum of the stage timers,25.08,3
+loopback-http,multi,18,outside the stage timers: knowledge base load,14.569569000741467,3
+loopback-http,multi,18,outside the stage timers: HTTP client set-up,24.85787999466993,3
+loopback-http,multi,18,outside the stage timers: HTTP client close,0.2113149967044592,3
+loopback-http,multi,18,outside the stage timers: analysis of the new allocation (after the responses),8.578078995924443,3
+loopback-http,multi,18,"outside the stage timers: remainder (plan report, event loop)",0.4326930132973956,3
+loopback-http,multi,19,"wall clock, graph input to recorded responses",62.6429459953215,3
+loopback-http,multi,19,"wall clock, whole call (with closing the client and analysing the new allocation)",71.865292993607,3
+loopback-http,multi,19,sum of the stage timers,21.88,3
+loopback-http,multi,19,outside the stage timers: knowledge base load,17.810768011258915,3
+loopback-http,multi,19,outside the stage timers: HTTP client set-up,22.931198007427156,3
+loopback-http,multi,19,outside the stage timers: HTTP client close,0.18960499437525868,3
+loopback-http,multi,19,outside the stage timers: analysis of the new allocation (after the responses),8.301007997943088,3
+loopback-http,multi,19,"outside the stage timers: remainder (plan report, event loop)",0.7527139826025859,3
+loopback-http,multi,20,"wall clock, graph input to recorded responses",66.86913099838421,3
+loopback-http,multi,20,"wall clock, whole call (with closing the client and analysing the new allocation)",74.68899499508552,3
+loopback-http,multi,20,sum of the stage timers,25.68,3
+loopback-http,multi,20,outside the stage timers: knowledge base load,15.54508597473614,3
+loopback-http,multi,20,outside the stage timers: HTTP client set-up,25.634688994614407,3
+loopback-http,multi,20,outside the stage timers: HTTP client close,0.208458979614079,3
+loopback-http,multi,20,outside the stage timers: analysis of the new allocation (after the responses),7.1857330040074885,3
+loopback-http,multi,20,"outside the stage timers: remainder (plan report, event loop)",0.43502804211340873,3
+loopback-http,multi,21,"wall clock, graph input to recorded responses",58.204496977850795,3
+loopback-http,multi,21,"wall clock, whole call (with closing the client and analysing the new allocation)",65.786205988843,3
+loopback-http,multi,21,sum of the stage timers,24.53,3
+loopback-http,multi,21,outside the stage timers: knowledge base load,13.518312014639378,3
+loopback-http,multi,21,outside the stage timers: HTTP client set-up,20.143906003795564,3
+loopback-http,multi,21,outside the stage timers: HTTP client close,0.19993202295154333,3
+loopback-http,multi,21,outside the stage timers: analysis of the new allocation (after the responses),6.8550140131264925,3
+loopback-http,multi,21,"outside the stage timers: remainder (plan report, event loop)",0.5390419343300152,3
+loopback-http,multi,22,"wall clock, graph input to recorded responses",79.30840499466285,3
+loopback-http,multi,22,"wall clock, whole call (with closing the client and analysing the new allocation)",87.15005699195899,3
+loopback-http,multi,22,sum of the stage timers,46.03,3
+loopback-http,multi,22,outside the stage timers: knowledge base load,13.40304600307718,3
+loopback-http,multi,22,outside the stage timers: HTTP client set-up,19.856089988024905,3
+loopback-http,multi,22,outside the stage timers: HTTP client close,0.2206859935540706,3
+loopback-http,multi,22,outside the stage timers: analysis of the new allocation (after the responses),7.01084898901172,3
+loopback-http,multi,22,"outside the stage timers: remainder (plan report, event loop)",0.6293860182911146,3
+loopback-http,multi,23,"wall clock, graph input to recorded responses",62.301956000737846,3
+loopback-http,multi,23,"wall clock, whole call (with closing the client and analysing the new allocation)",69.99030502629466,3
+loopback-http,multi,23,sum of the stage timers,29.55,3
+loopback-http,multi,23,outside the stage timers: knowledge base load,13.217642990639433,3
+loopback-http,multi,23,outside the stage timers: HTTP client set-up,19.512219994794577,3
+loopback-http,multi,23,outside the stage timers: HTTP client close,0.21355602075345814,3
+loopback-http,multi,23,outside the stage timers: analysis of the new allocation (after the responses),6.865617993753403,3
+loopback-http,multi,23,"outside the stage timers: remainder (plan report, event loop)",0.6312680263537942,3
+loopback-http,multi,24,"wall clock, graph input to recorded responses",58.867173007456586,3
+loopback-http,multi,24,"wall clock, whole call (with closing the client and analysing the new allocation)",66.54968901420943,3
+loopback-http,multi,24,sum of the stage timers,25.439999999999998,3
+loopback-http,multi,24,outside the stage timers: knowledge base load,13.335911993635818,3
+loopback-http,multi,24,outside the stage timers: HTTP client set-up,20.086419011931866,3
+loopback-http,multi,24,outside the stage timers: HTTP client close,0.19765901379287243,3
+loopback-http,multi,24,outside the stage timers: analysis of the new allocation (after the responses),7.008557004155591,3
+loopback-http,multi,24,"outside the stage timers: remainder (plan report, event loop)",0.48114199069328834,3
+loopback-http,multi,25,"wall clock, graph input to recorded responses",57.95319299795665,3
+loopback-http,multi,25,"wall clock, whole call (with closing the client and analysing the new allocation)",65.53833198267967,3
+loopback-http,multi,25,sum of the stage timers,25.55,3
+loopback-http,multi,25,outside the stage timers: knowledge base load,12.756965996231884,3
+loopback-http,multi,25,outside the stage timers: HTTP client set-up,19.623608008259907,3
+loopback-http,multi,25,outside the stage timers: HTTP client close,0.19273898215033114,3
+loopback-http,multi,25,outside the stage timers: analysis of the new allocation (after the responses),6.9536959927063435,3
+loopback-http,multi,25,"outside the stage timers: remainder (plan report, event loop)",0.46132300333120213,3
+loopback-http,multi,26,"wall clock, graph input to recorded responses",53.87463700026274,3
+loopback-http,multi,26,"wall clock, whole call (with closing the client and analysing the new allocation)",61.56683899462223,3
+loopback-http,multi,26,sum of the stage timers,21.21,3
+loopback-http,multi,26,outside the stage timers: knowledge base load,12.776265008142218,3
+loopback-http,multi,26,outside the stage timers: HTTP client set-up,19.87388901761733,3
+loopback-http,multi,26,outside the stage timers: HTTP client close,0.22646799334324896,3
+loopback-http,multi,26,outside the stage timers: analysis of the new allocation (after the responses),7.010591012658551,3
+loopback-http,multi,26,"outside the stage timers: remainder (plan report, event loop)",0.46962596286088143,3
+loopback-http,multi,27,"wall clock, graph input to recorded responses",55.70025398628786,3
+loopback-http,multi,27,"wall clock, whole call (with closing the client and analysing the new allocation)",63.45922697801143,3
+loopback-http,multi,27,sum of the stage timers,22.27,3
+loopback-http,multi,27,outside the stage timers: knowledge base load,13.168286997824907,3
+loopback-http,multi,27,outside the stage timers: HTTP client set-up,20.244237006409094,3
+loopback-http,multi,27,outside the stage timers: HTTP client close,0.2404240076430142,3
+loopback-http,multi,27,outside the stage timers: analysis of the new allocation (after the responses),7.087583013344556,3
+loopback-http,multi,27,"outside the stage timers: remainder (plan report, event loop)",0.44869595278986196,3
+loopback-http,multi,28,"wall clock, graph input to recorded responses",54.15081701357849,3
+loopback-http,multi,28,"wall clock, whole call (with closing the client and analysing the new allocation)",61.91017699893564,3
+loopback-http,multi,28,sum of the stage timers,21.509999999999998,3
+loopback-http,multi,28,outside the stage timers: knowledge base load,12.84045001375489,3
+loopback-http,multi,28,outside the stage timers: HTTP client set-up,19.78593398234807,3
+loopback-http,multi,28,outside the stage timers: HTTP client close,0.2311810094397515,3
+loopback-http,multi,28,outside the stage timers: analysis of the new allocation (after the responses),7.105192984454334,3
+loopback-http,multi,28,"outside the stage timers: remainder (plan report, event loop)",0.43741900893859764,3
+loopback-http,multi,29,"wall clock, graph input to recorded responses",53.98714100010693,3
+loopback-http,multi,29,"wall clock, whole call (with closing the client and analysing the new allocation)",61.43841199809685,3
+loopback-http,multi,29,sum of the stage timers,20.8,3
+loopback-http,multi,29,outside the stage timers: knowledge base load,13.285964989336208,3
+loopback-http,multi,29,outside the stage timers: HTTP client set-up,19.88395900116302,3
+loopback-http,multi,29,outside the stage timers: HTTP client close,0.19663499551825225,3
+loopback-http,multi,29,outside the stage timers: analysis of the new allocation (after the responses),6.795420980779454,3
+loopback-http,multi,29,"outside the stage timers: remainder (plan report, event loop)",0.47643203129992173,3
+in-process,single,0,"wall clock, graph input to recorded responses",32.363293023081496,1
+in-process,single,0,"wall clock, whole call (with closing the client and analysing the new allocation)",39.21730801812373,1
+in-process,single,0,sum of the stage timers,20.14,1
+in-process,single,0,outside the stage timers: knowledge base load,12.16082600876689,1
+in-process,single,0,outside the stage timers: HTTP client set-up,0.05868898006156087,1
+in-process,single,0,outside the stage timers: HTTP client close,0.003497989382594824,1
+in-process,single,0,outside the stage timers: analysis of the new allocation (after the responses),6.76807900890708,1
+in-process,single,0,"outside the stage timers: remainder (plan report, event loop)",0.08621603100560549,1
+in-process,single,1,"wall clock, graph input to recorded responses",33.61690999008715,1
+in-process,single,1,"wall clock, whole call (with closing the client and analysing the new allocation)",40.81805198802613,1
+in-process,single,1,sum of the stage timers,20.85,1
+in-process,single,1,outside the stage timers: knowledge base load,12.71411799825728,1
+in-process,single,1,outside the stage timers: HTTP client set-up,0.052602001233026385,1
+in-process,single,1,outside the stage timers: HTTP client close,0.0037209829315543175,1
+in-process,single,1,outside the stage timers: analysis of the new allocation (after the responses),7.118073990568519,1
+in-process,single,1,"outside the stage timers: remainder (plan report, event loop)",0.07953701503574706,1
+in-process,single,2,"wall clock, graph input to recorded responses",41.58234299393371,1
+in-process,single,2,"wall clock, whole call (with closing the client and analysing the new allocation)",48.78716799430549,1
+in-process,single,2,sum of the stage timers,28.23,1
+in-process,single,2,outside the stage timers: knowledge base load,13.290334987686947,1
+in-process,single,2,outside the stage timers: HTTP client set-up,0.05427401629276574,1
+in-process,single,2,outside the stage timers: HTTP client close,0.0034200202208012342,1
+in-process,single,2,outside the stage timers: analysis of the new allocation (after the responses),7.121558010112494,1
+in-process,single,2,"outside the stage timers: remainder (plan report, event loop)",0.08758095999248283,1
+in-process,single,3,"wall clock, graph input to recorded responses",29.16066799662076,1
+in-process,single,3,"wall clock, whole call (with closing the client and analysing the new allocation)",36.010556999826804,1
+in-process,single,3,sum of the stage timers,16.87,1
+in-process,single,3,outside the stage timers: knowledge base load,12.228437000885606,1
+in-process,single,3,outside the stage timers: HTTP client set-up,0.05778900231234729,1
+in-process,single,3,outside the stage timers: HTTP client close,0.002169981598854065,1
+in-process,single,3,outside the stage timers: analysis of the new allocation (after the responses),6.7738189827650785,1
+in-process,single,3,"outside the stage timers: remainder (plan report, event loop)",0.0783420322649171,1
+in-process,single,4,"wall clock, graph input to recorded responses",30.344674014486372,1
+in-process,single,4,"wall clock, whole call (with closing the client and analysing the new allocation)",37.486646993784234,1
+in-process,single,4,sum of the stage timers,17.009999999999998,1
+in-process,single,4,outside the stage timers: knowledge base load,13.27212798059918,1
+in-process,single,4,outside the stage timers: HTTP client set-up,0.059049983974546194,1
+in-process,single,4,outside the stage timers: HTTP client close,0.0033609976526349783,1
+in-process,single,4,outside the stage timers: analysis of the new allocation (after the responses),7.055844005662948,1
+in-process,single,4,"outside the stage timers: remainder (plan report, event loop)",0.08626402589492699,1
+in-process,single,5,"wall clock, graph input to recorded responses",29.394382989266887,1
+in-process,single,5,"wall clock, whole call (with closing the client and analysing the new allocation)",36.46435699192807,1
+in-process,single,5,sum of the stage timers,13.71,1
+in-process,single,5,outside the stage timers: knowledge base load,15.612907998729497,1
+in-process,single,5,outside the stage timers: HTTP client set-up,0.055904005421325564,1
+in-process,single,5,outside the stage timers: HTTP client close,0.003362016286700964,1
+in-process,single,5,outside the stage timers: analysis of the new allocation (after the responses),6.9838959898334,1
+in-process,single,5,"outside the stage timers: remainder (plan report, event loop)",0.09828698165714655,1
+in-process,single,6,"wall clock, graph input to recorded responses",31.199319986626506,1
+in-process,single,6,"wall clock, whole call (with closing the client and analysing the new allocation)",38.993686001049355,1
+in-process,single,6,sum of the stage timers,17.96,1
+in-process,single,6,outside the stage timers: knowledge base load,13.181589980376884,1
+in-process,single,6,outside the stage timers: HTTP client set-up,0.052652001613751054,1
+in-process,single,6,outside the stage timers: HTTP client close,0.0034330005291849375,1
+in-process,single,6,outside the stage timers: analysis of the new allocation (after the responses),7.69610601128079,1
+in-process,single,6,"outside the stage timers: remainder (plan report, event loop)",0.09990500724874352,1
+in-process,single,7,"wall clock, graph input to recorded responses",31.034267012728378,1
+in-process,single,7,"wall clock, whole call (with closing the client and analysing the new allocation)",46.20736901415512,1
+in-process,single,7,sum of the stage timers,17.9,1
+in-process,single,7,outside the stage timers: knowledge base load,13.061003002803773,1
+in-process,single,7,outside the stage timers: HTTP client set-up,0.05538700497709215,1
+in-process,single,7,outside the stage timers: HTTP client close,0.008134986273944378,1
+in-process,single,7,outside the stage timers: analysis of the new allocation (after the responses),15.032012015581131,1
+in-process,single,7,"outside the stage timers: remainder (plan report, event loop)",0.15083200451918088,1
+in-process,single,8,"wall clock, graph input to recorded responses",33.37444001226686,1
+in-process,single,8,"wall clock, whole call (with closing the client and analysing the new allocation)",41.02548901573755,1
+in-process,single,8,sum of the stage timers,18.15,1
+in-process,single,8,outside the stage timers: knowledge base load,15.175612992607057,1
+in-process,single,8,outside the stage timers: HTTP client set-up,0.05135199171490967,1
+in-process,single,8,outside the stage timers: HTTP client close,0.003277003997936845,1
+in-process,single,8,outside the stage timers: analysis of the new allocation (after the responses),7.564461004221812,1
+in-process,single,8,"outside the stage timers: remainder (plan report, event loop)",0.08078602319583439,1
+in-process,single,9,"wall clock, graph input to recorded responses",27.448883978649974,1
+in-process,single,9,"wall clock, whole call (with closing the client and analysing the new allocation)",34.71820999402553,1
+in-process,single,9,sum of the stage timers,14.77,1
+in-process,single,9,outside the stage timers: knowledge base load,12.62921400484629,1
+in-process,single,9,outside the stage timers: HTTP client set-up,0.0530440011061728,1
+in-process,single,9,outside the stage timers: HTTP client close,0.0034920230973511934,1
+in-process,single,9,outside the stage timers: analysis of the new allocation (after the responses),7.185969006968662,1
+in-process,single,9,"outside the stage timers: remainder (plan report, event loop)",0.07649095800705297,1
+in-process,single,10,"wall clock, graph input to recorded responses",28.169536002678797,1
+in-process,single,10,"wall clock, whole call (with closing the client and analysing the new allocation)",35.9613090113271,1
+in-process,single,10,sum of the stage timers,14.67,1
+in-process,single,10,outside the stage timers: knowledge base load,13.441676972433925,1
+in-process,single,10,outside the stage timers: HTTP client set-up,0.05183101166039705,1
+in-process,single,10,outside the stage timers: HTTP client close,0.0032949901651591063,1
+in-process,single,10,outside the stage timers: analysis of the new allocation (after the responses),7.709437981247902,1
+in-process,single,10,"outside the stage timers: remainder (plan report, event loop)",0.08506805581971832,1
+in-process,single,11,"wall clock, graph input to recorded responses",26.53432500665076,1
+in-process,single,11,"wall clock, whole call (with closing the client and analysing the new allocation)",33.80498001934029,1
+in-process,single,11,sum of the stage timers,13.66,1
+in-process,single,11,outside the stage timers: knowledge base load,12.817287002690136,1
+in-process,single,11,outside the stage timers: HTTP client set-up,0.050996983190998435,1
+in-process,single,11,outside the stage timers: HTTP client close,0.003229011781513691,1
+in-process,single,11,outside the stage timers: analysis of the new allocation (after the responses),7.186116999946535,1
+in-process,single,11,"outside the stage timers: remainder (plan report, event loop)",0.08735002173110828,1
+in-process,single,12,"wall clock, graph input to recorded responses",26.02015098091215,1
+in-process,single,12,"wall clock, whole call (with closing the client and analysing the new allocation)",33.21349498583004,1
+in-process,single,12,sum of the stage timers,13.41,1
+in-process,single,12,outside the stage timers: knowledge base load,12.544983997941017,1
+in-process,single,12,outside the stage timers: HTTP client set-up,0.05117800901643932,1
+in-process,single,12,outside the stage timers: HTTP client close,0.002261018380522728,1
+in-process,single,12,outside the stage timers: analysis of the new allocation (after the responses),7.115082000382245,1
+in-process,single,12,"outside the stage timers: remainder (plan report, event loop)",0.08998996010981486,1
+in-process,single,13,"wall clock, graph input to recorded responses",28.577510005561635,1
+in-process,single,13,"wall clock, whole call (with closing the client and analysing the new allocation)",35.868228995241225,1
+in-process,single,13,sum of the stage timers,16.17,1
+in-process,single,13,outside the stage timers: knowledge base load,12.330339988693595,1
+in-process,single,13,outside the stage timers: HTTP client set-up,0.06008800119161606,1
+in-process,single,13,outside the stage timers: HTTP client close,0.0032739771995693445,1
+in-process,single,13,outside the stage timers: analysis of the new allocation (after the responses),7.207150978501886,1
+in-process,single,13,"outside the stage timers: remainder (plan report, event loop)",0.0973760496545566,1
+in-process,single,14,"wall clock, graph input to recorded responses",33.27527898363769,1
+in-process,single,14,"wall clock, whole call (with closing the client and analysing the new allocation)",40.35525498329662,1
+in-process,single,14,sum of the stage timers,20.99,1
+in-process,single,14,outside the stage timers: knowledge base load,12.22909998614341,1
+in-process,single,14,outside the stage timers: HTTP client set-up,0.05124500603415072,1
+in-process,single,14,outside the stage timers: HTTP client close,0.0035210105124861,1
+in-process,single,14,outside the stage timers: analysis of the new allocation (after the responses),6.993872986640781,1
+in-process,single,14,"outside the stage timers: remainder (plan report, event loop)",0.08751599396579124,1
+in-process,single,15,"wall clock, graph input to recorded responses",29.656646016519517,1
+in-process,single,15,"wall clock, whole call (with closing the client and analysing the new allocation)",36.7190350079909,1
+in-process,single,15,sum of the stage timers,16.89,1
+in-process,single,15,outside the stage timers: knowledge base load,12.707538000540808,1
+in-process,single,15,outside the stage timers: HTTP client set-up,0.05258197779767215,1
+in-process,single,15,outside the stage timers: HTTP client close,0.0036139972507953644,1
+in-process,single,15,outside the stage timers: analysis of the new allocation (after the responses),6.976264005061239,1
+in-process,single,15,"outside the stage timers: remainder (plan report, event loop)",0.08903702734038177,1
+in-process,single,16,"wall clock, graph input to recorded responses",27.838562993565574,1
+in-process,single,16,"wall clock, whole call (with closing the client and analysing the new allocation)",35.03876199829392,1
+in-process,single,16,sum of the stage timers,15.23,1
+in-process,single,16,outside the stage timers: knowledge base load,12.555775989312679,1
+in-process,single,16,outside the stage timers: HTTP client set-up,0.05557099939323962,1
+in-process,single,16,outside the stage timers: HTTP client close,0.0036080018617212772,1
+in-process,single,16,outside the stage timers: analysis of the new allocation (after the responses),7.115828979294747,1
+in-process,single,16,"outside the stage timers: remainder (plan report, event loop)",0.07797802843153434,1
+in-process,single,17,"wall clock, graph input to recorded responses",26.81787102483213,1
+in-process,single,17,"wall clock, whole call (with closing the client and analysing the new allocation)",34.242432011524215,1
+in-process,single,17,sum of the stage timers,14.129999999999999,1
+in-process,single,17,outside the stage timers: knowledge base load,12.60286700562574,1
+in-process,single,17,outside the stage timers: HTTP client set-up,0.07907400140538812,1
+in-process,single,17,outside the stage timers: HTTP client close,0.0031599774956703186,1
+in-process,single,17,outside the stage timers: analysis of the new allocation (after the responses),7.3440190171822906,1
+in-process,single,17,"outside the stage timers: remainder (plan report, event loop)",0.08331200981512765,1
+in-process,single,18,"wall clock, graph input to recorded responses",30.740371003048494,1
+in-process,single,18,"wall clock, whole call (with closing the client and analysing the new allocation)",38.35330900619738,1
+in-process,single,18,sum of the stage timers,17.89,1
+in-process,single,18,outside the stage timers: knowledge base load,12.782162986695766,1
+in-process,single,18,outside the stage timers: HTTP client set-up,0.05287499516271055,1
+in-process,single,18,outside the stage timers: HTTP client close,0.0034410040825605392,1
+in-process,single,18,outside the stage timers: analysis of the new allocation (after the responses),7.528663001721725,1
+in-process,single,18,"outside the stage timers: remainder (plan report, event loop)",0.09616701853461507,1
+in-process,single,19,"wall clock, graph input to recorded responses",27.29755299515091,1
+in-process,single,19,"wall clock, whole call (with closing the client and analysing the new allocation)",35.268184990854934,1
+in-process,single,19,sum of the stage timers,14.59,1
+in-process,single,19,outside the stage timers: knowledge base load,12.655227998038754,1
+in-process,single,19,outside the stage timers: HTTP client set-up,0.05016301292926073,1
+in-process,single,19,outside the stage timers: HTTP client close,0.0025909976102411747,1
+in-process,single,19,outside the stage timers: analysis of the new allocation (after the responses),7.836656994186342,1
+in-process,single,19,"outside the stage timers: remainder (plan report, event loop)",0.13354598809033646,1
+in-process,single,20,"wall clock, graph input to recorded responses",33.407812006771564,1
+in-process,single,20,"wall clock, whole call (with closing the client and analysing the new allocation)",40.45102899544872,1
+in-process,single,20,sum of the stage timers,20.8,1
+in-process,single,20,outside the stage timers: knowledge base load,12.553470995044336,1
+in-process,single,20,outside the stage timers: HTTP client set-up,0.05397200584411621,1
+in-process,single,20,outside the stage timers: HTTP client close,0.0032949901651591063,1
+in-process,single,20,outside the stage timers: analysis of the new allocation (after the responses),6.96020299801603,1
+in-process,single,20,"outside the stage timers: remainder (plan report, event loop)",0.08008800637908209,1
+in-process,single,21,"wall clock, graph input to recorded responses",31.67268101242371,1
+in-process,single,21,"wall clock, whole call (with closing the client and analysing the new allocation)",38.72914600651711,1
+in-process,single,21,sum of the stage timers,19.08,1
+in-process,single,21,outside the stage timers: knowledge base load,12.539518007542938,1
+in-process,single,21,outside the stage timers: HTTP client set-up,0.05080498522147536,1
+in-process,single,21,outside the stage timers: HTTP client close,0.003163993824273348,1
+in-process,single,21,outside the stage timers: analysis of the new allocation (after the responses),6.970569986151531,1
+in-process,single,21,"outside the stage timers: remainder (plan report, event loop)",0.08508903377689592,1
+in-process,single,22,"wall clock, graph input to recorded responses",30.36367701133713,1
+in-process,single,22,"wall clock, whole call (with closing the client and analysing the new allocation)",38.06426702067256,1
+in-process,single,22,sum of the stage timers,17.78,1
+in-process,single,22,outside the stage timers: knowledge base load,12.528833991382271,1
+in-process,single,22,outside the stage timers: HTTP client set-up,0.04920701030641794,1
+in-process,single,22,outside the stage timers: HTTP client close,0.0028930080588907003,1
+in-process,single,22,outside the stage timers: analysis of the new allocation (after the responses),7.619948999490589,1
+in-process,single,22,"outside the stage timers: remainder (plan report, event loop)",0.08338401143439,1
+in-process,single,23,"wall clock, graph input to recorded responses",42.28720400715247,1
+in-process,single,23,"wall clock, whole call (with closing the client and analysing the new allocation)",59.72402199404314,1
+in-process,single,23,sum of the stage timers,29.66,1
+in-process,single,23,outside the stage timers: knowledge base load,12.564639997435734,1
+in-process,single,23,outside the stage timers: HTTP client set-up,0.05118999979458749,1
+in-process,single,23,outside the stage timers: HTTP client close,0.011658994480967522,1
+in-process,single,23,outside the stage timers: analysis of the new allocation (after the responses),17.29138201335445,1
+in-process,single,23,"outside the stage timers: remainder (plan report, event loop)",0.1451509889774023,1
+in-process,single,24,"wall clock, graph input to recorded responses",46.680879982886836,1
+in-process,single,24,"wall clock, whole call (with closing the client and analysing the new allocation)",54.2713179893326,1
+in-process,single,24,sum of the stage timers,30.73,1
+in-process,single,24,outside the stage timers: knowledge base load,15.87060999008827,1
+in-process,single,24,outside the stage timers: HTTP client set-up,0.06622899672947824,1
+in-process,single,24,outside the stage timers: HTTP client close,0.0036860001273453236,1
+in-process,single,24,outside the stage timers: analysis of the new allocation (after the responses),7.499260012991726,1
+in-process,single,24,"outside the stage timers: remainder (plan report, event loop)",0.10153298939578193,1
+in-process,single,25,"wall clock, graph input to recorded responses",31.83624299708754,1
+in-process,single,25,"wall clock, whole call (with closing the client and analysing the new allocation)",47.05517701222561,1
+in-process,single,25,sum of the stage timers,15.37,1
+in-process,single,25,outside the stage timers: knowledge base load,16.35379798244685,1
+in-process,single,25,outside the stage timers: HTTP client set-up,0.09348400635644794,1
+in-process,single,25,outside the stage timers: HTTP client close,0.00435599940828979,1
+in-process,single,25,outside the stage timers: analysis of the new allocation (after the responses),15.045464999275282,1
+in-process,single,25,"outside the stage timers: remainder (plan report, event loop)",0.18807402473874646,1
+in-process,single,26,"wall clock, graph input to recorded responses",35.48130200942978,1
+in-process,single,26,"wall clock, whole call (with closing the client and analysing the new allocation)",42.82391502056271,1
+in-process,single,26,sum of the stage timers,16.68,1
+in-process,single,26,outside the stage timers: knowledge base load,18.727426999248564,1
+in-process,single,26,outside the stage timers: HTTP client set-up,0.06637698970735073,1
+in-process,single,26,outside the stage timers: HTTP client close,0.0035270059015601873,1
+in-process,single,26,outside the stage timers: analysis of the new allocation (after the responses),7.260293001309037,1
+in-process,single,26,"outside the stage timers: remainder (plan report, event loop)",0.08629102439619629,1
+in-process,single,27,"wall clock, graph input to recorded responses",27.667778980685398,1
+in-process,single,27,"wall clock, whole call (with closing the client and analysing the new allocation)",34.972044988535345,1
+in-process,single,27,sum of the stage timers,15.219999999999999,1
+in-process,single,27,outside the stage timers: knowledge base load,12.376105994917452,1
+in-process,single,27,outside the stage timers: HTTP client set-up,0.06539499736391008,1
+in-process,single,27,outside the stage timers: HTTP client close,0.0026189954951405525,1
+in-process,single,27,outside the stage timers: analysis of the new allocation (after the responses),7.22323200898245,1
+in-process,single,27,"outside the stage timers: remainder (plan report, event loop)",0.084692991776393,1
+in-process,single,28,"wall clock, graph input to recorded responses",31.48573500220664,1
+in-process,single,28,"wall clock, whole call (with closing the client and analysing the new allocation)",39.823018974857405,1
+in-process,single,28,sum of the stage timers,18.8,1
+in-process,single,28,outside the stage timers: knowledge base load,12.62094298726879,1
+in-process,single,28,outside the stage timers: HTTP client set-up,0.06500500603578985,1
+in-process,single,28,outside the stage timers: HTTP client close,0.0026919879019260406,1
+in-process,single,28,outside the stage timers: analysis of the new allocation (after the responses),8.25115802581422,1
+in-process,single,28,"outside the stage timers: remainder (plan report, event loop)",0.08322096783667732,1
+in-process,single,29,"wall clock, graph input to recorded responses",28.99783497559838,1
+in-process,single,29,"wall clock, whole call (with closing the client and analysing the new allocation)",36.23039397643879,1
+in-process,single,29,sum of the stage timers,16.23,1
+in-process,single,29,outside the stage timers: knowledge base load,12.704654014669359,1
+in-process,single,29,outside the stage timers: HTTP client set-up,0.053889001719653606,1
+in-process,single,29,outside the stage timers: HTTP client close,0.0031970266718417406,1
+in-process,single,29,outside the stage timers: analysis of the new allocation (after the responses),7.138143002521247,1
+in-process,single,29,"outside the stage timers: remainder (plan report, event loop)",0.10051093085668938,1
+in-process,multi,0,"wall clock, graph input to recorded responses",32.50013300566934,3
+in-process,multi,0,"wall clock, whole call (with closing the client and analysing the new allocation)",39.40932700061239,3
+in-process,multi,0,sum of the stage timers,19.46,3
+in-process,multi,0,outside the stage timers: knowledge base load,12.965970992809162,3
+in-process,multi,0,outside the stage timers: HTTP client set-up,0.057447003200650215,3
+in-process,multi,0,outside the stage timers: HTTP client close,0.0029700167942792177,3
+in-process,multi,0,outside the stage timers: analysis of the new allocation (after the responses),6.824342010077089,3
+in-process,multi,0,"outside the stage timers: remainder (plan report, event loop)",0.09859697773121212,3
+in-process,multi,1,"wall clock, graph input to recorded responses",37.27242100285366,3
+in-process,multi,1,"wall clock, whole call (with closing the client and analysing the new allocation)",44.48143899207935,3
+in-process,multi,1,sum of the stage timers,23.3,3
+in-process,multi,1,outside the stage timers: knowledge base load,13.903787999879569,3
+in-process,multi,1,outside the stage timers: HTTP client set-up,0.05720701301470399,3
+in-process,multi,1,outside the stage timers: HTTP client close,0.0029349757824093103,3
+in-process,multi,1,outside the stage timers: analysis of the new allocation (after the responses),7.120672991732135,3
+in-process,multi,1,"outside the stage timers: remainder (plan report, event loop)",0.09683601167052913,3
+in-process,multi,2,"wall clock, graph input to recorded responses",41.719033994013444,3
+in-process,multi,2,"wall clock, whole call (with closing the client and analysing the new allocation)",49.50589098734781,3
+in-process,multi,2,sum of the stage timers,27.91,3
+in-process,multi,2,outside the stage timers: knowledge base load,13.735796004766598,3
+in-process,multi,2,outside the stage timers: HTTP client set-up,0.05511398194357753,3
+in-process,multi,2,outside the stage timers: HTTP client close,0.019511993741616607,3
+in-process,multi,2,outside the stage timers: analysis of the new allocation (after the responses),7.637695991434157,3
+in-process,multi,2,"outside the stage timers: remainder (plan report, event loop)",0.14777301546186195,3
+in-process,multi,3,"wall clock, graph input to recorded responses",34.46561499731615,3
+in-process,multi,3,"wall clock, whole call (with closing the client and analysing the new allocation)",41.790207993471995,3
+in-process,multi,3,sum of the stage timers,21.02,3
+in-process,multi,3,outside the stage timers: knowledge base load,13.368449988774955,3
+in-process,multi,3,outside the stage timers: HTTP client set-up,0.05752200377173722,3
+in-process,multi,3,outside the stage timers: HTTP client close,0.0029570073820650578,3
+in-process,multi,3,outside the stage timers: analysis of the new allocation (after the responses),7.238853984745219,3
+in-process,multi,3,"outside the stage timers: remainder (plan report, event loop)",0.10242500879801852,3
+in-process,multi,4,"wall clock, graph input to recorded responses",36.175980989355594,3
+in-process,multi,4,"wall clock, whole call (with closing the client and analysing the new allocation)",45.440957008395344,3
+in-process,multi,4,sum of the stage timers,18.44,3
+in-process,multi,4,outside the stage timers: knowledge base load,17.67042701249011,3
+in-process,multi,4,outside the stage timers: HTTP client set-up,0.05376100307330489,3
+in-process,multi,4,outside the stage timers: HTTP client close,0.003329012542963028,3
+in-process,multi,4,outside the stage timers: analysis of the new allocation (after the responses),9.149792982498184,3
+in-process,multi,4,"outside the stage timers: remainder (plan report, event loop)",0.12364699779078236,3
+in-process,multi,5,"wall clock, graph input to recorded responses",34.41500899498351,3
+in-process,multi,5,"wall clock, whole call (with closing the client and analysing the new allocation)",42.83775799558498,3
+in-process,multi,5,sum of the stage timers,21.13,3
+in-process,multi,5,outside the stage timers: knowledge base load,13.207071024226025,3
+in-process,multi,5,outside the stage timers: HTTP client set-up,0.06822601426392794,3
+in-process,multi,5,outside the stage timers: HTTP client close,0.0020920124370604753,3
+in-process,multi,5,outside the stage timers: analysis of the new allocation (after the responses),8.33841401617974,3
+in-process,multi,5,"outside the stage timers: remainder (plan report, event loop)",0.09195492847822706,3
+in-process,multi,6,"wall clock, graph input to recorded responses",31.20048900018446,3
+in-process,multi,6,"wall clock, whole call (with closing the client and analysing the new allocation)",38.63634300068952,3
+in-process,multi,6,sum of the stage timers,18.39,3
+in-process,multi,6,outside the stage timers: knowledge base load,12.727611989248544,3
+in-process,multi,6,outside the stage timers: HTTP client set-up,0.06353802746161819,3
+in-process,multi,6,outside the stage timers: HTTP client close,0.03125501098111272,3
+in-process,multi,6,outside the stage timers: analysis of the new allocation (after the responses),7.303202000912279,3
+in-process,multi,6,"outside the stage timers: remainder (plan report, event loop)",0.12073597208596709,3
+in-process,multi,7,"wall clock, graph input to recorded responses",34.16270000161603,3
+in-process,multi,7,"wall clock, whole call (with closing the client and analysing the new allocation)",41.36621000361629,3
+in-process,multi,7,sum of the stage timers,19.96,3
+in-process,multi,7,outside the stage timers: knowledge base load,14.13066900568083,3
+in-process,multi,7,outside the stage timers: HTTP client set-up,0.061700004152953625,3
+in-process,multi,7,outside the stage timers: HTTP client close,0.0029049988370388746,3
+in-process,multi,7,outside the stage timers: analysis of the new allocation (after the responses),7.119735993910581,3
+in-process,multi,7,"outside the stage timers: remainder (plan report, event loop)",0.09120000103488479,3
+in-process,multi,8,"wall clock, graph input to recorded responses",43.70445598033257,3
+in-process,multi,8,"wall clock, whole call (with closing the client and analysing the new allocation)",51.91073697642423,3
+in-process,multi,8,sum of the stage timers,30.66,3
+in-process,multi,8,outside the stage timers: knowledge base load,12.980626983335242,3
+in-process,multi,8,outside the stage timers: HTTP client set-up,0.052925985073670745,3
+in-process,multi,8,outside the stage timers: HTTP client close,0.003543013008311391,3
+in-process,multi,8,outside the stage timers: analysis of the new allocation (after the responses),8.115756005281582,3
+in-process,multi,8,"outside the stage timers: remainder (plan report, event loop)",0.0978849897254257,3
+in-process,multi,9,"wall clock, graph input to recorded responses",38.53818599600345,3
+in-process,multi,9,"wall clock, whole call (with closing the client and analysing the new allocation)",45.91626601177268,3
+in-process,multi,9,sum of the stage timers,24.310000000000002,3
+in-process,multi,9,outside the stage timers: knowledge base load,14.145410998025909,3
+in-process,multi,9,outside the stage timers: HTTP client set-up,0.06974299321882427,3
+in-process,multi,9,outside the stage timers: HTTP client close,0.0035669945646077394,3
+in-process,multi,9,outside the stage timers: analysis of the new allocation (after the responses),7.286718988325447,3
+in-process,multi,9,"outside the stage timers: remainder (plan report, event loop)",0.10082603763788711,3
+in-process,multi,10,"wall clock, graph input to recorded responses",31.57305100467056,3
+in-process,multi,10,"wall clock, whole call (with closing the client and analysing the new allocation)",39.360775001114234,3
+in-process,multi,10,sum of the stage timers,16.11,3
+in-process,multi,10,outside the stage timers: knowledge base load,15.407824976136908,3
+in-process,multi,10,outside the stage timers: HTTP client set-up,0.05478199454955757,3
+in-process,multi,10,outside the stage timers: HTTP client close,0.0032149837352335453,3
+in-process,multi,10,outside the stage timers: analysis of the new allocation (after the responses),7.651849999092519,3
+in-process,multi,10,"outside the stage timers: remainder (plan report, event loop)",0.13310304760001657,3
+in-process,multi,11,"wall clock, graph input to recorded responses",34.476596978493035,3
+in-process,multi,11,"wall clock, whole call (with closing the client and analysing the new allocation)",42.244882992235944,3
+in-process,multi,11,sum of the stage timers,20.13,3
+in-process,multi,11,outside the stage timers: knowledge base load,14.282403979450464,3
+in-process,multi,11,outside the stage timers: HTTP client set-up,0.05400300142355263,3
+in-process,multi,11,outside the stage timers: HTTP client close,0.0024930050130933523,3
+in-process,multi,11,outside the stage timers: analysis of the new allocation (after the responses),7.681274990318343,3
+in-process,multi,11,"outside the stage timers: remainder (plan report, event loop)",0.0947080160304914,3
+in-process,multi,12,"wall clock, graph input to recorded responses",33.630331978201866,3
+in-process,multi,12,"wall clock, whole call (with closing the client and analysing the new allocation)",40.621876978548244,3
+in-process,multi,12,sum of the stage timers,19.86,3
+in-process,multi,12,outside the stage timers: knowledge base load,13.683003024198115,3
+in-process,multi,12,outside the stage timers: HTTP client set-up,0.06687999120913446,3
+in-process,multi,12,outside the stage timers: HTTP client close,0.0029180082492530346,3
+in-process,multi,12,outside the stage timers: analysis of the new allocation (after the responses),6.9059810193721205,3
+in-process,multi,12,"outside the stage timers: remainder (plan report, event loop)",0.10309493551962134,3
+in-process,multi,13,"wall clock, graph input to recorded responses",35.897381021641195,3
+in-process,multi,13,"wall clock, whole call (with closing the client and analysing the new allocation)",43.11953199794516,3
+in-process,multi,13,sum of the stage timers,22.44,3
+in-process,multi,13,outside the stage timers: knowledge base load,13.386550010181963,3
+in-process,multi,13,outside the stage timers: HTTP client set-up,0.054378993809223175,3
+in-process,multi,13,outside the stage timers: HTTP client close,0.003141991328448057,3
+in-process,multi,13,outside the stage timers: analysis of the new allocation (after the responses),7.132366008590907,3
+in-process,multi,13,"outside the stage timers: remainder (plan report, event loop)",0.10309499403461686,3
+in-process,multi,14,"wall clock, graph input to recorded responses",33.55860500596464,3
+in-process,multi,14,"wall clock, whole call (with closing the client and analysing the new allocation)",40.839744004188105,3
+in-process,multi,14,sum of the stage timers,19.72,3
+in-process,multi,14,outside the stage timers: knowledge base load,13.783614005660638,3
+in-process,multi,14,outside the stage timers: HTTP client set-up,0.05314298323355615,3
+in-process,multi,14,outside the stage timers: HTTP client close,0.002449000021442771,3
+in-process,multi,14,outside the stage timers: analysis of the new allocation (after the responses),7.199012994533405,3
+in-process,multi,14,"outside the stage timers: remainder (plan report, event loop)",0.08152502073906476,3
+in-process,multi,15,"wall clock, graph input to recorded responses",29.936156992334872,3
+in-process,multi,15,"wall clock, whole call (with closing the client and analysing the new allocation)",37.01927699148655,3
+in-process,multi,15,sum of the stage timers,17.68,3
+in-process,multi,15,outside the stage timers: knowledge base load,12.204478989588097,3
+in-process,multi,15,outside the stage timers: HTTP client set-up,0.05169201176613569,3
+in-process,multi,15,outside the stage timers: HTTP client close,0.0031600065995007753,3
+in-process,multi,15,outside the stage timers: analysis of the new allocation (after the responses),6.995217001531273,3
+in-process,multi,15,"outside the stage timers: remainder (plan report, event loop)",0.08472898200154333,3
+in-process,multi,16,"wall clock, graph input to recorded responses",32.08032899419777,3
+in-process,multi,16,"wall clock, whole call (with closing the client and analysing the new allocation)",39.0684439917095,3
+in-process,multi,16,sum of the stage timers,19.599999999999998,3
+in-process,multi,16,outside the stage timers: knowledge base load,12.405754998326302,3
+in-process,multi,16,outside the stage timers: HTTP client set-up,0.05962100112810731,3
+in-process,multi,16,outside the stage timers: HTTP client close,0.003295979695394635,3
+in-process,multi,16,outside the stage timers: analysis of the new allocation (after the responses),6.893083016620949,3
+in-process,multi,16,"outside the stage timers: remainder (plan report, event loop)",0.10668899593875025,3
+in-process,multi,17,"wall clock, graph input to recorded responses",32.63665398117155,3
+in-process,multi,17,"wall clock, whole call (with closing the client and analysing the new allocation)",40.41635699104518,3
+in-process,multi,17,sum of the stage timers,19.669999999999998,3
+in-process,multi,17,outside the stage timers: knowledge base load,12.897813023300841,3
+in-process,multi,17,outside the stage timers: HTTP client set-up,0.0674150069244206,3
+in-process,multi,17,outside the stage timers: HTTP client close,0.003488006768748164,3
+in-process,multi,17,outside the stage timers: analysis of the new allocation (after the responses),7.6892710058018565,3
+in-process,multi,17,"outside the stage timers: remainder (plan report, event loop)",0.0883699482493121,3
+in-process,multi,18,"wall clock, graph input to recorded responses",34.152954001910985,3
+in-process,multi,18,"wall clock, whole call (with closing the client and analysing the new allocation)",41.30442801397294,3
+in-process,multi,18,sum of the stage timers,21.1,3
+in-process,multi,18,outside the stage timers: knowledge base load,12.993307987926528,3
+in-process,multi,18,outside the stage timers: HTTP client set-up,0.053638010285794735,3
+in-process,multi,18,outside the stage timers: HTTP client close,0.002916989615187049,3
+in-process,multi,18,outside the stage timers: analysis of the new allocation (after the responses),7.064930017804727,3
+in-process,multi,18,"outside the stage timers: remainder (plan report, event loop)",0.08963500834070004,3
+in-process,multi,19,"wall clock, graph input to recorded responses",27.718644007109106,3
+in-process,multi,19,"wall clock, whole call (with closing the client and analysing the new allocation)",34.837774001061916,3
+in-process,multi,19,sum of the stage timers,15.43,3
+in-process,multi,19,outside the stage timers: knowledge base load,12.234866997459903,3
+in-process,multi,19,outside the stage timers: HTTP client set-up,0.05343099473975599,3
+in-process,multi,19,outside the stage timers: HTTP client close,0.002230983227491379,3
+in-process,multi,19,outside the stage timers: analysis of the new allocation (after the responses),7.039995020022616,3
+in-process,multi,19,"outside the stage timers: remainder (plan report, event loop)",0.07725000561215012,3
+in-process,multi,20,"wall clock, graph input to recorded responses",32.98775097937323,3
+in-process,multi,20,"wall clock, whole call (with closing the client and analysing the new allocation)",39.94051498011686,3
+in-process,multi,20,sum of the stage timers,20.28,3
+in-process,multi,20,outside the stage timers: knowledge base load,12.65020199934952,3
+in-process,multi,20,outside the stage timers: HTTP client set-up,0.05304798833094537,3
+in-process,multi,20,outside the stage timers: HTTP client close,0.0029520015232264996,3
+in-process,multi,20,outside the stage timers: analysis of the new allocation (after the responses),6.85777302714996,3
+in-process,multi,20,"outside the stage timers: remainder (plan report, event loop)",0.09653996376320606,3
+in-process,multi,21,"wall clock, graph input to recorded responses",34.23638001549989,3
+in-process,multi,21,"wall clock, whole call (with closing the client and analysing the new allocation)",41.93317799945362,3
+in-process,multi,21,sum of the stage timers,21.6,3
+in-process,multi,21,outside the stage timers: knowledge base load,12.564550008391961,3
+in-process,multi,21,outside the stage timers: HTTP client set-up,0.05683599738404155,3
+in-process,multi,21,outside the stage timers: HTTP client close,0.00424898462370038,3
+in-process,multi,21,outside the stage timers: analysis of the new allocation (after the responses),7.60665099369362,3
+in-process,multi,21,"outside the stage timers: remainder (plan report, event loop)",0.10089201536029435,3
+in-process,multi,22,"wall clock, graph input to recorded responses",56.585693993838504,3
+in-process,multi,22,"wall clock, whole call (with closing the client and analysing the new allocation)",79.53337099752389,3
+in-process,multi,22,sum of the stage timers,44.18,3
+in-process,multi,22,outside the stage timers: knowledge base load,12.334651983110234,3
+in-process,multi,22,outside the stage timers: HTTP client set-up,0.05140798748470843,3
+in-process,multi,22,outside the stage timers: HTTP client close,0.00877000275067985,3
+in-process,multi,22,outside the stage timers: analysis of the new allocation (after the responses),22.767034999560565,3
+in-process,multi,22,"outside the stage timers: remainder (plan report, event loop)",0.19150602461770205,3
+in-process,multi,23,"wall clock, graph input to recorded responses",44.69945401069708,3
+in-process,multi,23,"wall clock, whole call (with closing the client and analysing the new allocation)",51.846103015122935,3
+in-process,multi,23,sum of the stage timers,27.099999999999998,3
+in-process,multi,23,outside the stage timers: knowledge base load,17.536532977828756,3
+in-process,multi,23,outside the stage timers: HTTP client set-up,0.05518598482012749,3
+in-process,multi,23,outside the stage timers: HTTP client close,0.003350985934957862,3
+in-process,multi,23,outside the stage timers: analysis of the new allocation (after the responses),7.055348978610709,3
+in-process,multi,23,"outside the stage timers: remainder (plan report, event loop)",0.09568408792838667,3
+in-process,multi,24,"wall clock, graph input to recorded responses",34.63118599029258,3
+in-process,multi,24,"wall clock, whole call (with closing the client and analysing the new allocation)",41.70468598022126,3
+in-process,multi,24,sum of the stage timers,22.13,3
+in-process,multi,24,outside the stage timers: knowledge base load,12.446538981748745,3
+in-process,multi,24,outside the stage timers: HTTP client set-up,0.05040099495090544,3
+in-process,multi,24,outside the stage timers: HTTP client close,0.003877008566632867,3
+in-process,multi,24,outside the stage timers: analysis of the new allocation (after the responses),6.978650024393573,3
+in-process,multi,24,"outside the stage timers: remainder (plan report, event loop)",0.09521897056140105,3
+in-process,multi,25,"wall clock, graph input to recorded responses",34.84517298056744,3
+in-process,multi,25,"wall clock, whole call (with closing the client and analysing the new allocation)",41.617666982347146,3
+in-process,multi,25,sum of the stage timers,22.9,3
+in-process,multi,25,outside the stage timers: knowledge base load,11.874849995365366,3
+in-process,multi,25,outside the stage timers: HTTP client set-up,0.05160400178283453,3
+in-process,multi,25,outside the stage timers: HTTP client close,0.003581022610887885,3
+in-process,multi,25,outside the stage timers: analysis of the new allocation (after the responses),6.6804429807234555,3
+in-process,multi,25,"outside the stage timers: remainder (plan report, event loop)",0.1071889818646028,3
+in-process,multi,26,"wall clock, graph input to recorded responses",31.12062899162993,3
+in-process,multi,26,"wall clock, whole call (with closing the client and analysing the new allocation)",37.84985499805771,3
+in-process,multi,26,sum of the stage timers,18.21,3
+in-process,multi,26,outside the stage timers: knowledge base load,12.848396989284083,3
+in-process,multi,26,outside the stage timers: HTTP client set-up,0.0500759924761951,3
+in-process,multi,26,outside the stage timers: HTTP client close,0.002943997969850898,3
+in-process,multi,26,outside the stage timers: analysis of the new allocation (after the responses),6.648124021012336,3
+in-process,multi,26,"outside the stage timers: remainder (plan report, event loop)",0.09031399731524203,3
+in-process,multi,27,"wall clock, graph input to recorded responses",33.54835498612374,3
+in-process,multi,27,"wall clock, whole call (with closing the client and analysing the new allocation)",40.58883900870569,3
+in-process,multi,27,sum of the stage timers,18.779999999999998,3
+in-process,multi,27,outside the stage timers: knowledge base load,14.711416006321087,3
+in-process,multi,27,outside the stage timers: HTTP client set-up,0.05194600089453161,3
+in-process,multi,27,outside the stage timers: HTTP client close,0.0021900050342082977,3
+in-process,multi,27,outside the stage timers: analysis of the new allocation (after the responses),6.962583982385695,3
+in-process,multi,27,"outside the stage timers: remainder (plan report, event loop)",0.08070301407017055,3
+in-process,multi,28,"wall clock, graph input to recorded responses",30.44964000582695,3
+in-process,multi,28,"wall clock, whole call (with closing the client and analysing the new allocation)",37.369144993135706,3
+in-process,multi,28,sum of the stage timers,18.02,3
+in-process,multi,28,outside the stage timers: knowledge base load,12.366784998448566,3
+in-process,multi,28,outside the stage timers: HTTP client set-up,0.05921800038777292,3
+in-process,multi,28,outside the stage timers: HTTP client close,0.0027249916456639767,3
+in-process,multi,28,outside the stage timers: analysis of the new allocation (after the responses),6.837801018264145,3
+in-process,multi,28,"outside the stage timers: remainder (plan report, event loop)",0.08261598438955886,3
+in-process,multi,29,"wall clock, graph input to recorded responses",30.67911000107415,3
+in-process,multi,29,"wall clock, whole call (with closing the client and analysing the new allocation)",37.579355004709214,3
+in-process,multi,29,sum of the stage timers,18.439999999999998,3
+in-process,multi,29,outside the stage timers: knowledge base load,12.179266021121293,3
+in-process,multi,29,outside the stage timers: HTTP client set-up,0.059304991737008095,3
+in-process,multi,29,outside the stage timers: HTTP client close,0.0029040093068033457,3
+in-process,multi,29,outside the stage timers: analysis of the new allocation (after the responses),6.809939979575574,3
+in-process,multi,29,"outside the stage timers: remainder (plan report, event loop)",0.0879400029685371,3

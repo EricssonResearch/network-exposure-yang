@@ -1,0 +1,120 @@
+procedure,request,item,statement,source_clause,status
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),pre,"the API invoker holds onboarding enrolment information with an onboarding credential (context, not a fact of the model)",S3 6.1 step 1,V
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),pre,the API invoker is not yet a recognised user of the CAPIF,S1 8.1.3 pre-condition 1,V
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),effects,+onboarded: API invoker profile with an identity at the CAPIF core function,S1 8.1.3 step 2,V
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),procedure_feedback,201 with the API invoker identity; or acceptance and a later notification of completion,S2 5.5.2.4; response codes S12,V/U
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),effect_feedback,none in the network (authorisation plane),,I
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),release,"Offboard_API_Invoker, DELETE of the invoker resource; all authorisations of the invoker are revoked",S1 8.2.3 step 2; S2 5.5.2.3.2,V
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),lifetime,none read,,U
+capif-onboard,POST /api-invoker-management/v1/onboardedInvokers (Onboard_API_Invoker),emulation,a second onboarding with the same public key creates a second profile,,E
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),pre,onboarded: the API invoker is onboarded and has received an API invoker identity,S1 8.7.3 pre-condition 1,V
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),pre,api-invoker-id is a mandatory query parameter,S12,U
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),effects,"+discovered: the invoker holds the interface details of the published service APIs (knowledge of the client, no resource at the server)",S1 8.7.3,V
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),procedure_feedback,200 with the service API descriptions,S12,U
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),effect_feedback,none,,I
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),release,none (no server state),,I
+capif-discover,GET /service-apis/v1/allServiceAPIs?api-invoker-id=... (Discover_Service_API),lifetime,none,,I
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),pre,onboarded,S3 6.3.1.2 pre-condition 1,V
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),pre,discovered: the request contains the unique interface details of the service APIs,S2 5.6.2.2.2,V
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),pre,these interface details are those returned by service discovery,,I
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),effects,+secctx: 'Individual trusted API invoker' resource with the selected security method per exposing function,S2 5.6.2.2.2,V
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),procedure_feedback,response with the security method information and the resource URI,S2 5.6.2.2.2 item 4,V
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),effect_feedback,none,,I
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),release,DELETE of the resource,S12,U
+capif-security,PUT /capif-security/v1/trustedInvokers/{apiInvokerId} (Obtain_Security_Method),lifetime,the response may include the validity time of the credentials,S3 6.3.1.2,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",pre,secctx: {securityId} is the resource created during obtain security method,S2 5.6.2.3.2,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",pre,onboarded,S1 8.11.3 pre-condition,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",effects,+token: access token for the exposing functions of the security context,S2 5.6.2.3.2; S3 6.5.2.3,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",effects,one token covers all exposing functions named in the scope,S2 5.6.2.3.2 (scope: list of AEF identifiers and API names),V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",procedure_feedback,"200 with access token, token type and expiration time; 400 with an error object on failure",S2 5.6.2.3.2,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",effect_feedback,none,,I
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",release,none by the invoker (expiry; revocation by the exposing function),S2 5.6.2.5,V
+capif-token,"POST /capif-security/v1/securities/{securityId}/token (Obtain_Authorization, OAuth 2.0 client credentials)",lifetime,expires_in of the token response,S2 5.6.2.3.2,V
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",pre,client registered at the authorisation server (context),S7 clause 6,V
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",effects,+otoken: a client shall obtain a token prior to consuming the northbound APIs,S7 clause 6,V
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",procedure_feedback,token response,"RFC 6749, not read",U
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",effect_feedback,none,,I
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",release,none,,I
+oauth-token,"POST /oauth2/token (OAuth 2.0 client credentials, NEF without CAPIF)",lifetime,expires_in,"RFC 6749, not read",U
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),pre,"API consumer onboarded at the API provider, flow agreed at onboarding (context)",S9 info.description,V
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),effects,+ctoken: access token with the scopes of the API,"S9, S10 security scopes; S11 list of flows",V
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),procedure_feedback,token response,not read,U
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),effect_feedback,none,,I
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),release,none,,I
+camara-token,POST /oauth2/token (client credentials; CAMARA also defines the OIDC authorisation code and CIBA flows),lifetime,token lifetime,not read,U
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),pre,token: IM-S is an instance of CAPIF-2; with CAPIF the VAL server negotiates the security method before invoking a SEAL API,S4 12.2.5.5; S6 5.1.1.8,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),effects,"+improv: the identity management server stores the VAL user identities per VAL service, to support VAL user authentication",S4 12.3.4.2,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),effects,a SEAL client presents an access token to the SEAL server for each service,S6 5.2.2,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),effects,"therefore UE-based location reports require the provisioned identity (rule E:loc <= lmsub, improv, conn)",,I
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),procedure_feedback,provisioning response,S4 12.3.4.2 step 2,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),procedure_feedback,resource URI /ss-ipp/<apiVersion>/configurations,S5 clause 7 (resource list),V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),effect_feedback,none of its own; visible only through the location reports,,I
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),release,delete VAL server provisioning,S4 12.3.4.5,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),lifetime,user tokens issued by the identity management server expire (expires_in),S6 A.4.2.5,V
+seal-im,POST /ss-ipp/v1/configurations (identity management: VAL server provisioning),emulation,a second provisioning creates a second configuration,,E
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",pre,token: the location management server shall check if the VAL server is authorised; LM-S is an instance of CAPIF-2,"S4 9.3.7 step 2, 9.2.5.5; S5 5.2.2",V
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",effects,+lmsub; E:loc when the UE is connected and its identity is provisioned (UE-based reporting through the location management client),S4 9.3.7 steps 2-3; identity: see seal-im,V/I
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",procedure_feedback,subscription response with the subscription status,S4 9.3.7 step 5,V
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",effect_feedback,location notifications; the notification carries the subscription identifier,S5 7.5.1.4.2.3,V
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",release,location information unsubscribe,S4 9.3.16,V
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",lifetime,not read,,U
+seal-lm,"POST /ss-events/v1/subscriptions, event LM_LOCATION_INFO_CHANGE (location information subscription)",emulation,a repeated subscription creates a second subscription,,E
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),pre,token: the NRM server verifies the identity of the VAL server and checks its authorisation; NRM-S is an instance of CAPIF-2,S5 5.5.1.2.3.2; S4 14.2.5.5,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),effects,+nra; E:gbr when the UE has a PDU session (the NRM server retrieves the UE IP address and initiates the PCC procedures),S4 14.3.3.3.1.2 step 3,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),procedure_feedback,response with information on the fulfilment of the request,S4 14.3.3.3.1.2 step 4,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),effect_feedback,QoS measurements / monitoring reports,S4 14.3.3.4,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),release,DELETE of the individual unicast subscription,S5 7.4.1.2.5.3.2,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),release,no GET on the collection: a subscription whose identifier is lost cannot be found,S5 7.4.1.2.4.3 (POST only),V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),lifetime,attribute duration (absolute time); when omitted the resource is valid forever,S5 Table 7.4.1.4.2.3-1,V
+seal-nra,POST /ss-nra/v1/unicast-subscriptions (Request_Unicast_Resource / network resource adaptation),emulation,a second session of the same procedure for the same UE is refused with 409 (behaviour of the original server),,E
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),pre,token: authorisation check by the NRM server,S5 5.5.3.2.2.2,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),pre,no ordering against the QoS request: the subscription is sent in conjunction with a request for unicast resources or when the unicast QoS connection is already established,S4 14.3.3.4.1.2 step 1,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),effects,+nrmmon; E:mon when the UE has an established connection,S4 14.3.3.4.1.2 pre-condition,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),procedure_feedback,subscription response with the subscription status,S4 14.3.3.4.1.2 step 3,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),effect_feedback,monitoring reports; the report type has no subscription identifier,S5 Table 7.4.2.4.2.2-1,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),release,DELETE of the individual subscription,S5 7.4.2.2.3.3.1,V
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),lifetime,not read,,U
+seal-nrm,POST /ss-nrm/v1/subscriptions (Subscribe_Unicast_QoS_Monitoring),emulation,a repeated subscription creates a second subscription,,E
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),pre,token: OAuth 2.0 token obtained before the APIs are consumed; with CAPIF the security method is negotiated before invoking,"S7 clause 6, 7.2",V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),effects,+nefqos; E:gbr for the UE IP address given in the request (resource created only after the policy function accepted),S7 4.4.13; S8 4.4.9.2,V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),procedure_feedback,201 with Location; the AF can assume a successful resource allocation until a FAILED_RESOURCES_ALLOCATION event,S7 4.4.13 NOTE 4,V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),effect_feedback,user-plane event notifications with a link to the subscription (transaction),S7 5.14.2.1.4,V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),release,DELETE of the individual subscription,S7 4.4.13,V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),release,GET on the collection lists the AF's active subscriptions,S7 5.14.3.2.3.1,V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),lifetime,optional qosDuration / qosInactInt; termination with the PDU session,"S7 5.14.2.1.2, 4.4.13",V
+nef-qos,POST /3gpp-as-session-with-qos/v1/{afId}/subscriptions (AsSessionWithQoS),emulation,a second session of the same procedure for the same UE is refused with 409 (behaviour of the original server),,E
+nef-qosmon,as nef-qos with qosMonInfo in the same request,pre,as nef-qos,,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,effects,"+nefqos, +nefmon: attribute qosMonInfo of the subscription",S7 5.14.2.1.2,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,effects,reporting behaviour of qosMonInfo,,U
+nef-qosmon,as nef-qos with qosMonInfo in the same request,procedure_feedback,201 with Location; the AF can assume a successful resource allocation until a FAILED_RESOURCES_ALLOCATION event,S7 4.4.13 NOTE 4,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,effect_feedback,user-plane event notifications with a link to the subscription (transaction),S7 5.14.2.1.4,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,release,DELETE of the individual subscription,S7 4.4.13,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,release,GET on the collection lists the AF's active subscriptions,S7 5.14.3.2.3.1,V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,lifetime,optional qosDuration / qosInactInt; termination with the PDU session,"S7 5.14.2.1.2, 4.4.13",V
+nef-qosmon,as nef-qos with qosMonInfo in the same request,emulation,a second session of the same procedure for the same UE is refused with 409 (behaviour of the original server),,E
+nef-mon,PATCH of the individual subscription with qosMonInfo,pre,token; nefqos: the individual subscription exists,"S7 4.4.13 (PATCH), 5.14.2.1.3",V
+nef-mon,PATCH of the individual subscription with qosMonInfo,effects,+nefmon,S7 5.14.2.1.3,V
+nef-mon,PATCH of the individual subscription with qosMonInfo,procedure_feedback,201 with Location; the AF can assume a successful resource allocation until a FAILED_RESOURCES_ALLOCATION event,S7 4.4.13 NOTE 4,V
+nef-mon,PATCH of the individual subscription with qosMonInfo,effect_feedback,user-plane event notifications with a link to the subscription (transaction),S7 5.14.2.1.4,V
+nef-mon,PATCH of the individual subscription with qosMonInfo,release,DELETE of the individual subscription,S7 4.4.13,V
+nef-mon,PATCH of the individual subscription with qosMonInfo,release,GET on the collection lists the AF's active subscriptions,S7 5.14.3.2.3.1,V
+nef-mon,PATCH of the individual subscription with qosMonInfo,lifetime,optional qosDuration / qosInactInt; termination with the PDU session,"S7 5.14.2.1.2, 4.4.13",V
+nef-mon,PATCH of the individual subscription with qosMonInfo,emulation,a second session of the same procedure for the same UE is refused with 409 (behaviour of the original server),,E
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",pre,token (as nef-qos),"S7 clause 6, 7.2",V
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",effects,+nefloc; E:loc from the core network (no identity provisioning involved),"S7 4.4.2, 5.3.2",V/I
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",procedure_feedback,response with the created subscription resource (status code not read),S7 4.4.2,V/U
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",effect_feedback,monitoring event reports with a link to the subscription,S7 4.4.2.3,V
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",release,DELETE of the individual subscription; GET on the collection,"S7 5.3.3.3.3.5, API summary",V
+nef-loc,"POST /3gpp-monitoring-event/v1/{afId}/subscriptions, monitoringType LOCATION_REPORTING",lifetime,"maximumNumberOfReports, monitorExpireTime: the subscription is deleted when reached",S7 4.4.2.3,V
+camara-qod,POST /quality-on-demand/v1/sessions,pre,ctoken with scope quality-on-demand:sessions:create; device identifier in the request with a two-legged token,S9 createSession,V
+camara-qod,POST /quality-on-demand/v1/sessions,effects,"+qod; E:gbr; qosStatus REQUESTED, AVAILABLE or UNAVAILABLE",S9 createSession,V
+camara-qod,POST /quality-on-demand/v1/sessions,procedure_feedback,201 with the session; 409 on a conflict with an existing session for the same device,S9 responses,V
+camara-qod,POST /quality-on-demand/v1/sessions,effect_feedback,QOS_STATUS_CHANGED notifications (AVAILABLE / UNAVAILABLE with statusInfo),S9 createSession,V
+camara-qod,POST /quality-on-demand/v1/sessions,release,DELETE /sessions/{sessionId}; POST /retrieve-sessions finds the sessions of a device,S9,V
+camara-qod,POST /quality-on-demand/v1/sessions,lifetime,duration is mandatory; the session ends with statusInfo DURATION_EXPIRED; POST /sessions/{id}/extend,S9,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,pre,ctoken with the geofencing-subscriptions scopes,S10,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,effects,+geoloc; E:loc as area-entered / area-left events (not periodic positions),S10,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,procedure_feedback,201 with the subscription,S10,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,effect_feedback,event notifications,S10,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,release,DELETE /subscriptions/{id}; GET /subscriptions lists them,S10,V
+camara-loc,POST /geofencing-subscriptions/v0.4/subscriptions,lifetime,"subscriptionExpireTime, subscriptionMaxEvents; subscription-ends event with the termination reason",S10,V

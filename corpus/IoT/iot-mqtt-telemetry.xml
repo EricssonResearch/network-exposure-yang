@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- IoT MQTT Telemetry pipeline (canonical example)
+     Layers: device-layer (sensor + edge), network-layer (gateway, broker), application-layer (consumer app)
+     Control loop: app subscription request → broker → device publish path; feedback: telemetry events back to app.
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+  <ncl:network-control-loops>
+    <ncl:id>cl-1</ncl:id>
+    <!-- Control: App subscribes to topic via broker gateway -->
+    <ncl:controller>
+      <ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>telemetry-consumer-app</ncl:source-node>
+          <ncl:source-tp>telemetry-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>mqtt-broker</ncl:dest-node>
+          <ncl:dest-tp>mqtt-broker-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <!-- Procedure: Broker authorizes via gateway/policy (optional) -->
+    <ncl:controller>
+      <ncl:link-id>c2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>mqtt-broker</ncl:source-node>
+          <ncl:source-tp>mqtt-broker-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>iot-gateway</ncl:dest-node>
+          <ncl:dest-tp>iot-gateway-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <!-- Feedback: Telemetry events → broker → app consumer -->
+    <ncl:feedback>
+      <ncl:link-id>f1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>sensor-1</ncl:source-node>
+          <ncl:source-tp>sensor-1-radio</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>mqtt-broker</ncl:dest-node>
+          <ncl:dest-tp>mqtt-broker-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+    <ncl:feedback>
+      <ncl:link-id>f2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>mqtt-broker</ncl:source-node>
+          <ncl:source-tp>mqtt-broker-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>telemetry-consumer-app</ncl:dest-node>
+          <ncl:dest-tp>telemetry-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer: sensor + edge box (supporting) -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+    </network-types>
+    <node>
+      <node-id>sensor-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>sensor-1-radio</nt:tp-id>
+      </nt:termination-point>
+    </node>
+    <node>
+      <node-id>edge-box-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>edge-box-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+  </network>
+
+  <!-- Network Layer: gateway and broker -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>iot-gateway</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>edge-box-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>iot-gateway-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>mqtt-broker</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>edge-box-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>mqtt-broker-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <nt:link>
+      <nt:link-id>sensor-to-broker</nt:link-id>
+      <nt:source>
+        <nt:source-node>sensor-1</nt:source-node>
+        <nt:source-tp>sensor-1-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>mqtt-broker</nt:dest-node>
+        <nt:dest-tp>mqtt-broker-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <nt:link>
+      <nt:link-id>gateway-to-broker</nt:link-id>
+      <nt:source>
+        <nt:source-node>iot-gateway</nt:source-node>
+        <nt:source-tp>iot-gateway-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>mqtt-broker</nt:dest-node>
+        <nt:dest-tp>mqtt-broker-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Application Layer: consumer app -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>telemetry-consumer-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>mqtt-broker</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>telemetry-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <nt:link>
+      <nt:link-id>app-to-broker</nt:link-id>
+      <nt:source>
+        <nt:source-node>telemetry-consumer-app</nt:source-node>
+        <nt:source-tp>telemetry-app-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>mqtt-broker</nt:dest-node>
+        <nt:dest-tp>mqtt-broker-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+</networks>

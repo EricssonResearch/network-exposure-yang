@@ -1,0 +1,117 @@
+family,test_set,variant,method,n_common,total_cost_ratio_common,success
+main,in-distribution,rules,Rule table,145,,0.5933333333333334
+main,in-distribution,rules_graph,Catalogue search,145,,0.6933333333333334
+main,in-distribution,rule_zone,Rule table (zone-aware),145,,0.6133333333333333
+main,in-distribution,rule_zone_load,Rule table + capacity rule,145,,0.6466666666666666
+main,in-distribution,rule_zone_load_a1,Rule table + capacity rule + authored fixes,145,1.4593560009006978,0.9866666666666667
+main,in-distribution,exact_20,Exact solver (20 s),145,1.0001125872551226,1.0
+main,in-distribution,agent,RL agent,145,1.4681378068002702,0.9880000000000001
+main,in-distribution,agent_r3,"RL agent, up to three rollouts",145,1.4681378068002702,0.9986666666666666
+main,unseen procedure family,rules,Rule table,146,,0.5
+main,unseen procedure family,rules_graph,Catalogue search,146,,0.5333333333333333
+main,unseen procedure family,rule_zone,Rule table (zone-aware),146,,0.48
+main,unseen procedure family,rule_zone_load,Rule table + capacity rule,146,,0.6066666666666667
+main,unseen procedure family,rule_zone_load_a1,Rule table + capacity rule + authored fixes,146,1.591467441553296,0.9933333333333333
+main,unseen procedure family,exact_20,Exact solver (20 s),146,1.0000660414740459,1.0
+main,unseen procedure family,agent,RL agent,146,1.4285035001981246,0.9933333333333334
+main,unseen procedure family,agent_r3,"RL agent, up to three rollouts",146,1.4285035001981246,0.9986666666666666
+main,unseen layouts,rules,Rule table,140,,0.32666666666666666
+main,unseen layouts,rules_graph,Catalogue search,140,,0.5
+main,unseen layouts,rule_zone,Rule table (zone-aware),140,,0.49333333333333335
+main,unseen layouts,rule_zone_load,Rule table + capacity rule,140,,0.5333333333333333
+main,unseen layouts,rule_zone_load_a1,Rule table + capacity rule + authored fixes,140,1.494405304600083,0.9733333333333334
+main,unseen layouts,exact_20,Exact solver (20 s),140,1.001864898466639,1.0
+main,unseen layouts,agent,RL agent,140,1.5255698300870286,0.9813333333333334
+main,unseen layouts,agent_r3,"RL agent, up to three rollouts",140,1.5255698300870286,1.0
+main,real scenarios,rules,Rule table,4,1.0204081632653061,1.0
+main,real scenarios,rules_graph,Catalogue search,4,1.0,1.0
+main,real scenarios,rule_zone,Rule table (zone-aware),4,1.2040816326530612,1.0
+main,real scenarios,rule_zone_load,Rule table + capacity rule,4,1.2040816326530612,1.0
+main,real scenarios,rule_zone_load_a1,Rule table + capacity rule + authored fixes,4,1.5102040816326527,1.0
+main,real scenarios,exact_20,Exact solver (20 s),4,1.0,1.0
+main,real scenarios,agent,RL agent,4,1.6122448979591837,1.0
+main,real scenarios,agent_r3,"RL agent, up to three rollouts",4,1.6122448979591837,1.0
+pool,in-distribution,rules,Rule table,121,,0.5933333333333334
+pool,in-distribution,rules_graph,Catalogue search,121,,0.6933333333333334
+pool,in-distribution,rule_zone,Rule table (zone-aware),121,,0.6133333333333333
+pool,in-distribution,rule_zone_load,Rule table + capacity rule,121,,0.6466666666666666
+pool,in-distribution,rule_zone_load_a1,Rule table + capacity rule + authored fixes,121,1.4737167594310452,0.9866666666666667
+pool,in-distribution,exact_20,Exact solver (20 s),121,1.0,1.0
+pool,in-distribution,agent_pool,RL agent,121,1.473840445269017,0.9106666666666665
+pool,in-distribution,agent_pool_r3,"RL agent, up to three rollouts",121,1.473840445269017,0.9773333333333334
+pool,unseen procedure family,rules,Rule table,128,,0.5
+pool,unseen procedure family,rules_graph,Catalogue search,128,,0.5333333333333333
+pool,unseen procedure family,rule_zone,Rule table (zone-aware),128,,0.48
+pool,unseen procedure family,rule_zone_load,Rule table + capacity rule,128,,0.6066666666666667
+pool,unseen procedure family,rule_zone_load_a1,Rule table + capacity rule + authored fixes,128,1.6208236208236209,0.9933333333333333
+pool,unseen procedure family,exact_20,Exact solver (20 s),128,1.0000777000777,1.0
+pool,unseen procedure family,agent_pool,RL agent,128,,0.804
+pool,unseen procedure family,agent_pool_r3,"RL agent, up to three rollouts",128,1.4552602952602953,0.9626666666666667
+pool,unseen layouts,rules,Rule table,130,,0.32666666666666666
+pool,unseen layouts,rules_graph,Catalogue search,130,,0.5
+pool,unseen layouts,rule_zone,Rule table (zone-aware),130,,0.49333333333333335
+pool,unseen layouts,rule_zone_load,Rule table + capacity rule,130,,0.5333333333333333
+pool,unseen layouts,rule_zone_load_a1,Rule table + capacity rule + authored fixes,130,1.5503105590062112,0.9733333333333334
+pool,unseen layouts,exact_20,Exact solver (20 s),130,1.0,1.0
+pool,unseen layouts,agent_pool,RL agent,130,,0.8186666666666665
+pool,unseen layouts,agent_pool_r3,"RL agent, up to three rollouts",130,1.7280745341614907,0.9559999999999998
+pool,real scenarios,rules,Rule table,3,1.0377358490566038,1.0
+pool,real scenarios,rules_graph,Catalogue search,3,1.0,1.0
+pool,real scenarios,rule_zone,Rule table (zone-aware),3,1.2452830188679245,1.0
+pool,real scenarios,rule_zone_load,Rule table + capacity rule,3,1.2452830188679245,1.0
+pool,real scenarios,rule_zone_load_a1,Rule table + capacity rule + authored fixes,3,1.2452830188679245,1.0
+pool,real scenarios,exact_20,Exact solver (20 s),3,1.0,1.0
+pool,real scenarios,agent_pool,RL agent,3,1.3396226415094339,0.95
+pool,real scenarios,agent_pool_r3,"RL agent, up to three rollouts",3,1.3396226415094339,1.0
+ladder,in-distribution,rules,Rule table,145,,0.5933333333333334
+ladder,in-distribution,rules_graph,Catalogue search,145,,0.6933333333333334
+ladder,in-distribution,rule_zone,Rule table (zone-aware),145,,0.6133333333333333
+ladder,in-distribution,rule_zone_load,Rule table + capacity rule,145,,0.6466666666666666
+ladder,in-distribution,rule_zone_load_a1,Rule table + capacity rule + authored fixes,145,1.4593560009006978,0.9866666666666667
+ladder,in-distribution,exact_20,Exact solver (20 s),145,1.0001125872551226,1.0
+ladder,in-distribution,agent,RL agent,145,1.4681378068002702,0.9880000000000001
+ladder,in-distribution,agent_r3,"RL agent, up to three rollouts",145,1.4681378068002702,0.9986666666666666
+ladder,unseen procedure family,rules,Rule table,128,,0.5
+ladder,unseen procedure family,rules_graph,Catalogue search,128,,0.5333333333333333
+ladder,unseen procedure family,rule_zone,Rule table (zone-aware),128,,0.48
+ladder,unseen procedure family,rule_zone_load,Rule table + capacity rule,128,,0.6066666666666667
+ladder,unseen procedure family,rule_zone_load_a1,Rule table + capacity rule + authored fixes,128,1.6208236208236209,0.9933333333333333
+ladder,unseen procedure family,exact_20,Exact solver (20 s),128,1.0000777000777,1.0
+ladder,unseen procedure family,agent_pool,RL agent,128,,0.804
+ladder,unseen procedure family,agent_pool_r3,"RL agent, up to three rollouts",128,1.4552602952602953,0.9626666666666667
+ladder,unseen layouts,rules,Rule table,130,,0.32666666666666666
+ladder,unseen layouts,rules_graph,Catalogue search,130,,0.5
+ladder,unseen layouts,rule_zone,Rule table (zone-aware),130,,0.49333333333333335
+ladder,unseen layouts,rule_zone_load,Rule table + capacity rule,130,,0.5333333333333333
+ladder,unseen layouts,rule_zone_load_a1,Rule table + capacity rule + authored fixes,130,1.5503105590062112,0.9733333333333334
+ladder,unseen layouts,exact_20,Exact solver (20 s),130,1.0,1.0
+ladder,unseen layouts,agent_pool,RL agent,130,,0.8186666666666665
+ladder,unseen layouts,agent_pool_r3,"RL agent, up to three rollouts",130,1.7280745341614907,0.9559999999999998
+ladder,real scenarios,rules,Rule table,4,1.0204081632653061,1.0
+ladder,real scenarios,rules_graph,Catalogue search,4,1.0,1.0
+ladder,real scenarios,rule_zone,Rule table (zone-aware),4,1.2040816326530612,1.0
+ladder,real scenarios,rule_zone_load,Rule table + capacity rule,4,1.2040816326530612,1.0
+ladder,real scenarios,rule_zone_load_a1,Rule table + capacity rule + authored fixes,4,1.5102040816326527,1.0
+ladder,real scenarios,exact_20,Exact solver (20 s),4,1.0,1.0
+ladder,real scenarios,agent,RL agent,4,1.6122448979591837,1.0
+ladder,real scenarios,agent_r3,"RL agent, up to three rollouts",4,1.6122448979591837,1.0
+ablation,in-distribution,agent,RL agent,134,1.4387922705314007,0.9880000000000001
+ablation,in-distribution,wo_pretraining,w/o pre-training,134,,0.42666666666666664
+ablation,in-distribution,wo_finetune,w/o RL fine-tuning,134,,0.8933333333333333
+ablation,in-distribution,wo_dense_reward,w/o dense reward,134,1.45,0.9733333333333333
+ablation,in-distribution,wo_capacity_post,w/o capacity post-processing,134,,0.8373333333333333
+ablation,in-distribution,wo_mask,w/o action mask,134,1.4391304347826086,0.952
+ablation,in-distribution,wo_ontology,w/o ontology,134,,0.12133333333333333
+ablation,in-distribution,flat_policy,flat policy,134,,0.8533333333333333
+ablation,unseen procedure family,agent,RL agent,146,1.4285035001981246,0.9933333333333334
+ablation,unseen procedure family,wo_finetune,w/o RL fine-tuning,146,,0.8773333333333333
+ablation,unseen layouts,agent,RL agent,142,1.5136731391585763,0.9813333333333334
+ablation,unseen layouts,wo_finetune,w/o RL fine-tuning,142,,0.8466666666666667
+ablation,real scenarios,agent,RL agent,4,1.6122448979591837,1.0
+ablation,real scenarios,wo_pretraining,w/o pre-training,4,,0.55
+ablation,real scenarios,wo_finetune,w/o RL fine-tuning,4,1.6224489795918366,1.0
+ablation,real scenarios,wo_dense_reward,w/o dense reward,4,1.7142857142857142,1.0
+ablation,real scenarios,wo_capacity_post,w/o capacity post-processing,4,1.4,1.0
+ablation,real scenarios,wo_mask,w/o action mask,4,1.4591836734693875,1.0
+ablation,real scenarios,wo_ontology,w/o ontology,4,,0.0
+ablation,real scenarios,flat_policy,flat policy,4,1.3775510204081631,1.0

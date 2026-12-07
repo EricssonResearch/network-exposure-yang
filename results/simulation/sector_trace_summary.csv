@@ -1,0 +1,5 @@
+variant,seed,direction,transport_blocks,sinr_db_min,sinr_db_p01,sinr_db_median,mcs_min,mcs_p01,mcs_median,share_at_mcs_28,tb_error_share,symbol_share
+wp15_sector_num2,0,UL,112352,39.6,44.1,56.5,28,28,28,1.0,0.0,0.5029
+wp15_sector_num2,0,DL,53662,58.3,61.2,73.2,28,28,28,1.0,0.0,0.3443
+n257_5x15_wp10_sector_30s,0,UL,74508,21.8,23.8,34.4,27,28,28,0.9999,0.00013,0.1658
+n257_5x15_wp10_sector_30s,0,DL,35950,39.2,41.7,45.4,28,28,28,1.0,0.0,0.0886

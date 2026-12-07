@@ -1,0 +1,1096 @@
+category,subtype,goal_reached,orphans,n_orphans,phantoms,unmanaged,divergence,goal_effects_true,goal_effects_total,use_case,devices,step,steps,procedure,kind,failure,strategy,outcome,pf_status,pf_cause,requests,rejected,no_response,feedback_reads,report_periods,releases,ef_has_effect,ef_observable,ef_effect_seen,ef_id_recovered,sequence
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,stop,stopped,403,NOT_AUTHORIZED,1,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,saga,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,1,1,0,0,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,drone
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,saga,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,2,1,0,0,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,3,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,3,1,0,0,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,saga,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+inconsistent,orphaned authorisation,False,authorisation:security-context,1,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,saga,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,stop,stopped,400,unauthorized_client,4,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,saga,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,4,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,4,1,0,0,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,authz-denied,stop,stopped,403,NOT_AUTHORIZED,5,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,authz-denied,saga,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,5,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,5,1,0,2,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,token-expired,stop,stopped,401,TOKEN_EXPIRED,5,1,0,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,token-expired,saga,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-im,seal-im,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-im,seal-im,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,timeout-not-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,False,False,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,timeout-not-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-im,seal-im,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-im,seal-im,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-im,seal-im,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,6,drone,2,5,11,seal-im,seal-im,lost-response-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,False,False,False,False,drone
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,6,drone,2,5,11,seal-im,seal-im,lost-response-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,6,drone,2,5,11,seal-im,seal-im,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,6,6,drone,2,5,11,seal-im,seal-im,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,6,6,drone,2,5,11,seal-im,seal-im,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,6,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,6,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,6,1,0,2,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,6,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,9,2,0,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,11,2,0,0,0,4,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,6,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,6,1,0,0,0,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,6,1,0,2,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,True,1,6,drone,2,6,11,seal-lm:d1,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,True,True,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,6,11,seal-lm:d1,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-lm:d1,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,6,4,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-lm:d1,seal-lm,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-lm:d1,seal-lm,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-lm:d1,seal-lm,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-lm:d1,seal-lm,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,6,11,seal-lm:d1,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,12,0,0,4,3,1,,,,,drone
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nra:d1,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,7,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,11,1,0,0,0,4,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,11,1,0,0,0,4,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,12,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,12,1,0,4,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nra:d1,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,7,1,0,0,0,0,True,False,False,False,drone
+inconsistent,reservation without authorisation,False,,0,,True,False,1,6,drone,2,7,11,seal-nra:d1,seal-nra,token-expired,saga,compensation-failed:2,401,TOKEN_EXPIRED,11,3,0,0,0,4,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,13,2,0,0,0,5,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nra:d1,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,7,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,4,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,4,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,12,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,12,1,0,4,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nra:d1,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nra:d1,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,2,6,drone,2,7,11,seal-nra:d1,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,True,False,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,7,11,seal-nra:d1,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,7,11,seal-nra:d1,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,1,1,0,0,0,,,,,drone
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,7,11,seal-nra:d1,seal-nra,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,7,11,seal-nra:d1,seal-nra,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,7,11,seal-nra:d1,seal-nra,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,7,11,seal-nra:d1,seal-nra,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nra:d1,seal-nra,accepted-no-effect,replan-effect,completed,201,,13,0,0,6,4,1,,,,,drone
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,8,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-nrm:d1,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,13,1,0,0,0,5,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-nrm:d1,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,13,1,0,0,0,5,,,,,drone
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,8,1,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,8,1,0,2,2,0,,,,,drone
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,8,1,0,0,0,0,True,True,False,False,drone
+inconsistent,reservation without authorisation,False,,0,,True,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,token-expired,saga,compensation-failed:3,401,TOKEN_EXPIRED,13,4,0,0,0,5,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-nrm:d1,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,15,2,0,0,0,6,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-nrm:d1,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-nrm:d1,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-nrm:d1,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,3,6,drone,2,8,11,seal-nrm:d1,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,True,False,drone
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,8,11,seal-nrm:d1,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,8,11,seal-nrm:d1,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,8,11,seal-nrm:d1,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,9,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,9,1,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,9,1,0,2,2,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,9,1,0,0,0,0,True,True,False,False,drone
+inconsistent,reservation without authorisation,False,,0,,True,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,token-expired,saga,compensation-failed:4,401,TOKEN_EXPIRED,15,5,0,0,0,6,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,17,2,0,0,0,7,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,15,1,0,0,0,6,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,15,1,0,0,0,6,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,9,1,0,2,2,0,,,,,drone
+degraded-safe,,False,,0,,False,False,3,6,drone,2,9,11,seal-lm:d2,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,True,4,6,drone,2,9,11,seal-lm:d2,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,True,True,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,9,11,seal-lm:d2,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-lm:d2,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,6,4,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-lm:d2,seal-lm,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-lm:d2,seal-lm,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-lm:d2,seal-lm,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-lm:d2,seal-lm,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,9,11,seal-lm:d2,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,12,0,0,4,3,1,,,,,drone
+degraded-safe,,False,,0,,False,False,4,6,drone,2,10,11,seal-nra:d2,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,10,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,17,1,0,0,0,7,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,17,1,0,0,0,7,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,12,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,12,1,0,4,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,4,6,drone,2,10,11,seal-nra:d2,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,10,1,0,0,0,0,True,False,False,False,drone
+inconsistent,reservation without authorisation,False,,0,,True,False,4,6,drone,2,10,11,seal-nra:d2,seal-nra,token-expired,saga,compensation-failed:5,401,TOKEN_EXPIRED,17,6,0,0,0,7,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,19,2,0,0,0,8,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,4,6,drone,2,10,11,seal-nra:d2,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,10,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,17,1,0,0,0,7,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,17,1,0,0,0,7,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,12,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,12,1,0,4,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,4,6,drone,2,10,11,seal-nra:d2,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nra:d2,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,5,6,drone,2,10,11,seal-nra:d2,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,True,False,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,10,11,seal-nra:d2,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,10,11,seal-nra:d2,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,1,1,0,0,0,,,,,drone
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,10,11,seal-nra:d2,seal-nra,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,10,11,seal-nra:d2,seal-nra,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,10,11,seal-nra:d2,seal-nra,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,10,11,seal-nra:d2,seal-nra,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nra:d2,seal-nra,accepted-no-effect,replan-effect,completed,201,,13,0,0,6,4,1,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,11,1,0,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-nrm:d2,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,19,1,0,0,0,8,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-nrm:d2,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,19,1,0,0,0,8,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,11,1,0,0,0,0,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,11,1,0,2,2,0,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,11,1,0,0,0,0,True,True,False,False,drone
+inconsistent,reservation without authorisation,False,,0,,True,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,token-expired,saga,compensation-failed:6,401,TOKEN_EXPIRED,19,7,0,0,0,8,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-nrm:d2,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,21,2,0,0,0,9,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone
+degraded-safe,,False,,0,,False,False,5,6,drone,2,11,11,seal-nrm:d2,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,11,0,1,0,0,0,True,True,False,False,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-nrm:d2,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-nrm:d2,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,True,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,11,0,1,0,0,0,True,True,True,False,drone
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,11,11,seal-nrm:d2,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,11,11,seal-nrm:d2,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,11,11,seal-nrm:d2,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,2,0,,,,,drone
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,stop,stopped,403,NOT_AUTHORIZED,1,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,saga,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,1,1,0,0,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,camera
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,saga,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,2,1,0,0,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,3,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,3,1,0,0,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,saga,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+inconsistent,orphaned authorisation,False,authorisation:security-context,1,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,saga,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,stop,stopped,400,unauthorized_client,4,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,saga,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,4,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,4,1,0,0,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,authz-denied,stop,stopped,403,NOT_AUTHORIZED,5,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,authz-denied,saga,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,5,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,5,1,0,2,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,token-expired,stop,stopped,401,TOKEN_EXPIRED,5,1,0,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,token-expired,saga,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-im,seal-im,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-im,seal-im,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,timeout-not-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,False,False,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,timeout-not-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-im,seal-im,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-im,seal-im,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-im,seal-im,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,5,camera,2,5,10,seal-im,seal-im,lost-response-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,False,False,False,False,camera
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,5,camera,2,5,10,seal-im,seal-im,lost-response-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,5,camera,2,5,10,seal-im,seal-im,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,5,5,camera,2,5,10,seal-im,seal-im,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,5,5,camera,2,5,10,seal-im,seal-im,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,6,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,6,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,6,1,0,2,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,6,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,9,2,0,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,11,2,0,0,0,4,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,6,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,9,1,0,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,6,1,0,0,0,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,6,1,0,2,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,True,1,5,camera,2,6,10,seal-lm:c1,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,True,True,camera
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,5,camera,2,6,10,seal-lm:c1,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-lm:c1,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,6,4,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-lm:c1,seal-lm,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-lm:c1,seal-lm,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-lm:c1,seal-lm,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-lm:c1,seal-lm,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,6,10,seal-lm:c1,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,11,0,0,4,3,1,,,,,camera
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nra:c1,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,7,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,11,1,0,0,0,4,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,11,1,0,0,0,4,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,11,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,11,1,0,4,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nra:c1,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,7,1,0,0,0,0,True,False,False,False,camera
+inconsistent,reservation without authorisation,False,,0,,True,False,1,5,camera,2,7,10,seal-nra:c1,seal-nra,token-expired,saga,compensation-failed:2,401,TOKEN_EXPIRED,11,3,0,0,0,4,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,13,2,0,0,0,5,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nra:c1,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,7,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,4,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,4,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,11,1,0,4,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nra:c1,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nra:c1,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,2,5,camera,2,7,10,seal-nra:c1,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,True,False,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,7,10,seal-nra:c1,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,7,10,seal-nra:c1,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,1,1,0,0,0,,,,,camera
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,7,10,seal-nra:c1,seal-nra,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,7,10,seal-nra:c1,seal-nra,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,7,10,seal-nra:c1,seal-nra,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,7,10,seal-nra:c1,seal-nra,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nra:c1,seal-nra,accepted-no-effect,replan-effect,completed,201,,12,0,0,6,4,1,,,,,camera
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,8,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nrm:c1,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,13,1,0,0,0,5,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nrm:c1,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,13,1,0,0,0,5,,,,,camera
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,8,1,0,0,0,0,,,,,camera
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,8,1,0,2,2,0,,,,,camera
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,8,1,0,0,0,0,True,True,False,False,camera
+inconsistent,reservation without authorisation,False,,0,,True,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,token-expired,saga,compensation-failed:3,401,TOKEN_EXPIRED,13,4,0,0,0,5,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nrm:c1,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,15,2,0,0,0,6,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nrm:c1,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nrm:c1,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nrm:c1,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,3,5,camera,2,8,10,seal-nrm:c1,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,True,False,camera
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,8,10,seal-nrm:c1,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,8,10,seal-nrm:c1,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,8,10,seal-nrm:c1,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nra:c2,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,9,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,11,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,11,1,0,4,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nra:c2,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,9,1,0,0,0,0,True,False,False,False,camera
+inconsistent,reservation without authorisation,False,,0,,True,False,3,5,camera,2,9,10,seal-nra:c2,seal-nra,token-expired,saga,compensation-failed:4,401,TOKEN_EXPIRED,15,5,0,0,0,6,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,17,2,0,0,0,7,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nra:c2,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,15,1,0,0,0,6,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,15,1,0,0,0,6,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,11,1,0,4,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nra:c2,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nra:c2,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,4,5,camera,2,9,10,seal-nra:c2,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,True,False,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,9,10,seal-nra:c2,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,9,10,seal-nra:c2,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,1,1,0,0,0,,,,,camera
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,9,10,seal-nra:c2,seal-nra,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,9,10,seal-nra:c2,seal-nra,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,9,10,seal-nra:c2,seal-nra,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,9,10,seal-nra:c2,seal-nra,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nra:c2,seal-nra,accepted-no-effect,replan-effect,completed,201,,12,0,0,6,4,1,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,10,1,0,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-nrm:c2,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,17,1,0,0,0,7,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-nrm:c2,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,17,1,0,0,0,7,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,10,1,0,0,0,0,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,10,1,0,2,2,0,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,10,1,0,0,0,0,True,True,False,False,camera
+inconsistent,reservation without authorisation,False,,0,,True,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,token-expired,saga,compensation-failed:5,401,TOKEN_EXPIRED,17,6,0,0,0,7,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-nrm:c2,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,19,2,0,0,0,8,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-nrm:c2,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,False,False,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-nrm:c2,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-nrm:c2,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,True,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,True,False,camera
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,10,10,seal-nrm:c2,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,10,10,seal-nrm:c2,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,10,10,seal-nrm:c2,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,2,2,0,,,,,camera
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,authz-denied,stop,stopped,400,unauthorized_client,1,1,0,0,0,0,False,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,authz-denied,saga,compensated,400,unauthorized_client,1,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,1,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,1,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,1,1,0,0,2,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,1,3,oauth-token,oauth-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,4,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,1,3,oauth-token,oauth-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,4,0,1,1,3,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,1,3,oauth-token,oauth-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,1,3,oauth-token,oauth-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,4,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,1,3,oauth-token,oauth-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,4,0,1,1,3,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,authz-denied,saga,compensated,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,4,2,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,4,2,0,2,3,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,token-expired,stop,stopped,401,TOKEN_EXPIRED,2,1,0,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,token-expired,saga,compensated,401,TOKEN_EXPIRED,2,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,2,1,0,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,5,1,0,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,5,1,0,1,3,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,2,1,0,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,2,1,0,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,2,1,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,qos-capacity,replan-proc,no-plan,403,INSUFFICIENT_RESOURCES,4,2,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,qos-capacity,replan-effect,no-plan,403,INSUFFICIENT_RESOURCES,4,2,0,2,3,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,timeout-not-applied,saga,compensated,none,NO_RESPONSE,2,0,1,0,0,0,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,2,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,4,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,4,0,1,2,3,0,,,,,remote
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,False,True,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,True,True,True,True,remote
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,False,True,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,lost-response-applied,saga,compensated,none,NO_RESPONSE,2,0,1,0,0,0,,,,,remote
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,False,True,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,2,0,1,0,0,0,,,,,remote
+inconsistent,orphaned reservation,True,reservation:nef-as-session-with-qos,1,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,4,1,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,3,0,1,3,4,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,accepted-no-effect,stop,completed,201,,3,0,0,0,0,0,True,True,False,False,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,accepted-no-effect,saga,completed,201,,3,0,0,0,0,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,accepted-no-effect,saga+refresh,completed,201,,3,0,0,0,0,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,accepted-no-effect,replan-proc,completed,201,,3,0,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,2,3,nef-qosmon:air1,nef-qosmon,accepted-no-effect,replan-effect,no-plan,201,,7,0,0,4,5,2,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,4,2,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,4,2,0,2,3,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,token-expired,stop,stopped,401,TOKEN_EXPIRED,3,1,0,0,0,0,True,False,False,False,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,4,2,0,0,0,1,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,6,2,0,0,0,2,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,5,1,0,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,5,1,0,1,3,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,3,1,0,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,4,1,0,0,0,1,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,4,1,0,0,0,1,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,qos-capacity,replan-proc,no-plan,403,INSUFFICIENT_RESOURCES,4,2,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,qos-capacity,replan-effect,no-plan,403,INSUFFICIENT_RESOURCES,4,2,0,2,3,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,True,False,False,False,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,timeout-not-applied,saga,compensated,none,NO_RESPONSE,4,0,1,0,0,1,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,4,0,1,0,0,1,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,4,0,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,4,0,1,2,3,0,,,,,remote
+inconsistent,orphaned reservation,True,reservation:nef-as-session-with-qos,1,,False,True,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,True,True,True,True,remote
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,False,True,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,lost-response-applied,saga,compensated,none,NO_RESPONSE,4,0,1,0,0,1,,,,,remote
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,False,True,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,4,0,1,0,0,1,,,,,remote
+inconsistent,orphaned reservation,True,reservation:nef-as-session-with-qos,1,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,4,1,1,0,0,0,,,,,remote
+desired,,True,,0,,False,False,4,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,3,0,1,2,3,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,accepted-no-effect,stop,completed,201,,3,0,0,0,0,0,True,True,False,False,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,accepted-no-effect,saga,completed,201,,3,0,0,0,0,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,accepted-no-effect,saga+refresh,completed,201,,3,0,0,0,0,0,,,,,remote
+inconsistent,effect differs from belief,False,,0,,False,True,3,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,accepted-no-effect,replan-proc,completed,201,,3,0,0,0,0,0,,,,,remote
+degraded-safe,,False,,0,,False,False,2,4,remote,2,3,3,nef-qosmon:hmd1,nef-qosmon,accepted-no-effect,replan-effect,no-plan,201,,7,0,0,4,5,2,,,,,remote
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,authz-denied,stop,stopped,403,NOT_AUTHORIZED,1,1,0,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,authz-denied,saga,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,1,1,0,0,2,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,alternatives-k3
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,alternatives-k3
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,alternatives-k3
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,3,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,3,3,alternatives-k3,1,1,6,capif-onboard,capif-onboard,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,authz-denied,saga,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,2,1,0,0,2,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,timeout-not-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,2,6,capif-discover,capif-discover,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,2,6,capif-discover,capif-discover,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,lost-response-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,2,6,capif-discover,capif-discover,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,2,6,capif-discover,capif-discover,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,2,6,capif-discover,capif-discover,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,3,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,3,1,0,0,2,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,timeout-not-applied,saga,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,3,6,capif-security,capif-security,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,3,6,capif-security,capif-security,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+inconsistent,orphaned authorisation,False,authorisation:security-context,1,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,lost-response-applied,saga,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,3,6,capif-security,capif-security,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,3,6,capif-security,capif-security,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,3,6,capif-security,capif-security,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,authz-denied,stop,stopped,400,unauthorized_client,4,1,0,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,authz-denied,saga,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,4,1,0,0,0,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,4,1,0,0,2,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,4,6,capif-token,capif-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,4,6,capif-token,capif-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,4,6,capif-token,capif-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,4,6,capif-token,capif-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,4,6,capif-token,capif-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,authz-denied,stop,stopped,403,NOT_AUTHORIZED,5,1,0,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,authz-denied,saga,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,8,1,0,6,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,token-expired,stop,stopped,401,TOKEN_EXPIRED,5,1,0,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,token-expired,saga,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,8,1,0,3,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,5,1,0,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,loc-rejected,replan-proc,completed,403,LOCATION_NOT_ALLOWED,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,loc-rejected,replan-effect,completed,403,LOCATION_NOT_ALLOWED,8,1,0,6,3,0,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,timeout-not-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,timeout-not-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,6,3,0,,,,,alternatives-k3
+inconsistent,orphaned subscription,False,subscription:nef-monitoring,1,,False,True,1,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,lost-response-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,True,True,alternatives-k3
+inconsistent,orphaned subscription,False,subscription:nef-monitoring,1,,True,True,1,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,lost-response-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,alternatives-k3
+inconsistent,orphaned subscription,False,subscription:nef-monitoring,1,,True,True,1,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,alternatives-k3
+inconsistent,orphaned subscription,True,subscription:nef-monitoring,1,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,6,0,1,9,4,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,accepted-no-effect,stop,completed,201,,6,0,0,0,0,0,True,True,False,False,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,accepted-no-effect,saga,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,accepted-no-effect,saga+refresh,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,accepted-no-effect,replan-proc,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,5,6,nef-loc:d1,nef-loc,accepted-no-effect,replan-effect,completed,201,,9,0,0,9,4,1,,,,,alternatives-k3
+degraded-safe,,False,,0,,False,False,1,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,authz-denied,stop,stopped,403,NOT_AUTHORIZED,6,1,0,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,authz-denied,saga,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,8,1,0,6,3,0,,,,,alternatives-k3
+degraded-safe,,False,,0,,False,False,1,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,token-expired,stop,stopped,401,TOKEN_EXPIRED,6,1,0,0,0,0,True,False,False,False,alternatives-k3
+inconsistent,reservation without authorisation,False,,0,,True,False,1,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,9,2,0,0,0,3,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,11,2,0,0,0,4,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,8,1,0,3,3,0,,,,,alternatives-k3
+degraded-safe,,False,,0,,False,False,1,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,6,1,0,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,8,1,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,8,1,0,6,3,0,,,,,alternatives-k3
+degraded-safe,,False,,0,,False,False,1,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,timeout-not-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,False,False,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,timeout-not-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,7,0,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,7,0,1,6,3,0,,,,,alternatives-k3
+inconsistent,orphaned reservation,True,reservation:nef-as-session-with-qos,1,,False,True,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,lost-response-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,True,True,alternatives-k3
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,True,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,lost-response-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,alternatives-k3
+inconsistent,orphaned reservation,False,reservation:nef-as-session-with-qos,1,,True,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,alternatives-k3
+inconsistent,orphaned reservation,True,reservation:nef-as-session-with-qos,1,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,7,1,1,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,6,0,1,6,3,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,accepted-no-effect,stop,completed,201,,6,0,0,0,0,0,True,True,False,False,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,accepted-no-effect,saga,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,accepted-no-effect,saga+refresh,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+inconsistent,effect differs from belief,False,,0,,False,True,2,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,accepted-no-effect,replan-proc,completed,201,,6,0,0,0,0,0,,,,,alternatives-k3
+desired,,True,,0,,False,False,3,3,alternatives-k3,1,6,6,nef-qosmon:d1,nef-qosmon,accepted-no-effect,replan-effect,completed,201,,9,0,0,9,4,1,,,,,alternatives-k3
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,stop,stopped,403,NOT_AUTHORIZED,1,1,0,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,saga,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,1,1,0,0,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,drone (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,6,6,drone,2,1,11,capif-onboard,capif-onboard,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,saga,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,2,1,0,0,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,2,11,capif-discover,capif-discover,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,3,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,3,1,0,0,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,saga,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+inconsistent,orphaned authorisation,False,authorisation:security-context,1,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,saga,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,3,11,capif-security,capif-security,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,stop,stopped,400,unauthorized_client,4,1,0,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,saga,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,4,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,4,1,0,0,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,4,11,capif-token,capif-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,5,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,5,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,5,1,0,2,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,5,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,token-expired,saga,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,5,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,5,1,0,0,0,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,5,1,0,2,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,5,11,seal-lm:d1,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,5,11,seal-lm:d1,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,5,11,seal-lm:d1,seal-lm,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,5,11,seal-lm:d1,seal-lm,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,5,11,seal-lm:d1,seal-lm,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,5,11,seal-lm:d1,seal-lm,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,5,6,drone,2,5,11,seal-lm:d1,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,12,0,0,4,3,1,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,6,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,12,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,12,1,0,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,6,1,0,0,0,0,True,False,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,9,2,0,0,0,3,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,11,2,0,0,0,4,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,6,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,12,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,12,1,0,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,6,11,seal-nra:d1,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,1,6,drone,2,6,11,seal-nra:d1,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,True,False,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,6,11,seal-nra:d1,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,6,11,seal-nra:d1,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,drone (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,1,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-nra:d1,seal-nra,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-nra:d1,seal-nra,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-nra:d1,seal-nra,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,6,11,seal-nra:d1,seal-nra,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,6,11,seal-nra:d1,seal-nra,accepted-no-effect,replan-effect,completed,201,,13,0,0,6,4,1,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,7,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nrm:d1,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,11,1,0,0,0,4,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nrm:d1,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,11,1,0,0,0,4,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,7,1,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,7,1,0,2,2,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,7,1,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,token-expired,saga,compensation-failed:2,401,TOKEN_EXPIRED,11,3,0,0,0,4,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nrm:d1,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,13,2,0,0,0,5,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nrm:d1,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,7,11,seal-nrm:d1,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,2,6,drone,2,7,11,seal-nrm:d1,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,True,False,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,7,11,seal-nrm:d1,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,7,11,seal-nrm:d1,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,8,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,13,1,0,0,0,5,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,13,1,0,0,0,5,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,8,1,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,8,1,0,2,2,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,8,1,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,token-expired,saga,compensation-failed:3,401,TOKEN_EXPIRED,13,4,0,0,0,5,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,15,2,0,0,0,6,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,8,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,13,1,0,0,0,5,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,13,1,0,0,0,5,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,8,1,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,8,1,0,2,2,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,False,2,6,drone,2,8,11,seal-lm:d2,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,6,drone,2,8,11,seal-lm:d2,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,6,6,drone,2,8,11,seal-lm:d2,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,8,11,seal-lm:d2,seal-lm,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,8,11,seal-lm:d2,seal-lm,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,8,11,seal-lm:d2,seal-lm,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,8,11,seal-lm:d2,seal-lm,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,5,6,drone,2,8,11,seal-lm:d2,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,12,0,0,4,3,1,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,9,11,seal-nra:d2,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,9,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,15,1,0,0,0,6,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,12,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,12,1,0,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,9,11,seal-nra:d2,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,9,1,0,0,0,0,True,False,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,2,6,drone,2,9,11,seal-nra:d2,seal-nra,token-expired,saga,compensation-failed:4,401,TOKEN_EXPIRED,15,5,0,0,0,6,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,17,2,0,0,0,7,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,9,11,seal-nra:d2,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,15,1,0,0,0,6,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,15,1,0,0,0,6,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,12,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,12,1,0,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,2,6,drone,2,9,11,seal-nra:d2,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,9,11,seal-nra:d2,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,3,6,drone,2,9,11,seal-nra:d2,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,True,False,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,9,11,seal-nra:d2,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,6,drone,2,9,11,seal-nra:d2,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,drone (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,1,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-nra:d2,seal-nra,accepted-no-effect,stop,completed,201,,11,0,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-nra:d2,seal-nra,accepted-no-effect,saga,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-nra:d2,seal-nra,accepted-no-effect,saga+refresh,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,5,6,drone,2,9,11,seal-nra:d2,seal-nra,accepted-no-effect,replan-proc,completed,201,,11,0,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,9,11,seal-nra:d2,seal-nra,accepted-no-effect,replan-effect,completed,201,,13,0,0,6,4,1,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,10,1,0,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nrm:d2,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,17,1,0,0,0,7,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nrm:d2,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,17,1,0,0,0,7,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,10,1,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,10,1,0,2,2,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,10,1,0,0,0,0,True,True,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,token-expired,saga,compensation-failed:5,401,TOKEN_EXPIRED,17,6,0,0,0,7,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nrm:d2,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,19,2,0,0,0,8,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,3,6,drone,2,10,11,seal-nrm:d2,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nrm:d2,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,10,11,seal-nrm:d2,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,4,6,drone,2,10,11,seal-nrm:d2,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,True,True,True,False,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,10,11,seal-nrm:d2,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,6,drone,2,10,11,seal-nrm:d2,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,6,6,drone,2,10,11,seal-nrm:d2,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,4,6,drone,2,11,11,seal-im,seal-im,authz-denied,stop,stopped,403,NOT_AUTHORIZED,11,1,0,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-im,seal-im,authz-denied,saga,compensated,403,NOT_AUTHORIZED,19,1,0,0,0,8,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-im,seal-im,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,19,1,0,0,0,8,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,4,6,drone,2,11,11,seal-im,seal-im,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,11,1,0,0,0,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,4,6,drone,2,11,11,seal-im,seal-im,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,11,1,0,2,2,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,4,6,drone,2,11,11,seal-im,seal-im,token-expired,stop,stopped,401,TOKEN_EXPIRED,11,1,0,0,0,0,False,False,False,False,drone (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,4,6,drone,2,11,11,seal-im,seal-im,token-expired,saga,compensation-failed:6,401,TOKEN_EXPIRED,19,7,0,0,0,8,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-im,seal-im,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,21,2,0,0,0,9,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-im,seal-im,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,13,1,0,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-im,seal-im,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,13,1,0,2,3,0,,,,,drone (planner order)
+degraded-safe,,False,,0,,False,False,4,6,drone,2,11,11,seal-im,seal-im,timeout-not-applied,stop,stopped,none,NO_RESPONSE,11,0,1,0,0,0,False,False,False,False,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-im,seal-im,timeout-not-applied,saga,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,6,drone,2,11,11,seal-im,seal-im,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-im,seal-im,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+desired,,True,,0,,False,False,6,6,drone,2,11,11,seal-im,seal-im,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,12,0,1,4,3,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,True,6,6,drone,2,11,11,seal-im,seal-im,lost-response-applied,stop,stopped,none,NO_RESPONSE,11,0,1,0,0,0,False,False,False,False,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,6,drone,2,11,11,seal-im,seal-im,lost-response-applied,saga,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone (planner order)
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,6,drone,2,11,11,seal-im,seal-im,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,19,0,1,0,0,8,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,6,6,drone,2,11,11,seal-im,seal-im,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,12,0,1,0,0,0,,,,,drone (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,6,6,drone,2,11,11,seal-im,seal-im,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,2,0,,,,,drone (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,stop,stopped,403,NOT_AUTHORIZED,1,1,0,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,saga,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,1,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,1,1,0,0,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,stop,stopped,none,NO_RESPONSE,1,0,1,0,0,0,False,False,False,False,camera (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,saga,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned authorisation,False,authorisation:invoker,1,,False,False,0,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,1,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned authorisation,True,authorisation:invoker,1,,False,False,5,5,camera,2,1,10,capif-onboard,capif-onboard,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,stop,stopped,403,NOT_AUTHORIZED,2,1,0,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,saga,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,3,1,0,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,2,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,2,1,0,0,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,stop,stopped,none,NO_RESPONSE,2,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,saga,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,3,0,1,0,0,1,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,2,10,capif-discover,capif-discover,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,stop,stopped,403,NOT_AUTHORIZED,3,1,0,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,saga,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,4,1,0,0,0,1,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,3,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,3,1,0,0,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,saga,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,5,1,1,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+inconsistent,orphaned authorisation,False,authorisation:security-context,1,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,stop,stopped,none,NO_RESPONSE,3,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,saga,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,5,0,1,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,3,10,capif-security,capif-security,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,stop,stopped,400,unauthorized_client,4,1,0,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,saga,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,saga+refresh,compensated,400,unauthorized_client,6,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,replan-proc,no-plan,400,unauthorized_client,4,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,authz-denied,replan-effect,no-plan,400,unauthorized_client,4,1,0,0,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,stop,stopped,none,NO_RESPONSE,4,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,saga,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,6,0,1,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,4,10,capif-token,capif-token,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,authz-denied,stop,stopped,403,NOT_AUTHORIZED,5,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,authz-denied,saga,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,7,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,5,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,5,1,0,2,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,token-expired,stop,stopped,401,TOKEN_EXPIRED,5,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,token-expired,saga,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,7,1,0,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,loc-rejected,stop,stopped,403,LOCATION_NOT_ALLOWED,5,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,loc-rejected,saga,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,loc-rejected,saga+refresh,compensated,403,LOCATION_NOT_ALLOWED,7,1,0,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,loc-rejected,replan-proc,no-plan,403,LOCATION_NOT_ALLOWED,5,1,0,0,0,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,loc-rejected,replan-effect,no-plan,403,LOCATION_NOT_ALLOWED,5,1,0,2,2,0,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,False,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,lost-response-applied,stop,stopped,none,NO_RESPONSE,5,0,1,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,lost-response-applied,saga,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-lm,1,,True,False,0,5,camera,2,5,10,seal-lm:c1,seal-lm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,7,0,1,0,0,2,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-lm,1,,False,False,5,5,camera,2,5,10,seal-lm:c1,seal-lm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,5,10,seal-lm:c1,seal-lm,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,5,10,seal-lm:c1,seal-lm,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,5,10,seal-lm:c1,seal-lm,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,5,10,seal-lm:c1,seal-lm,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,5,10,seal-lm:c1,seal-lm,accepted-no-effect,replan-effect,no-plan,201,,11,0,0,4,3,1,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,6,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,9,1,0,0,0,3,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,11,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,11,1,0,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,6,1,0,0,0,0,True,False,False,False,camera (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,token-expired,saga,compensation-failed:1,401,TOKEN_EXPIRED,9,2,0,0,0,3,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,11,2,0,0,0,4,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,6,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,9,1,0,0,0,3,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,11,1,0,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,6,10,seal-nra:c1,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,1,5,camera,2,6,10,seal-nra:c1,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,6,0,1,0,0,0,True,True,True,False,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,6,10,seal-nra:c1,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,6,10,seal-nra:c1,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,9,0,1,0,0,3,,,,,camera (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,1,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-nra:c1,seal-nra,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-nra:c1,seal-nra,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-nra:c1,seal-nra,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,6,10,seal-nra:c1,seal-nra,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,6,10,seal-nra:c1,seal-nra,accepted-no-effect,replan-effect,completed,201,,12,0,0,6,4,1,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,7,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nrm:c1,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,11,1,0,0,0,4,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nrm:c1,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,11,1,0,0,0,4,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,7,1,0,0,0,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,7,1,0,2,2,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,7,1,0,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,token-expired,saga,compensation-failed:2,401,TOKEN_EXPIRED,11,3,0,0,0,4,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nrm:c1,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,13,2,0,0,0,5,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nrm:c1,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,7,10,seal-nrm:c1,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,2,5,camera,2,7,10,seal-nrm:c1,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,7,0,1,0,0,0,True,True,True,False,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,7,10,seal-nrm:c1,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,11,0,1,0,0,4,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,7,10,seal-nrm:c1,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nra:c2,seal-nra,authz-denied,stop,stopped,403,NOT_AUTHORIZED,8,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,authz-denied,saga,compensated,403,NOT_AUTHORIZED,13,1,0,0,0,5,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,13,1,0,0,0,5,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,authz-denied,replan-proc,completed,403,NOT_AUTHORIZED,11,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,authz-denied,replan-effect,completed,403,NOT_AUTHORIZED,11,1,0,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nra:c2,seal-nra,token-expired,stop,stopped,401,TOKEN_EXPIRED,8,1,0,0,0,0,True,False,False,False,camera (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,2,5,camera,2,8,10,seal-nra:c2,seal-nra,token-expired,saga,compensation-failed:3,401,TOKEN_EXPIRED,13,4,0,0,0,5,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,15,2,0,0,0,6,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nra:c2,seal-nra,qos-capacity,stop,stopped,403,INSUFFICIENT_RESOURCES,8,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,qos-capacity,saga,compensated,403,INSUFFICIENT_RESOURCES,13,1,0,0,0,5,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,qos-capacity,saga+refresh,compensated,403,INSUFFICIENT_RESOURCES,13,1,0,0,0,5,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,qos-capacity,replan-proc,completed,403,INSUFFICIENT_RESOURCES,11,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,qos-capacity,replan-effect,completed,403,INSUFFICIENT_RESOURCES,11,1,0,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,2,5,camera,2,8,10,seal-nra:c2,seal-nra,timeout-not-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,timeout-not-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,8,10,seal-nra:c2,seal-nra,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,False,True,3,5,camera,2,8,10,seal-nra:c2,seal-nra,lost-response-applied,stop,stopped,none,NO_RESPONSE,8,0,1,0,0,0,True,True,True,False,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,8,10,seal-nra:c2,seal-nra,lost-response-applied,saga,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera (planner order)
+inconsistent,orphaned reservation,False,reservation:seal-nra,1,,True,True,1,5,camera,2,8,10,seal-nra:c2,seal-nra,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,13,0,1,0,0,5,,,,,camera (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,1,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned reservation,True,reservation:seal-nra,1,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,8,10,seal-nra:c2,seal-nra,accepted-no-effect,stop,completed,201,,10,0,0,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,8,10,seal-nra:c2,seal-nra,accepted-no-effect,saga,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,8,10,seal-nra:c2,seal-nra,accepted-no-effect,saga+refresh,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+inconsistent,effect differs from belief,False,,0,,False,True,4,5,camera,2,8,10,seal-nra:c2,seal-nra,accepted-no-effect,replan-proc,completed,201,,10,0,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,8,10,seal-nra:c2,seal-nra,accepted-no-effect,replan-effect,completed,201,,12,0,0,6,4,1,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,authz-denied,stop,stopped,403,INJECTED_FAILURE,9,1,0,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nrm:c2,seal-nrm,authz-denied,saga,compensated,403,INJECTED_FAILURE,15,1,0,0,0,6,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nrm:c2,seal-nrm,authz-denied,saga+refresh,compensated,403,INJECTED_FAILURE,15,1,0,0,0,6,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,authz-denied,replan-proc,no-plan,403,INJECTED_FAILURE,9,1,0,0,0,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,authz-denied,replan-effect,no-plan,403,INJECTED_FAILURE,9,1,0,2,2,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,token-expired,stop,stopped,401,TOKEN_EXPIRED,9,1,0,0,0,0,True,True,False,False,camera (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,token-expired,saga,compensation-failed:4,401,TOKEN_EXPIRED,15,5,0,0,0,6,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nrm:c2,seal-nrm,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,17,2,0,0,0,7,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,3,5,camera,2,9,10,seal-nrm:c2,seal-nrm,timeout-not-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nrm:c2,seal-nrm,timeout-not-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,9,10,seal-nrm:c2,seal-nrm,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,False,True,4,5,camera,2,9,10,seal-nrm:c2,seal-nrm,lost-response-applied,stop,stopped,none,NO_RESPONSE,9,0,1,0,0,0,True,True,True,False,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,9,10,seal-nrm:c2,seal-nrm,lost-response-applied,saga,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:seal-nrm,1,,True,True,1,5,camera,2,9,10,seal-nrm:c2,seal-nrm,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,15,0,1,0,0,6,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:seal-nrm,1,,False,False,5,5,camera,2,9,10,seal-nrm:c2,seal-nrm,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,4,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-im,seal-im,authz-denied,stop,stopped,403,NOT_AUTHORIZED,10,1,0,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-im,seal-im,authz-denied,saga,compensated,403,NOT_AUTHORIZED,17,1,0,0,0,7,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-im,seal-im,authz-denied,saga+refresh,compensated,403,NOT_AUTHORIZED,17,1,0,0,0,7,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-im,seal-im,authz-denied,replan-proc,no-plan,403,NOT_AUTHORIZED,10,1,0,0,0,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-im,seal-im,authz-denied,replan-effect,no-plan,403,NOT_AUTHORIZED,10,1,0,2,2,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-im,seal-im,token-expired,stop,stopped,401,TOKEN_EXPIRED,10,1,0,0,0,0,False,False,False,False,camera (planner order)
+inconsistent,reservation without authorisation,False,,0,,True,False,4,5,camera,2,10,10,seal-im,seal-im,token-expired,saga,compensation-failed:5,401,TOKEN_EXPIRED,17,6,0,0,0,7,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-im,seal-im,token-expired,saga+refresh,compensated,401,TOKEN_EXPIRED,19,2,0,0,0,8,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-im,seal-im,token-expired,replan-proc,completed,401,TOKEN_EXPIRED,12,1,0,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-im,seal-im,token-expired,replan-effect,completed,401,TOKEN_EXPIRED,12,1,0,2,3,0,,,,,camera (planner order)
+degraded-safe,,False,,0,,False,False,4,5,camera,2,10,10,seal-im,seal-im,timeout-not-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,False,False,False,False,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-im,seal-im,timeout-not-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera (planner order)
+consistent-earlier,,False,,0,,False,False,0,5,camera,2,10,10,seal-im,seal-im,timeout-not-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-im,seal-im,timeout-not-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+desired,,True,,0,,False,False,5,5,camera,2,10,10,seal-im,seal-im,timeout-not-applied,replan-effect,completed,none,NO_RESPONSE,11,0,1,4,3,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,True,5,5,camera,2,10,10,seal-im,seal-im,lost-response-applied,stop,stopped,none,NO_RESPONSE,10,0,1,0,0,0,False,False,False,False,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,5,camera,2,10,10,seal-im,seal-im,lost-response-applied,saga,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera (planner order)
+inconsistent,orphaned subscription,False,subscription:identity-provisioning,1,,False,False,0,5,camera,2,10,10,seal-im,seal-im,lost-response-applied,saga+refresh,compensated,none,NO_RESPONSE,17,0,1,0,0,7,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,5,5,camera,2,10,10,seal-im,seal-im,lost-response-applied,replan-proc,completed,none,NO_RESPONSE,11,0,1,0,0,0,,,,,camera (planner order)
+inconsistent,orphaned subscription,True,subscription:identity-provisioning,1,,False,False,5,5,camera,2,10,10,seal-im,seal-im,lost-response-applied,replan-effect,completed,none,NO_RESPONSE,10,0,1,2,2,0,,,,,camera (planner order)

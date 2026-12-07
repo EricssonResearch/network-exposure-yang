@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+    <!-- MBS Core Flows (TS 29.532 MB-SMF, TS 29.580 MBSF, TS 29.581 MBSTF) -->
+
+    <!-- Exposure: MB Application requests multicast session setup -->
+    <ncl:network-control-loops>
+        <ncl:id>exposure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>mbapp-mbsf-session-request</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>mbapp-mbsf-session-request</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>mb-app</ncl:source-node>
+                    <ncl:source-tp>mb-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>mbsf</ncl:dest-node>
+                    <ncl:dest-tp>mbsf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:service>multicast-session</ncl:service>
+                <ncl:correlation-id>mbs-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Procedure: MBSF orchestrates MB-SMF and MBSTF for session paths -->
+    <ncl:network-control-loops>
+        <ncl:id>procedure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>mbsf-mbsmf-setup</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>mbsf-mbsmf-setup</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>mbsf</ncl:source-node>
+                    <ncl:source-tp>mbsf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>mb-smf</ncl:dest-node>
+                    <ncl:dest-tp>mb-smf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>setup-multicast-session</ncl:procedure>
+                <ncl:correlation-id>mbs-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>mbsf-mbstf-config</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>mbsf-mbstf-config</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>mbsf</ncl:source-node>
+                    <ncl:source-tp>mbsf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>mbstf</ncl:dest-node>
+                    <ncl:dest-tp>mbstf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>configure-broadcast-tree</ncl:procedure>
+                <ncl:correlation-id>mbs-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Effect: MB-SMF installs user-plane multicast rules (illustrative) -->
+    <ncl:network-control-loops>
+        <ncl:id>effect</ncl:id>
+        <ncl:actuator>
+            <ncl:link-id>mb-smf-upf-multicast</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>mb-smf-upf-multicast</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>mb-smf</ncl:source-node>
+                    <ncl:source-tp>mb-smf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>upf</ncl:dest-node>
+                    <ncl:dest-tp>upf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:action>install-multicast-forwarding</ncl:action>
+                <ncl:correlation-id>mbs-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:actuator>
+    </ncl:network-control-loops>
+
+    <!-- Feedback: MBSF returns session setup status to MB Application -->
+    <ncl:network-control-loops>
+        <ncl:id>feedback</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>mbsf-mbapp-status</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>mbsf-mbapp-status</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>mbsf</ncl:source-node>
+                    <ncl:source-tp>mbsf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>mb-app</ncl:dest-node>
+                    <ncl:dest-tp>mb-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:result-value>session:active</ncl:result-value>
+                <ncl:result-time>2025-10-20T12:30:00Z</ncl:result-time>
+                <ncl:correlation-id>mbs-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- Layers -->
+    <network>
+        <network-id>device-layer</network-id>
+        <network-types>
+            <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+        </network-types>
+        <node>
+            <node-id>nw-5g-core</node-id>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-LBO</nt:tp-id>
+            </nt:termination-point>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-virtual-0</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>network-layer</network-id>
+        <network-types>
+            <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>device-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>mbsf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mbsf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>mb-smf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mb-smf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>mbstf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mbstf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>upf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>upf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+            <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>network-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>mb-app</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>mbsf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mb-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>mbsf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>mbsf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mbsf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>mb-smf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>mb-smf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mb-smf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>mbstf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>mbstf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>mbstf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>upf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>upf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>upf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <!-- Logical links -->
+        <nt:link>
+            <nt:link-id>MBAPP-MBSF</nt:link-id>
+            <nt:source>
+                <nt:source-node>mb-app</nt:source-node>
+                <nt:source-tp>mb-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>mbsf</nt:dest-node>
+                <nt:dest-tp>mbsf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>MBSF-MB-SMF</nt:link-id>
+            <nt:source>
+                <nt:source-node>mbsf</nt:source-node>
+                <nt:source-tp>mbsf-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>mb-smf</nt:dest-node>
+                <nt:dest-tp>mb-smf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>MBSF-MBSTF</nt:link-id>
+            <nt:source>
+                <nt:source-node>mbsf</nt:source-node>
+                <nt:source-tp>mbsf-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>mbstf</nt:dest-node>
+                <nt:dest-tp>mbstf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>MB-SMF-UPF</nt:link-id>
+            <nt:source>
+                <nt:source-node>mb-smf</nt:source-node>
+                <nt:source-tp>mb-smf-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>upf</nt:dest-node>
+                <nt:dest-tp>upf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+    </network>
+
+</networks>

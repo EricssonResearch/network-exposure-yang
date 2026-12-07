@@ -1,0 +1,35 @@
+pair,sign,class,element,stated_by_transition,note
+capif-discover,+,exposure-loop controller link,exposure/controller/link1/val-server/capif-core,discovery request invoker -> CAPIF core (exposure loop),
+capif-discover,+,feedback-loop feedback link,feedback/feedback/link10/lm-server/val-server,"discovered(invoker, API): API server -> invoker (feedback loop)",
+capif-discover,+,feedback-loop feedback link,feedback/feedback/link11/nrm-server/val-server,"discovered(invoker, API): API server -> invoker (feedback loop)",
+capif-discover,+,feedback-loop feedback link,feedback/feedback/link7/cm-server/val-server,"discovered(invoker, API): API server -> invoker (feedback loop)",
+capif-discover,+,feedback-loop feedback link,feedback/feedback/link8/gm-server/val-server,"discovered(invoker, API): API server -> invoker (feedback loop)",
+capif-discover,+,feedback-loop feedback link,feedback/feedback/link9/km-server/val-server,"discovered(invoker, API): API server -> invoker (feedback loop)",
+capif-discover,-,effect-loop feedback link,effect/feedback/link10/lm-server/capif-core,,"publication link API server -> CAPIF core removed (TS 23.222 8.7.3: discovery reads the stored API information, it does not unpublish)"
+capif-discover,-,effect-loop feedback link,effect/feedback/link11/nrm-server/capif-core,,"publication link API server -> CAPIF core removed (TS 23.222 8.7.3: discovery reads the stored API information, it does not unpublish)"
+capif-discover,-,effect-loop feedback link,effect/feedback/link7/cm-server/capif-core,,"publication link API server -> CAPIF core removed (TS 23.222 8.7.3: discovery reads the stored API information, it does not unpublish)"
+capif-discover,-,effect-loop feedback link,effect/feedback/link8/gm-server/capif-core,,"publication link API server -> CAPIF core removed (TS 23.222 8.7.3: discovery reads the stored API information, it does not unpublish)"
+capif-discover,-,effect-loop feedback link,effect/feedback/link9/km-server/capif-core,,"publication link API server -> CAPIF core removed (TS 23.222 8.7.3: discovery reads the stored API information, it does not unpublish)"
+seal-identity,+,application-layer link,application-layer/CM-S/val-server/cm-server,,"reference point VAL server - SEAL server available after identity management (verified clauses tie it to the CAPIF security method, TS 33.434 5.1.1.8)"
+seal-identity,+,application-layer link,application-layer/GM-S/val-server/gm-server,,"reference point VAL server - SEAL server available after identity management (verified clauses tie it to the CAPIF security method, TS 33.434 5.1.1.8)"
+seal-identity,+,application-layer link,application-layer/KM-S/val-server/km-server,,"reference point VAL server - SEAL server available after identity management (verified clauses tie it to the CAPIF security method, TS 33.434 5.1.1.8)"
+seal-identity,+,application-layer link,application-layer/LM-S/val-server/lm-server,,"reference point VAL server - SEAL server available after identity management (verified clauses tie it to the CAPIF security method, TS 33.434 5.1.1.8)"
+seal-identity,+,application-layer link,application-layer/NRM-S/val-server/nrm-server,,"reference point VAL server - SEAL server available after identity management (verified clauses tie it to the CAPIF security method, TS 33.434 5.1.1.8)"
+seal-identity,-,effect-loop feedback link,effect/feedback/link7/im-server/val-server,,request / response link of the completed procedure
+seal-identity,-,exposure-loop controller link,exposure/controller/link1/val-server/im-server,,request / response link of the completed procedure
+seal-identity,-,feedback-loop feedback link,feedback/feedback/link7/im-server/val-server,,request / response link of the completed procedure
+seal-identity,-,procedure-loop feedback link,procedure/feedback/link7/im-server/val-server,,request / response link of the completed procedure
+nwdaf-events-subscription,+,application-layer link,application-layer/NEF-PCF/nef/pcf,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,application-layer link,application-layer/PCF-SMF/pcf/smf,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,application-layer link,application-layer/SMF-UPF/smf/upf,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,effect-loop controller link,effect/controller/nef-pcf/nef/pcf,,"effect loop NEF -> PCF -> SMF -> UPF -> RAN -> UE of a policy adjustment (a further procedure, not the subscription)"
+nwdaf-events-subscription,+,effect-loop controller link,effect/controller/pcf-smf/pcf/smf,,"effect loop NEF -> PCF -> SMF -> UPF -> RAN -> UE of a policy adjustment (a further procedure, not the subscription)"
+nwdaf-events-subscription,+,effect-loop controller link,effect/controller/ran-to-ue/nw-5g-ran-0/ue-0,,"effect loop NEF -> PCF -> SMF -> UPF -> RAN -> UE of a policy adjustment (a further procedure, not the subscription)"
+nwdaf-events-subscription,+,effect-loop controller link,effect/controller/smf-upf/smf/upf,,"effect loop NEF -> PCF -> SMF -> UPF -> RAN -> UE of a policy adjustment (a further procedure, not the subscription)"
+nwdaf-events-subscription,+,effect-loop controller link,effect/controller/upf-to-ran/upf/nw-5g-ran-0,,"effect loop NEF -> PCF -> SMF -> UPF -> RAN -> UE of a policy adjustment (a further procedure, not the subscription)"
+nwdaf-events-subscription,+,application-layer node,application-layer/pcf,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,network-layer node,network-layer/pcf-network,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,application-layer tp,application-layer/pcf/pcf-app-interface,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,network-layer tp,network-layer/pcf-network/pcf-network-interface,,"PCF and its links, needed by that effect loop"
+nwdaf-events-subscription,+,"(stated, not in the difference)",,subscription consumer -> NWDAF (exposure loop),present in both states
+nwdaf-events-subscription,+,"(stated, not in the difference)",,analytics notification NWDAF -> consumer (feedback loop),present in both states

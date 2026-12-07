@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id><ncl:controller><ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>fleet-controller-app</ncl:source-node>
+          <ncl:source-tp>fleet-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>exposure-gw</ncl:dest-node>
+          <ncl:dest-tp>exposure-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:feedback><ncl:link-id>f2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>exposure-gw</ncl:source-node>
+          <ncl:source-tp>exposure-gw-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>fleet-controller-app</ncl:dest-node>
+          <ncl:dest-tp>fleet-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback></ncl:network-control-loops><network><network-id>device-layer</network-id><network-types><dl:device-layer-topology/></network-types><node>
+      <node-id>nw-5g-core</node-id>
+      <nt:termination-point>
+        <nt:tp-id>nw-5g-core-LBO</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>nw-5g-core-virtual-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology/></network-types><supporting-network><network-ref>device-layer</network-ref></supporting-network><node>
+      <node-id>exposure-gw</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>nw-5g-core</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>exposure-gw-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>application-layer</network-id><network-types><al:application-layer-topology/></network-types><supporting-network><network-ref>network-layer</network-ref></supporting-network><node>
+      <node-id>fleet-controller-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>exposure-gw</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>fleet-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network></networks>

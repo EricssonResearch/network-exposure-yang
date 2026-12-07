@@ -1,0 +1,56 @@
+{
+ "schema": 2,
+ "key": "202cb0df0ef500dccc1c2fbce18bc3783c37a310",
+ "spec": {
+  "access": "5g",
+  "sim_time": 10.0,
+  "band_hz": 3500000000.0,
+  "numerology": 3,
+  "direction": "tangential",
+  "observer_mobility": "static",
+  "ues": [
+   {
+    "rate_mbps": 60.0,
+    "kind": "cbr",
+    "mobility": "static"
+   }
+  ],
+  "geometry": "all_around"
+ },
+ "seed": 0,
+ "flows": [
+  {
+   "ue": 0,
+   "node": 2,
+   "kind": "cbr",
+   "mobility": "static",
+   "rate_mbps": 60.0,
+   "goodput_mbps": 59.9846,
+   "thr_mbps": 61.1111,
+   "delay_ms": 1.7375,
+   "jitter_ms": 0.248,
+   "frame_loss": 0.00026,
+   "tx_frames": 35000,
+   "rx_frames": 34991,
+   "fragments_per_frame": 2,
+   "deficit": 0.00026,
+   "deficit_thr": 0.0,
+   "found": true
+  }
+ ],
+ "agg": {
+  "n_flows": 1,
+  "deficit_mean": 0.00026,
+  "deficit_thr_mean": 0.0,
+  "goodput_sum_mbps": 59.9846,
+  "delay_ms_mean": 1.7375,
+  "jitter_ms_mean": 0.248,
+  "frame_loss_mean": 0.00026,
+  "thr_sum_mbps": 61.1111,
+  "req_sum_mbps": 60.0,
+  "all_flows_found": true
+ },
+ "wall_s": 30.73,
+ "rss_mb": 885,
+ "source": "ns3_eval"
+}

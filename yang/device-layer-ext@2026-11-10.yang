@@ -1,0 +1,116 @@
+module device-layer-ext {
+  yang-version 1.1;
+  namespace "urn:hsnlab:params:xml:ns:yang:device-layer-ext";
+  prefix dle;
+
+  import device-layer {
+    prefix dl;
+    description "Base device-layer schema providing TP attributes container.";
+  }
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+
+  organization "HSNLab";
+  contact "https://hsnlab.org";
+  description
+    "Generic device-layer termination point augmentation for platform-agnostic attributes.
+     This module is intentionally permissive (string-based) for portability across vendors
+     and to avoid strict enum/union parse issues in lightweight tooling.";
+
+  revision 2026-11-10 {
+    description
+      "The grouping device-tp-augmentation is now actually applied: augment of dl:device-layer-termination-point-attributes (the 2025-10-22 revision only defined the grouping, so dle:* leaves in the Platforms instances could not validate); wifi-bands, wifi-standard, lte-bands, nr-bands, gnss-constellations and serial-protocol become leaf-lists (instances repeat them).";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision "2025-10-22" {
+    description "Initial, vendor-neutral TP augmentation.";
+  }
+
+  /* Note: Some tools in this repo do not validate YANG augments.
+     The XML models place dle:* leaves inside dl:device-layer-termination-point-attributes.
+     For broad compatibility, we define a grouping of leaves intended to be used
+     as an augmentation to that container by YANG-aware systems. */
+  grouping device-tp-augmentation {
+    description "Platform-agnostic details for device-layer termination points.";
+    leaf radio-type {
+      type string; // wifi | lte | nr | gnss | bt | ...
+      description "Radio family associated with the TP (if applicable).";
+    }
+    leaf-list wifi-bands {
+      type string; // 2.4ghz | 5ghz | 6ghz | ...
+      description "Wi‑Fi bands supported by the associated radio/connector.";
+    }
+    leaf-list wifi-standard {
+      type string; // 802.11n | 802.11ac | 802.11ax | ...
+      description "Wi‑Fi PHY standard supported.";
+    }
+    leaf-list lte-bands {
+      type string; // e.g., B1,B3,B7,... or textual notes
+      description "LTE bands supported (free-form).";
+    }
+    leaf-list nr-bands {
+      type string; // e.g., n78,n41,... or textual notes
+      description "5G NR bands supported (free-form).";
+    }
+    leaf sim-form-factor {
+      type string; // microsim | nanosim | esim | ...
+      description "SIM form factor if the TP is a SIM slot.";
+    }
+    leaf antenna-connector {
+      type string; // u.FL | MMCX | SMA | ...
+      description "Antenna connector for radio TPs.";
+    }
+    leaf antenna-role {
+      type string; // main | diversity | gps | ...
+      description "Role of the antenna (main/diversity/etc.).";
+    }
+    leaf-list gnss-constellations {
+      type string; // GPS,GLONASS,Galileo,BeiDou
+      description "Supported GNSS constellations (comma-separated).";
+    }
+    leaf rtk-support {
+      type boolean;
+      description "Whether RTK corrections are supported (GNSS).";
+    }
+    leaf-list serial-protocol {
+      type string; // uart | i2c | can | sbus | ppm | pwm | rssi | ...
+      description "Serial/bus protocol typical for this port.";
+    }
+    leaf can-termination {
+      type boolean;
+      description "If the CAN interface includes termination.";
+    }
+    leaf video-interface {
+      type string; // csi | hdmi | hdmi-mini | ...
+      description "Video interface type associated with the connector.";
+    }
+    leaf video-notes {
+      type string;
+      description "Free-form notes about video signals, lanes, resolutions, etc.";
+    }
+    leaf poe-out {
+      type boolean;
+      description "Whether Ethernet provides PoE out.";
+    }
+    leaf power-monitoring {
+      type boolean;
+      description "Whether power input supports voltage/current monitoring.";
+    }
+    leaf storage-type {
+      type string; // microsd | sd | emmc | nvme | ...
+      description "Storage media type associated with the slot/connector.";
+    }
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    description
+      "Radio/serial/video/storage details of a physical port (added 2026-11-10).";
+    uses device-tp-augmentation;
+  }
+}

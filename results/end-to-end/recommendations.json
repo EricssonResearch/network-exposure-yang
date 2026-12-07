@@ -1,0 +1,653 @@
+{
+ "generated": "2026-11-14",
+ "geometry": "sector",
+ "sim_time_s": 20,
+ "variants": {
+  "n41-50-30": {
+   "band_hz": 2600000000.0,
+   "bandwidth_hz": 50000000.0,
+   "numerology": 1,
+   "cost": 5.0,
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "capacity_catalogue_mbps": 150.0,
+   "capacity_calibrated_mbps": 60.0
+  },
+  "n78-100-30": {
+   "band_hz": 3500000000.0,
+   "bandwidth_hz": 100000000.0,
+   "numerology": 1,
+   "cost": 6.0,
+   "assets": [
+    "gnb_n78_100_30",
+    "core_small"
+   ],
+   "capacity_catalogue_mbps": 150.0,
+   "capacity_calibrated_mbps": 90.0
+  },
+  "n78-100-60": {
+   "band_hz": 3500000000.0,
+   "bandwidth_hz": 100000000.0,
+   "numerology": 2,
+   "cost": 6.5,
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "capacity_catalogue_mbps": 150.0,
+   "capacity_calibrated_mbps": 120.0
+  },
+  "n257-200-120": {
+   "band_hz": 28000000000.0,
+   "bandwidth_hz": 200000000.0,
+   "numerology": 3,
+   "cost": 9.0,
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "capacity_catalogue_mbps": 150.0,
+   "capacity_calibrated_mbps": 180.0
+  },
+  "wifi-ap": {
+   "cost": 1.0,
+   "assets": [
+    "wifi5_ap"
+   ],
+   "capacity_catalogue_mbps": 300.0,
+   "capacity_calibrated_mbps": 15.0
+  }
+ },
+ "methods": {
+  "rule_table": "cheapest compatible variant; no capacity model",
+  "exact_solver_catalogue": "Exact solver, capacity values of the catalogue (not calibrated)",
+  "exact_solver_calibrated": "Exact solver, capacity values calibrated with the simulator",
+  "rl_agent_sim": "RL agent trained with the simulator in the loop from the catalogue values (catalogue dropout, 450 k steps); no explicit capacity model, its observation carries the catalogue values"
+ },
+ "intents": [
+  {
+   "id": "scenario3",
+   "rates_mbps": [
+    30,
+    30,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "mobility": "static",
+   "sum_mbps": 140.0,
+   "in_agent_class_range": false,
+   "note": "running example; ten sources are outside the class range of the agent (trained on 3, 6, 8; held-out 2, 4, 5, 7)"
+  },
+  {
+   "id": "ho-n2-r5-sta",
+   "rates_mbps": [
+    5,
+    5
+   ],
+   "mobility": "static",
+   "sum_mbps": 10.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  },
+  {
+   "id": "ho-n2-r30-mob",
+   "rates_mbps": [
+    30,
+    30
+   ],
+   "mobility": "cv10",
+   "sum_mbps": 60.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  },
+  {
+   "id": "ho-n4-r15-sta",
+   "rates_mbps": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "mobility": "static",
+   "sum_mbps": 60.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  },
+  {
+   "id": "ho-n5-r20-mob",
+   "rates_mbps": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "mobility": "cv10",
+   "sum_mbps": 100.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  },
+  {
+   "id": "ho-n7-r20-sta",
+   "rates_mbps": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "mobility": "static",
+   "sum_mbps": 140.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  },
+  {
+   "id": "ho-n5-r30-sta",
+   "rates_mbps": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "mobility": "static",
+   "sum_mbps": 150.0,
+   "in_agent_class_range": true,
+   "note": "held-out class of the simulator study"
+  }
+ ],
+ "recommendations": [
+  {
+   "intent": "scenario3",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "scenario3",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 300.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "scenario3",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": 180.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "scenario3",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "note": "out-of-range query; seeds 0, 1 and 2 agree",
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 300.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 15.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": 150.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": 60.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "note": "seeds 0, 1 and 2 agree",
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 300.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": 60.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "variant": "n78-100-30",
+   "assets": [
+    "gnb_n78_100_30",
+    "core_small"
+   ],
+   "cost": 6.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "n41-50-30",
+   "assets": [
+    "gnb_n41_50_30",
+    "core_small"
+   ],
+   "cost": 5.0,
+   "capacity_assumed_mbps": 150.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": 120.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 300.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": 180.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "variant": "n78-100-60",
+   "assets": [
+    "gnb_n78_100_60",
+    "core_small"
+   ],
+   "cost": 6.5,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "capacity_in_observation_mbps": 150.0
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rule_table",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": null,
+   "note": "no capacity model: the rule does not check whether the intent is carried"
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "variant": "wifi-ap",
+   "assets": [
+    "wifi5_ap"
+   ],
+   "cost": 1.0,
+   "capacity_assumed_mbps": 300.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": 180.0,
+   "feasible_by_method": true
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "variant": "n257-200-120",
+   "assets": [
+    "gnb_n257_200_120",
+    "core_small"
+   ],
+   "cost": 9.0,
+   "capacity_assumed_mbps": null,
+   "feasible_by_method": true,
+   "note": "seeds 0, 1 and 2 agree",
+   "capacity_in_observation_mbps": 150.0
+  }
+ ]
+}

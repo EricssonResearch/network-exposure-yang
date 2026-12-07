@@ -1,0 +1,365 @@
+port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_cell
+- rj45
+- usb
+- n3
+- lora_node
+- lora_gw
+- tsn
+- fiber
+compatibility:
+  wifi_sta:
+  - wifi_ap
+  wifi_ap:
+  - wifi_sta
+  nr_ue:
+  - nr_cell
+  nr_cell:
+  - nr_ue
+  rj45:
+  - rj45
+  usb:
+  - usb
+  n3:
+  - n3
+  lora_node:
+  - lora_gw
+  lora_gw:
+  - lora_node
+  tsn:
+  - tsn
+  fiber:
+  - fiber
+wireless_port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_cell
+- lora_node
+- lora_gw
+mobility_forbidden_port_types:
+- wifi_sta
+- wifi_ap
+templates:
+  camera_wifi:
+    role: end
+    kind: camera
+    ports:
+    - name: radio-24g
+      type: wifi_sta
+      capacity: 72
+    - name: usb-0
+      type: usb
+      capacity: 480
+  camera_wired:
+    role: end
+    kind: camera
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  camera_5g:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+  phone:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-sta-0
+      type: wifi_sta
+      capacity: 2400
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 3000
+    - name: usb-0
+      type: usb
+      capacity: 480
+  laptop:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-0
+      type: wifi_sta
+      capacity: 2400
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 5000
+  ar_headset:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-sta-0
+      type: wifi_sta
+      capacity: 1200
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+  nuc:
+    role: end
+    kind: viewer
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 5000
+  raspi_sensor:
+    role: end
+    kind: camera
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: wifi-0
+      type: wifi_sta
+      capacity: 600
+  wifi_ap:
+    role: infra
+    cost: 1.0
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  wifi_router:
+    role: infra
+    cost: 1.5
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000
+  poe_switch:
+    role: infra
+    cost: 0.4
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000
+    - name: eth-4
+      type: rj45
+      capacity: 1000
+  gnb_5g:
+    role: infra
+    cost: 6.0
+    requires:
+      port: n3
+      template: core_5g
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 150
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  core_5g:
+    role: infra
+    cost: 3.0
+    ports:
+    - name: n3-0
+      type: n3
+      capacity: 10000
+    - name: n3-1
+      type: n3
+      capacity: 10000
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+    - name: n6-1
+      type: rj45
+      capacity: 10000
+  ue_5g_modem:
+    role: infra
+    cost: 0.6
+    attachable: true
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  sensor_lora:
+    role: end
+    kind: camera
+    ports:
+    - name: lora-0
+      type: lora_node
+      capacity: 0.05
+  plc_tsn:
+    role: end
+    kind: camera
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+  camera_fiber:
+    role: end
+    kind: camera
+    ports:
+    - name: sfp-0
+      type: fiber
+      capacity: 10000
+  viewer_tsn:
+    role: end
+    kind: viewer
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  abstract_wifi_ap:
+    role: infra
+    abstract: true
+    cost: 3.0
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  abstract_private_5g:
+    role: infra
+    abstract: true
+    cost: 14.0
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 150
+      shared: true
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+    - name: n6-1
+      type: rj45
+      capacity: 10000
+  abstract_switch:
+    role: infra
+    abstract: true
+    cost: 2.0
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000
+    - name: eth-4
+      type: rj45
+      capacity: 1000
+  abstract_lora_gw:
+    role: infra
+    abstract: true
+    cost: 4.0
+    ports:
+    - name: lora-gw-0
+      type: lora_gw
+      capacity: 1
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  abstract_tsn_switch:
+    role: infra
+    abstract: true
+    cost: 4.0
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+    - name: tsn-1
+      type: tsn
+      capacity: 1000
+    - name: tsn-2
+      type: tsn
+      capacity: 1000
+    - name: tsn-3
+      type: tsn
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  abstract_fiber_switch:
+    role: infra
+    abstract: true
+    cost: 4.0
+    ports:
+    - name: sfp-0
+      type: fiber
+      capacity: 10000
+    - name: sfp-1
+      type: fiber
+      capacity: 10000
+    - name: sfp-2
+      type: fiber
+      capacity: 10000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  abstract_modem:
+    role: infra
+    abstract: true
+    cost: 2.0
+    attachable: true
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+    - name: eth-0
+      type: rj45
+      capacity: 1000

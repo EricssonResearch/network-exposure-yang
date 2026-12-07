@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+    <!-- VAE Message Delivery / Service Continuity (TS 29.486) -->
+
+    <!-- Exposure: VAE-Client requests message delivery and continuity from VAE-Server -->
+    <ncl:network-control-loops>
+        <ncl:id>exposure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>vae-client-server-message-request</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>vae-client-server-message-request</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>vae-client</ncl:source-node>
+                    <ncl:source-tp>vae-client-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>vae-server</ncl:dest-node>
+                    <ncl:dest-tp>vae-server-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:service>message-delivery</ncl:service>
+                <ncl:target-ue>peer-ue-1</ncl:target-ue>
+                <ncl:continuity>true</ncl:continuity>
+                <ncl:correlation-id>vae-msg-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Procedure: VAE-Server prepares continuity with AMF and locates target via AMF -->
+    <ncl:network-control-loops>
+        <ncl:id>procedure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>vae-server-amf-continuity-prepare</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>vae-server-amf-continuity-prepare</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>vae-server</ncl:source-node>
+                    <ncl:source-tp>vae-server-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>amf</ncl:dest-node>
+                    <ncl:dest-tp>amf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>service-continuity-prepare</ncl:procedure>
+                <ncl:correlation-id>vae-msg-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>vae-server-amf-locate-target</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>vae-server-amf-locate-target</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>vae-server</ncl:source-node>
+                    <ncl:source-tp>vae-server-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>amf</ncl:dest-node>
+                    <ncl:dest-tp>amf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>query-ue-reachability</ncl:procedure>
+                <ncl:correlation-id>vae-msg-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Effect: AMF coordinates RAN continuity; message delivered via VAE-Server -->
+    <ncl:network-control-loops>
+        <ncl:id>effect</ncl:id>
+        <ncl:actuator>
+            <ncl:link-id>amf-ran-continuity-update</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>amf-ran-continuity-update</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>amf</ncl:source-node>
+                    <ncl:source-tp>amf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>ran</ncl:dest-node>
+                    <ncl:dest-tp>ran-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:action>handover-or-paging-assist</ncl:action>
+                <ncl:correlation-id>vae-msg-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:actuator>
+    </ncl:network-control-loops>
+
+    <!-- Feedback: VAE-Server acknowledges delivery and continuity status to VAE-Client -->
+    <ncl:network-control-loops>
+        <ncl:id>feedback</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>vae-server-client-delivery-status</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>vae-server-client-delivery-status</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>vae-server</ncl:source-node>
+                    <ncl:source-tp>vae-server-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>vae-client</ncl:dest-node>
+                    <ncl:dest-tp>vae-client-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:result-value>delivered:true, continuity:maintained</ncl:result-value>
+                <ncl:result-time>2025-10-20T12:20:00Z</ncl:result-time>
+                <ncl:correlation-id>vae-msg-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- Layers -->
+    <network>
+        <network-id>device-layer</network-id>
+        <network-types>
+            <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+        </network-types>
+        <node>
+            <node-id>gNodeB-1</node-id>
+            <nt:termination-point>
+                <nt:tp-id>gNodeB-1-n2</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>nw-5g-core</node-id>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-LBO</nt:tp-id>
+            </nt:termination-point>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-virtual-0</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>network-layer</network-id>
+        <network-types>
+            <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>device-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>ran-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>gNodeB-1</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>ran-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>amf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>amf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+            <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>network-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>vae-client</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>ran-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>vae-client-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>vae-server</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>amf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>vae-server-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>amf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>amf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>amf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>ran</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>ran-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>ran-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <!-- Logical links -->
+        <nt:link>
+            <nt:link-id>VAE-Client-Server</nt:link-id>
+            <nt:source>
+                <nt:source-node>vae-client</nt:source-node>
+                <nt:source-tp>vae-client-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>vae-server</nt:dest-node>
+                <nt:dest-tp>vae-server-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>VAE-Server-AMF</nt:link-id>
+            <nt:source>
+                <nt:source-node>vae-server</nt:source-node>
+                <nt:source-tp>vae-server-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>amf</nt:dest-node>
+                <nt:dest-tp>amf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>AMF-RAN</nt:link-id>
+            <nt:source>
+                <nt:source-node>amf</nt:source-node>
+                <nt:source-tp>amf-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>ran</nt:dest-node>
+                <nt:dest-tp>ran-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+    </network>
+
+</networks>

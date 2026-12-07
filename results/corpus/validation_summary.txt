@@ -1,0 +1,24 @@
+yanglint validation of corpus/ against yang/ (tools/yang_validate_full.py), exit code 0
+
+Modules (23): application-layer-ext@2026-11-10.yang, application-layer@2026-11-10.yang, connectivity-requirements@2026-11-10.yang, device-layer-ext@2026-11-10.yang, device-layer@2026-11-10.yang, ethernet-port@2024-09-09.yang, fast-ethernet-port@2024-09-09.yang, gigabit-ethernet-port@2024-09-09.yang, ietf-inet-types@2013-07-15.yang, ietf-network-topology@2018-02-26.yang, ietf-network@2018-02-26.yang, ietf-yang-types.yang, monitor-control-loop@2025-02-03.yang, network-control-loop@2026-11-11.yang, network-layer-ext@2026-11-10.yang, network-layer@2026-11-10.yang, programmable-switch@2025-01-22.yang, radio-interface@2026-11-14.yang, ros@2025-02-06.yang, threegpp-rel17@2025-01-23.yang, usb-port@2024-09-09.yang, usb2-port@2024-09-09.yang, usb3-port@2024-09-09.yang
+class                     OK  FAIL  total
+5G ACIA concepts          20     0     20
+Access Types              14     0     14
+Assets                   141     0    141
+Exposure/3GPP             51     0     51
+Exposure/CAMARA           18     0     18
+Exposure/TMForum          17     0     17
+IoT                       17     0     17
+Platforms                  4     0      4
+UseCases                   6     0      6
+imp                        2     0      2
+ALL                      290     0    290
+
+control-loop link audit (tools/loop_link_audit.py), exit code 1
+Traceback (most recent call last):
+  File "OSS_CANDIDATE/comcom-exposure-models/tools/loop_link_audit.py", line 79, in <module>
+    main()
+  File "OSS_CANDIDATE/comcom-exposure-models/tools/loop_link_audit.py", line 66, in main
+    with open(a.out, "w", newline="") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'OSS_CANDIDATE/comcom-exposure-models/results/corpus/loop_link_audit.csv'

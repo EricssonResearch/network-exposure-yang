@@ -1,0 +1,99 @@
+module connectivity-requirements {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:connectivity-requirements";
+  prefix req;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import network-control-loop {
+    prefix ncl;
+  }
+
+  organization
+    "HSN-Lab (ComCom revision kit)";
+  contact
+    "kit maintainers";
+  description
+    "Connectivity requirements attached to a network control loop
+     (intent-level constraints on access type, latency, jitter,
+     throughput, mobility and cost). NEW module written for the
+     ComCom major revision (2026-11-10) because one IoT instance of the
+     corpus (hp_elitebook_860_g9_instance.xml) uses this namespace and
+     no module existed for it.";
+
+  revision 2026-11-10 {
+    description
+      "Initial revision.";
+  }
+
+  augment "/nw:networks/ncl:network-control-loops" {
+    description
+      "Connectivity requirements of the control loop.";
+    container connectivity-requirements {
+      description
+        "Intent-level connectivity requirements.";
+      leaf allowed-access-types {
+        type string;
+        description
+          "Comma-separated list of allowed access types (ethernet,wifi,5g).";
+      }
+      leaf preferred-order {
+        type string;
+        description
+          "Comma-separated preference order of access types.";
+      }
+      leaf latency-max-ms {
+        type decimal64 {
+          fraction-digits 3;
+        }
+        units "ms";
+        description
+          "Maximum tolerated one-way latency.";
+      }
+      leaf jitter-max-ms {
+        type decimal64 {
+          fraction-digits 3;
+        }
+        units "ms";
+        description
+          "Maximum tolerated jitter.";
+      }
+      container throughput-min-mbps {
+        description
+          "Minimum throughput per direction.";
+        leaf downlink {
+          type decimal64 {
+            fraction-digits 3;
+          }
+          units "Mbit/s";
+          description
+            "Downlink minimum.";
+        }
+        leaf uplink {
+          type decimal64 {
+            fraction-digits 3;
+          }
+          units "Mbit/s";
+          description
+            "Uplink minimum.";
+        }
+      }
+      leaf determinism-required {
+        type boolean;
+        description
+          "Deterministic delivery required.";
+      }
+      leaf mobility {
+        type string;
+        description
+          "Mobility class (stationary, pedestrian, vehicular).";
+      }
+      leaf cost-sensitivity {
+        type string;
+        description
+          "low | medium | high.";
+      }
+    }
+  }
+}

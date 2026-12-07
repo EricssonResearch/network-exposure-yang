@@ -1,0 +1,18 @@
+{
+ "test": {
+  "n": 300,
+  "OPTIMAL": 298,
+  "FEASIBLE": 2,
+  "truth_changed_vs_stored": 83,
+  "empty_gap": 13
+ },
+ "train": {
+  "n": 900,
+  "OPTIMAL": 893,
+  "reference_OPTIMAL": 857,
+  "reference_INFEASIBLE": 43,
+  "FEASIBLE": 7,
+  "truth_changed_vs_stored": 253,
+  "empty_gap": 40
+ }
+}

@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+    <!-- NEF Data Reporting (TS 29.522) -->
+
+    <!-- Exposure: AF subscribes/provisions for data reporting at NEF -->
+    <ncl:network-control-loops>
+        <ncl:id>exposure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>af-nef-data-reporting-subscribe</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>af-nef-data-reporting-subscribe</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>af</ncl:source-node>
+                    <ncl:source-tp>af-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>nef</ncl:dest-node>
+                    <ncl:dest-tp>nef-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:event-type>ue-usage-report</ncl:event-type>
+                <ncl:scope>UE</ncl:scope>
+                <ncl:target-supi>imsi-001010000000003</ncl:target-supi>
+                <ncl:periodicity>PT5M</ncl:periodicity>
+                <ncl:correlation-id>dr-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Procedure: NEF orchestrates reporting via DCCF/ADRF -->
+    <ncl:network-control-loops>
+        <ncl:id>procedure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>nef-dccf-configure</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>nef-dccf-configure</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>dccf</ncl:dest-node>
+                    <ncl:dest-tp>dccf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>configure-collection</ncl:procedure>
+                <ncl:correlation-id>dr-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>dccf-adrf-store</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>dccf-adrf-store</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>dccf</ncl:source-node>
+                    <ncl:source-tp>dccf-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>adrf</ncl:dest-node>
+                    <ncl:dest-tp>adrf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>store</ncl:procedure>
+                <ncl:correlation-id>dr-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Feedback: NEF delivers reports or status to AF -->
+    <ncl:network-control-loops>
+        <ncl:id>feedback</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>nef-af-report</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>nef-af-report</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>af</ncl:dest-node>
+                    <ncl:dest-tp>af-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:result-value>usage:123MB</ncl:result-value>
+                <ncl:result-time>2025-10-20T10:55:00Z</ncl:result-time>
+                <ncl:correlation-id>dr-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- Layers: device, network, application (include DCCF/ADRF) -->
+    <network>
+        <network-id>device-layer</network-id>
+        <network-types>
+            <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+        </network-types>
+        <node>
+            <node-id>notebook-0</node-id>
+            <nt:termination-point>
+                <nt:tp-id>notebook-0-eth-0</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>nw-5g-core</node-id>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-LBO</nt:tp-id>
+            </nt:termination-point>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-virtual-0</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>network-layer</network-id>
+        <network-types>
+            <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>device-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>notebook-nw</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>notebook-0</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>notebook-nw-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>nef-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>nef-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>dccf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>dccf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>adrf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>adrf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+            <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>network-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>af</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>notebook-nw</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>af-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>nef</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>nef-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>nef-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>dccf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>dccf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>dccf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>adrf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>adrf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>adrf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <!-- Logical links -->
+        <nt:link>
+            <nt:link-id>AF-NEF</nt:link-id>
+            <nt:source>
+                <nt:source-node>af</nt:source-node>
+                <nt:source-tp>af-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>nef</nt:dest-node>
+                <nt:dest-tp>nef-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>NEF-DCCF</nt:link-id>
+            <nt:source>
+                <nt:source-node>nef</nt:source-node>
+                <nt:source-tp>nef-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>dccf</nt:dest-node>
+                <nt:dest-tp>dccf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>DCCF-ADRF</nt:link-id>
+            <nt:source>
+                <nt:source-node>dccf</nt:source-node>
+                <nt:source-tp>dccf-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>adrf</nt:dest-node>
+                <nt:dest-tp>adrf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+    </network>
+
+</networks>

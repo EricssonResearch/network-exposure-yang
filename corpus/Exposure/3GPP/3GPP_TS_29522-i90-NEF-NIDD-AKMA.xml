@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+    <!-- NEF NIDD (Non-IP Data Delivery) + AKMA (TS 29.522) -->
+
+    <!-- Exposure: AF configures NIDD and requests AKMA keys via NEF -->
+    <ncl:network-control-loops>
+        <ncl:id>exposure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>af-nef-nidd-config</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>af-nef-nidd-config</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>af</ncl:source-node>
+                    <ncl:source-tp>af-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>nef</ncl:dest-node>
+                    <ncl:dest-tp>nef-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:service>nidd-configuration</ncl:service>
+                <ncl:target-supi>imsi-001010000000555</ncl:target-supi>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>af-nef-akma-request</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>af-nef-akma-request</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>af</ncl:source-node>
+                    <ncl:source-tp>af-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>nef</ncl:dest-node>
+                    <ncl:dest-tp>nef-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:service>akma-key-request</ncl:service>
+                <ncl:target-supi>imsi-001010000000555</ncl:target-supi>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Procedure: NEF sets NIDD trigger via SMF; obtains AKMA key from UDM -->
+    <ncl:network-control-loops>
+        <ncl:id>procedure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>nef-smf-nidd-trigger</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>nef-smf-nidd-trigger</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>smf</ncl:dest-node>
+                    <ncl:dest-tp>smf-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>configure-nidd</ncl:procedure>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>nef-udm-akma-get</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>nef-udm-akma-get</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>udm</ncl:dest-node>
+                    <ncl:dest-tp>udm-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:procedure>akma-key-derivation</ncl:procedure>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- Feedback: NEF returns NIDD status and AKMA key info to AF -->
+    <ncl:network-control-loops>
+        <ncl:id>feedback</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>nef-af-nidd-status</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>nef-af-nidd-status</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>af</ncl:dest-node>
+                    <ncl:dest-tp>af-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:result-value>nidd-configured:true</ncl:result-value>
+                <ncl:result-time>2025-10-20T11:20:00Z</ncl:result-time>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+            <ncl:link>
+                <ncl:link-id>nef-af-akma-result</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>nef</ncl:source-node>
+                    <ncl:source-tp>nef-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>af</ncl:dest-node>
+                    <ncl:dest-tp>af-app-interface</ncl:dest-tp>
+                </ncl:destination>
+                <ncl:result-value>akma-key-id:AKMA-123</ncl:result-value>
+                <ncl:result-time>2025-10-20T11:20:01Z</ncl:result-time>
+                <ncl:correlation-id>nidd-akma-req-001</ncl:correlation-id>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- Layers -->
+    <network>
+        <network-id>device-layer</network-id>
+        <network-types>
+            <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+        </network-types>
+        <node>
+            <node-id>nw-5g-core</node-id>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-LBO</nt:tp-id>
+            </nt:termination-point>
+            <nt:termination-point>
+                <nt:tp-id>nw-5g-core-virtual-0</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>network-layer</network-id>
+        <network-types>
+            <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>device-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>nef-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>nef-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>smf-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>smf-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>udm-network</node-id>
+            <supporting-node>
+                <network-ref>device-layer</network-ref>
+                <node-ref>nw-5g-core</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>udm-network-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+    </network>
+
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+            <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+        </network-types>
+        <supporting-network>
+            <network-ref>network-layer</network-ref>
+        </supporting-network>
+        <node>
+            <node-id>af</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>nef-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>af-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>nef</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>nef-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>nef-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>smf</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>smf-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>smf-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <node>
+            <node-id>udm</node-id>
+            <supporting-node>
+                <network-ref>network-layer</network-ref>
+                <node-ref>udm-network</node-ref>
+            </supporting-node>
+            <nt:termination-point>
+                <nt:tp-id>udm-app-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+        <!-- Logical links -->
+        <nt:link>
+            <nt:link-id>AF-NEF</nt:link-id>
+            <nt:source>
+                <nt:source-node>af</nt:source-node>
+                <nt:source-tp>af-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>nef</nt:dest-node>
+                <nt:dest-tp>nef-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>NEF-SMF</nt:link-id>
+            <nt:source>
+                <nt:source-node>nef</nt:source-node>
+                <nt:source-tp>nef-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>smf</nt:dest-node>
+                <nt:dest-tp>smf-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+        <nt:link>
+            <nt:link-id>NEF-UDM</nt:link-id>
+            <nt:source>
+                <nt:source-node>nef</nt:source-node>
+                <nt:source-tp>nef-app-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>udm</nt:dest-node>
+                <nt:dest-tp>udm-app-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+    </network>
+
+</networks>

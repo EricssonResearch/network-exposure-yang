@@ -1,0 +1,493 @@
+module network-control-loop {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:network-control-loop";
+  prefix ncl;
+
+  import ietf-network {
+    prefix nw;
+    reference
+      "RFC 8345: A YANG Data Model for Network Topologies";
+  }
+  import ietf-network-topology {
+    prefix nt;
+    reference
+      "RFC 8345: A YANG Data Model for Network Topologies";
+  }
+  import ietf-yang-types {
+    prefix yang;
+    reference
+      "RFC 6991: Common YANG Data Types";
+  }
+
+  organization
+    "Example Organization";
+  contact
+    "Example Contact Information";
+  description
+    "This module defines a YANG data model for representing
+     network control loops, augmenting the base network
+     topology model defined in RFC 8345.";
+
+  revision 2026-11-11 {
+    description
+      "The controller / feedback / actuator segments are now keyed
+       'config true' lists (key: the segment's 'link-id', a leafref to the
+       id of the segment's first link) instead of keyless 'config false'
+       lists, so that complete control-loop models can be provisioned with
+       NETCONF edit-config. Instances therefore carry one 'link-id' leaf
+       per segment.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision 2026-11-10 {
+    description
+      "(1) 'controller' and 'feedback' become keyless
+       'config false' lists so that a loop path can be given as a
+       sequence of controller/feedback segments, as every instance of
+       the corpus does (a single container instance remains
+       valid, so the change is backwards compatible). (2) New
+       'actuator' list with the same structure (used by the 3GPP
+       exposure instances). (3) The control-loop-link grouping gains
+       the procedure-semantics leaves that the exposure instances carry
+       (procedure, service, event-type, policy-intent, analytics-id,
+       attribute/value, correlation-id, result-time/value, SNSSAI and
+       UE targets, ...). All new leaves are optional.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision 2025-03-24 {
+    description
+      "Added Periodic deterministic communication
+       service performance requirements.";
+  }
+  revision 2025-03-11 {
+    description
+      "Initial revision.";
+    reference
+      "RFC XXXX: A YANG Data Model for Network Control Loops";
+  }
+
+  grouping control-loop-link {
+    description
+      "Grouping for a control loop link structure.";
+    leaf link-id {
+      type nt:link-id;
+      description
+        "The identifier of a link in the topology.
+         This identifier should be chosen such that the same link in a
+         real network topology will always be identified through the
+         same identifier, even if the model is instantiated in
+         separate datastores.";
+    }
+    container source {
+      description
+        "This container holds the logical source of a particular link.";
+      leaf source-node {
+        type leafref {
+          path "/nw:networks/nw:network/nw:node/nw:node-id";
+          require-instance false;
+        }
+        description
+          "Source node identifier. Must be in the same topology.";
+      }
+      leaf source-tp {
+        type leafref {
+          path "/nw:networks/nw:network/nw:node[nw:node-id=current()/../source-node]/nt:termination-point/nt:tp-id";
+          require-instance false;
+        }
+        description
+          "This termination point is located within the source node and terminates the link.";
+      }
+    }
+    container destination {
+      description
+        "This container holds the logical destination of a particular link.";
+      leaf dest-node {
+        type leafref {
+          path "/nw:networks/nw:network/nw:node/nw:node-id";
+          require-instance false;
+        }
+        description
+          "Destination node identifier. Must be in the same network.";
+      }
+      leaf dest-tp {
+        type leafref {
+          path "/nw:networks/nw:network/nw:node[nw:node-id=current()/../dest-node]/nt:termination-point/nt:tp-id";
+          require-instance false;
+        }
+        description
+          "This termination point is located within the destination node and terminates the link.";
+      }
+    }
+    leaf comm-service-availability {
+      type string;
+      description
+        "Communication service availability: target value ";
+    }
+    leaf comm-service-reliability {
+      type string;
+      description
+        "Communication service reliability: mean time between failures";
+    }
+    leaf e2e-latency {
+      type decimal64 {
+        fraction-digits 3;
+      }
+      units "ms";
+      description
+        "End-to-end latency: maximum ";
+    }
+    leaf service-bit-rate {
+      type decimal64 {
+        fraction-digits 3;
+      }
+      units "Mbit/s";
+      description
+        "Service bit rate: user experienced data rate ";
+    }
+    leaf message-size {
+      type uint32;
+      units "byte";
+      description
+        "Message size [byte] ";
+    }
+    leaf transfer-interval {
+      type decimal64 {
+        fraction-digits 3;
+      }
+      units "ms";
+      description
+        "Transfer interval: target value";
+    }
+    leaf survival-time {
+      type string;
+      description
+        "Survival time";
+    }
+    leaf ue-speed {
+      type uint16;
+      units "km/h";
+      description
+        "UE speed";
+    }
+    leaf ue-num {
+      type uint16;
+      description
+        "# of UEs";
+    }
+    leaf service-area {
+      type string;
+      description
+        "Service area";
+    }
+
+    /* ---- procedure semantics (added 2026-11-10) ---- */
+    leaf procedure {
+      type string;
+      description
+        "Exposure procedure realised by this segment, e.g.
+         network-resource-adaptation, am-policy-authorization.";
+    }
+    leaf service {
+      type string;
+      description
+        "Service (SEAL/CAPIF/NEF API) invoked over this segment.";
+    }
+    leaf operation {
+      type string;
+      description
+        "Operation type, e.g. store-and-retrieve.";
+    }
+    leaf action {
+      type string;
+      description
+        "Action performed at the destination, e.g. install-qos-policy.";
+    }
+    leaf event-type {
+      type string;
+      description
+        "Event-exposure type (amf/udm/up event exposure, usage report).";
+    }
+    leaf event-id {
+      type string;
+      description
+        "Identifier of an event subscription.";
+    }
+    leaf analytics-id {
+      type string;
+      description
+        "NWDAF analytics subscription/info identifier.";
+    }
+    leaf analytics-type {
+      type string;
+      description
+        "NWDAF analytics type (load-level, ue-mobility, ...).";
+    }
+    leaf dataset {
+      type string;
+      description
+        "Data set referenced by the procedure.";
+    }
+    leaf policy-intent {
+      type string;
+      description
+        "Intent expressed to the policy function (allow-ue-service, ...).";
+    }
+    leaf policy-rule {
+      type string;
+      description
+        "Resulting policy rule (PCC rule / traffic steering).";
+    }
+    leaf qos-intent {
+      type string;
+      description
+        "QoS intent in free text, e.g. 'latency<20ms; throughput>10Mbps'.";
+    }
+    leaf attribute {
+      type string;
+      description
+        "Attribute acted upon by an effect loop segment.";
+    }
+    leaf value {
+      type string;
+      description
+        "Value written to 'attribute' by an effect loop segment.";
+    }
+    leaf effect-type {
+      type string;
+      description
+        "Kind of effect (e.g. bandwidth-increase).";
+    }
+    leaf target-link {
+      type string;
+      description
+        "Link whose attribute is changed by the effect.";
+    }
+    leaf correlation-id {
+      type string;
+      description
+        "Request correlation identifier.";
+    }
+    leaf reporting-mode {
+      type string;
+      description
+        "subscribe | request | notify.";
+    }
+    leaf query-mode {
+      type string;
+      description
+        "Query mode (request, subscribe).";
+    }
+    leaf query-type {
+      type string;
+      description
+        "Query key type (UEId, UEAddress, ...).";
+    }
+    leaf periodicity {
+      type string;
+      description
+        "Reporting periodicity, ISO 8601 duration (PT1M).";
+    }
+    leaf time-window {
+      type string;
+      description
+        "Analytics time window, ISO 8601 duration.";
+    }
+    leaf validity {
+      type string;
+      description
+        "Validity period of the result, ISO 8601 duration.";
+    }
+    leaf continuity {
+      type boolean;
+      description
+        "Whether the service is continuous.";
+    }
+    leaf confidence-level {
+      type decimal64 {
+        fraction-digits 3;
+      }
+      description
+        "Confidence of an analytics result (0..1).";
+    }
+    leaf scope {
+      type string;
+      description
+        "Scope of the request (UE, SNSSAI, SUBSCRIPTION, ...).";
+    }
+    leaf status {
+      type string;
+      description
+        "Status of the applied action.";
+    }
+    leaf result-time {
+      type yang:date-and-time;
+      description
+        "Time stamp of the result.";
+    }
+    leaf result-value {
+      type string;
+      description
+        "Result returned over this segment.";
+    }
+    leaf dnn {
+      type string;
+      description
+        "Data network name.";
+    }
+    leaf dnaim {
+      type string;
+      description
+        "DNAI (edge data network access identifier).";
+    }
+    leaf snssai {
+      type string;
+      description
+        "S-NSSAI of the affected slice (sst-sd).";
+    }
+    leaf sst {
+      type uint8;
+      description
+        "Slice/service type.";
+    }
+    leaf sd {
+      type string;
+      description
+        "Slice differentiator.";
+    }
+    leaf requested-snssai {
+      type string;
+      description
+        "Requested S-NSSAI.";
+    }
+    leaf target-snssai {
+      type string;
+      description
+        "Target S-NSSAI.";
+    }
+    leaf target-supi {
+      type string;
+      description
+        "Target subscriber (SUPI).";
+    }
+    leaf target-ue {
+      type string;
+      description
+        "Target UE identifier.";
+    }
+    leaf target-tai {
+      type string;
+      description
+        "Target tracking area identity.";
+    }
+    leaf target-eas {
+      type string;
+      description
+        "Target edge application server.";
+    }
+    leaf target-service {
+      type string;
+      description
+        "Target NF service (e.g. npcf-smpolicycontrol).";
+    }
+    leaf input-supi {
+      type string;
+      description
+        "Input SUPI of a query.";
+    }
+    leaf input-address {
+      type string;
+      description
+        "Input IP address of a query.";
+    }
+    leaf steering-mode {
+      type string;
+      description
+        "Traffic steering mode (UP_PATH, ...).";
+    }
+    leaf steering-target {
+      type string;
+      description
+        "Traffic steering target (UPF).";
+    }
+    leaf traffic-filter {
+      type string;
+      description
+        "Traffic filter in free text.";
+    }
+  }
+
+  augment "/nw:networks" {
+    description
+      "Augment networks with network control loops.";
+    list network-control-loops {
+      key "id";
+      description
+        "Represents a control loop in the network.";
+      leaf id {
+        type string;
+        description
+          "Identifier for the network control loop.";
+      }
+      list controller {
+        key "link-id";
+        description
+          "Controller component (segment) of the control loop. Keyed list (2026-11-11): each entry is one segment of the
+           path, identified by the id of its first link.";
+        leaf link-id {
+          type leafref {
+            path "../link/link-id";
+          }
+          description
+            "Segment key: the link-id of the segment's (first) link.";
+        }
+        list link {
+          key "link-id";
+          description
+            "Links that form the controller path.";
+          uses control-loop-link;
+        }
+      }
+      list feedback {
+        key "link-id";
+        description
+          "Feedback component (segment) of the control loop. Keyed list (2026-11-11): each entry is one segment of the
+           path, identified by the id of its first link.";
+        leaf link-id {
+          type leafref {
+            path "../link/link-id";
+          }
+          description
+            "Segment key: the link-id of the segment's (first) link.";
+        }
+        list link {
+          key "link-id";
+          description
+            "Links that form the feedback path.";
+          uses control-loop-link;
+        }
+      }
+      list actuator {
+        key "link-id";
+        description
+          "Actuator component (segment) of the control loop (added 2026-11-10): the procedure segment that changes the process. Keyed list (2026-11-11): each entry is one segment of the
+           path, identified by the id of its first link.";
+        leaf link-id {
+          type leafref {
+            path "../link/link-id";
+          }
+          description
+            "Segment key: the link-id of the segment's (first) link.";
+        }
+        list link {
+          key "link-id";
+          description
+            "Links that form the actuator path.";
+          uses control-loop-link;
+        }
+      }
+    }
+  }
+}

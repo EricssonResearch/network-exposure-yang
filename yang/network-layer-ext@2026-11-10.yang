@@ -1,0 +1,55 @@
+module network-layer-ext {
+  yang-version 1.1;
+  namespace "urn:hsnlab:params:xml:ns:yang:network-layer-ext";
+  prefix nle;
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import network-layer {
+    prefix nl;
+  }
+
+  organization "HSNLab";
+  contact "hsnlab@example.com";
+  description
+    "Extension leaves for network-layer nodes/termination-points, focusing on tunneling/encapsulation metadata (e.g., GRE over IP).";
+
+  revision 2026-11-10 {
+    description
+      "The groupings are now applied: container network-layer-tp-ext under nt:termination-point (as the GRE use-case instances place it) and the node role leaf under nl:network-layer-node-attributes.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision "2025-10-28" {
+    description "Initial version with tunnel and encapsulation annotations.";
+  }
+
+  grouping network-layer-node-ext {
+    description "Extension leaves for network-layer node attributes.";
+    leaf role { type string; description "Role of the network node (e.g., gre-endpoint, fiveg-anchor)."; }
+  }
+
+  grouping network-layer-tp-ext {
+    description "Extension leaves for network-layer termination-point attributes.";
+    leaf tunnel-type { type string; description "Type of tunnel/encapsulation (e.g., gre, ipsec, vxlan)."; }
+    leaf tunnel-local-ip { type string; description "Local tunnel endpoint IP address."; }
+    leaf tunnel-remote-ip { type string; description "Remote tunnel endpoint IP address."; }
+    leaf mtu { type string; description "Effective MTU for this TP considering encapsulation overhead."; }
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point" {
+    description "Tunnel/encapsulation details of a logical interface (added 2026-11-10).";
+    container network-layer-tp-ext {
+      description "Tunnel/encapsulation details.";
+      uses network-layer-tp-ext;
+    }
+  }
+  augment "/nw:networks/nw:network/nw:node/nl:network-layer-node-attributes" {
+    description "Network node role (added 2026-11-10).";
+    uses network-layer-node-ext;
+  }
+}

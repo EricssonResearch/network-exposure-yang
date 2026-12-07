@@ -1,0 +1,45 @@
+# Takeaway sentences of artifacts/closedloop/RESULTS.md, written from the generated tables (make_closedloop_results.py replaces the keys).
+TAKEAWAY_TABLE_1: >
+  Takeaway: with the safeguards the loop only confirms the pipeline's allocation where the model under-estimates the cell, and where
+  the model over-estimates it (the pipeline requests nothing and the cell delivers 146 of the 220 Mbit/s offered) it restores all ten
+  intents by period 3 with a single re-allocation (10 requests); without the dead band the loop reacts to a residual shortfall of
+  0.1 % in the reported rates, over-reserves, and ends with violated intents in 10/10 runs at the feasible and 3/10 at the congested
+  level. Under the load step the remaining capacity is below the accepted minima: the loop restores the two guaranteed streams at
+  the expense of the cameras and raises a capacity alarm (10/10 runs); drones moving at 5 m/s change nothing.
+TAKEAWAY_FIG_1: >
+  Takeaway: at the feasible level the two 30 Mbit/s streams get half of their rate before the actuation and every stream is
+  delivered in full from the first period on; at the congested level they receive 61 % of their rate with about 110 ms delay for
+  two periods, until the loop has guaranteed them and shaped the cameras to their accepted 10 Mbit/s, after which every stream is
+  delivered in full with 6 ms delay; after the load step the guaranteed streams are back at their rate two periods later, the
+  cameras settle at about 60 % of theirs, and three probing steps (the dips at periods 14, 18 and 22, each undone in the next
+  period) confirm that the cell carries no more.
+TAKEAWAY_TABLE_2: >
+  Takeaway: with the safeguards every injected fault ends with all ten intents met (70/70 runs) with at most one request more than in
+  the fault-free run; without them no run at the feasible level ends resolved (0/50) — the loop over-reserves already without a
+  fault (Table 1) and, in addition, leaves the reservation of an ended stream behind (10/10 runs) — and at the congested level 7/10
+  runs per fault end resolved, with 23–32 requests instead of 10.
+TAKEAWAY_ABLATION: >
+  Takeaway: two safeguards are needed by this fault set and each prevents one failure: without the management of sessions a stream
+  that ends without release leaves the loop in its degraded mode with an alarm until the reservation expires (0 of 10 runs
+  pass, and sessions that are not renewed are requested again, 6.8 instead of 4.9 requests per run), and without the telemetry
+  checks a session lost while the reports are frozen stays unrepaired in all ten runs (7 of 10 streams within the dead band, 12 instead of 3 requests, no alarm). Removing the hold-off, the rate limit, the
+  rollback or the capacity bracket alone, or narrowing the dead band from 10 % to 1 %, changes nothing in the nine conditions:
+  they are not exercised to failure here. The loop without any safeguard fails 69 of 90 runs, but its threshold of 0.1 % is the
+  shortfall that the measurement window itself leaves, so that comparison illustrates over-reaction to measurement noise rather
+  than the value of a particular safeguard.
+TAKEAWAY_QOSGNB_TABLE: >
+  Takeaway: the exposure sessions switch a priority treatment on and off inside the simulated gNB, and it does what the rate
+  treatment at the sources cannot do. Offered their desired rates without any shaping, the two 30 Mbit/s streams get 2.5 Mbit/s
+  without a session and 30.0 Mbit/s while their sessions are active; the eight unshaped cameras then fall from 10.1 to 3.4 Mbit/s
+  of complete frames. In the closed loop the two mechanisms coincide as long as the loop can shape every stream: both variants
+  reach 2 x 30 + 8 x 10 Mbit/s in period 3 with ten requests and one re-allocation. They differ under load the loop does not
+  manage: when an unmanaged 60 Mbit/s stream appears, the loop without the priority loses the two streams (17 Mbit/s), has them
+  back in the dead band two periods later only by pushing the cameras below their accepted rate (8 Mbit/s, eight streams outside
+  the dead band), and ends after 48 further requests with a capacity alarm; with the priority in the gNB all ten streams stay in the
+  dead band and the loop does not act. When the sessions end under that load, the two streams fall to 17 Mbit/s in the next period.
+TAKEAWAY_QOSGNB_FIG: >
+  Takeaway: the treatment in the gNB follows the sessions period by period (left); with the rate treatment at the sources only,
+  the unmanaged stream costs the guaranteed streams four periods outside the dead band and the cameras a fifth of their accepted
+  rate for the rest of the run (middle); with the priority in the gNB nothing changes at 'load', and the release of the sessions
+  under that load takes the two streams to 57 % of their rate (right).
+

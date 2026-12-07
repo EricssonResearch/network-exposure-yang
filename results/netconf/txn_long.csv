@@ -1,0 +1,284 @@
+test,rep,step,ms,ok
+push,0,edit-config,108.785,1
+push,0,validate,114.79,1
+push,0,commit,105.177,1
+commit,0,edit-config,103.429,1
+commit,0,validate,103.192,1
+commit,0,confirmed-commit,108.633,1
+commit,0,confirming-commit,112.725,1
+commit,0,total incl. lock/unlock,631.351,1
+commit,1,edit-config,103.317,1
+commit,1,validate,102.646,1
+commit,1,confirmed-commit,105.987,1
+commit,1,confirming-commit,102.84,1
+commit,1,total incl. lock/unlock,618.31,1
+commit,2,edit-config,103.357,1
+commit,2,validate,103.491,1
+commit,2,confirmed-commit,108.23,1
+commit,2,confirming-commit,113.429,1
+commit,2,total incl. lock/unlock,632.385,1
+commit,3,edit-config,103.083,1
+commit,3,validate,103.713,1
+commit,3,confirmed-commit,106.001,1
+commit,3,confirming-commit,115.835,1
+commit,3,total incl. lock/unlock,632.188,1
+commit,4,edit-config,103.352,1
+commit,4,validate,103.483,1
+commit,4,confirmed-commit,107.976,1
+commit,4,confirming-commit,104.067,1
+commit,4,total incl. lock/unlock,622.763,1
+commit,5,edit-config,103.158,1
+commit,5,validate,102.969,1
+commit,5,confirmed-commit,108.26,1
+commit,5,confirming-commit,113.443,1
+commit,5,total incl. lock/unlock,632.02,1
+commit,6,edit-config,103.293,1
+commit,6,validate,102.805,1
+commit,6,confirmed-commit,106.049,1
+commit,6,confirming-commit,102.843,1
+commit,6,total incl. lock/unlock,618.632,1
+commit,7,edit-config,103.253,1
+commit,7,validate,103.139,1
+commit,7,confirmed-commit,108.737,1
+commit,7,confirming-commit,112.308,1
+commit,7,total incl. lock/unlock,630.82,1
+commit,8,edit-config,102.825,1
+commit,8,validate,103.585,1
+commit,8,confirmed-commit,107.634,1
+commit,8,confirming-commit,113.815,1
+commit,8,total incl. lock/unlock,631.568,1
+commit,9,edit-config,102.814,1
+commit,9,validate,105.609,1
+commit,9,confirmed-commit,106.953,1
+commit,9,confirming-commit,103.603,1
+commit,9,total incl. lock/unlock,622.805,1
+commit,10,edit-config,105.416,1
+commit,10,validate,104.029,1
+commit,10,confirmed-commit,112.782,1
+commit,10,confirming-commit,102.877,1
+commit,10,total incl. lock/unlock,630.342,1
+commit,11,edit-config,105.438,1
+commit,11,validate,103.195,1
+commit,11,confirmed-commit,111.639,1
+commit,11,confirming-commit,103.344,1
+commit,11,total incl. lock/unlock,627.295,1
+commit,12,edit-config,103.27,1
+commit,12,validate,103.523,1
+commit,12,confirmed-commit,106.978,1
+commit,12,confirming-commit,105.181,1
+commit,12,total incl. lock/unlock,624.087,1
+commit,13,edit-config,102.921,1
+commit,13,validate,103.852,1
+commit,13,confirmed-commit,108.552,1
+commit,13,confirming-commit,112.725,1
+commit,13,total incl. lock/unlock,635.653,1
+commit,14,edit-config,102.809,1
+commit,14,validate,103.493,1
+commit,14,confirmed-commit,107.443,1
+commit,14,confirming-commit,103.561,1
+commit,14,total incl. lock/unlock,622.24,1
+commit,15,edit-config,103.239,1
+commit,15,validate,103.752,1
+commit,15,confirmed-commit,107.434,1
+commit,15,confirming-commit,105.957,1
+commit,15,total incl. lock/unlock,623.798,1
+commit,16,edit-config,103.434,1
+commit,16,validate,105.009,1
+commit,16,confirmed-commit,114.26,1
+commit,16,confirming-commit,103.52,1
+commit,16,total incl. lock/unlock,629.909,1
+commit,17,edit-config,103.505,1
+commit,17,validate,102.811,1
+commit,17,confirmed-commit,108.264,1
+commit,17,confirming-commit,102.946,1
+commit,17,total incl. lock/unlock,621.14,1
+commit,18,edit-config,103.44,1
+commit,18,validate,103.306,1
+commit,18,confirmed-commit,108.807,1
+commit,18,confirming-commit,103.223,1
+commit,18,total incl. lock/unlock,622.527,1
+commit,19,edit-config,103.688,1
+commit,19,validate,103.47,1
+commit,19,confirmed-commit,106.754,1
+commit,19,confirming-commit,102.851,1
+commit,19,total incl. lock/unlock,619.989,1
+commit,20,edit-config,102.934,1
+commit,20,validate,102.76,1
+commit,20,confirmed-commit,106.852,1
+commit,20,confirming-commit,103.127,1
+commit,20,total incl. lock/unlock,619.392,1
+commit,21,edit-config,104.187,1
+commit,21,validate,103.649,1
+commit,21,confirmed-commit,109.9,1
+commit,21,confirming-commit,103.515,1
+commit,21,total incl. lock/unlock,624.891,1
+commit,22,edit-config,106.4,1
+commit,22,validate,103.919,1
+commit,22,confirmed-commit,108.766,1
+commit,22,confirming-commit,103.113,1
+commit,22,total incl. lock/unlock,625.483,1
+commit,23,edit-config,103.599,1
+commit,23,validate,102.844,1
+commit,23,confirmed-commit,113.918,1
+commit,23,confirming-commit,105.015,1
+commit,23,total incl. lock/unlock,632.073,1
+commit,24,edit-config,103.473,1
+commit,24,validate,102.853,1
+commit,24,confirmed-commit,107.889,1
+commit,24,confirming-commit,104.415,1
+commit,24,total incl. lock/unlock,628.423,1
+commit,25,edit-config,103.264,1
+commit,25,validate,102.979,1
+commit,25,confirmed-commit,107.913,1
+commit,25,confirming-commit,103.241,1
+commit,25,total incl. lock/unlock,621.706,1
+commit,26,edit-config,103.235,1
+commit,26,validate,102.58,1
+commit,26,confirmed-commit,107.875,1
+commit,26,confirming-commit,104.651,1
+commit,26,total incl. lock/unlock,621.785,1
+commit,27,edit-config,103.695,1
+commit,27,validate,105.546,1
+commit,27,confirmed-commit,107.693,1
+commit,27,confirming-commit,103.185,1
+commit,27,total incl. lock/unlock,623.494,1
+commit,28,edit-config,102.752,1
+commit,28,validate,104.484,1
+commit,28,confirmed-commit,108.573,1
+commit,28,confirming-commit,103.499,1
+commit,28,total incl. lock/unlock,622.807,1
+commit,29,edit-config,104.126,1
+commit,29,validate,103.823,1
+commit,29,confirmed-commit,106.013,1
+commit,29,confirming-commit,104.029,1
+commit,29,total incl. lock/unlock,624.953,1
+timeout,0,restored after (timeout 2 s),2187.882,1
+timeout,1,restored after (timeout 2 s),2179.399,1
+timeout,2,restored after (timeout 2 s),2178.41,1
+timeout,3,restored after (timeout 2 s),2186.953,1
+timeout,4,restored after (timeout 2 s),2179.962,1
+timeout,5,restored after (timeout 2 s),2166.522,1
+timeout,6,restored after (timeout 2 s),2165.415,1
+timeout,7,restored after (timeout 2 s),2162.282,1
+timeout,8,restored after (timeout 2 s),2166.022,1
+timeout,9,restored after (timeout 2 s),2169.616,1
+cancel,0,cancel-commit,108.636,1
+cancel,1,cancel-commit,108.939,1
+cancel,2,cancel-commit,108.84,1
+cancel,3,cancel-commit,108.922,1
+cancel,4,cancel-commit,108.059,1
+cancel,5,cancel-commit,110.793,1
+cancel,6,cancel-commit,112.44,1
+cancel,7,cancel-commit,105.419,1
+cancel,8,cancel-commit,108.177,1
+cancel,9,cancel-commit,108.525,1
+cancel,10,cancel-commit,107.214,1
+cancel,11,cancel-commit,109.487,1
+cancel,12,cancel-commit,107.271,1
+cancel,13,cancel-commit,107.371,1
+cancel,14,cancel-commit,109.934,1
+cancel,15,cancel-commit,108.538,1
+cancel,16,cancel-commit,108.356,1
+cancel,17,cancel-commit,110.111,1
+cancel,18,cancel-commit,112.997,1
+cancel,19,cancel-commit,108.692,1
+cancel,20,cancel-commit,109.283,1
+cancel,21,cancel-commit,108.832,1
+cancel,22,cancel-commit,110.551,1
+cancel,23,cancel-commit,109.298,1
+cancel,24,cancel-commit,109.782,1
+cancel,25,cancel-commit,109.341,1
+cancel,26,cancel-commit,107.382,1
+cancel,27,cancel-commit,108.619,1
+cancel,28,cancel-commit,109.156,1
+cancel,29,cancel-commit,110.162,1
+invalid,0,"edit-config (frame-rate 500, allowed 1..90)",102.124,0
+invalid,0,discard-changes,101.614,1
+invalid,0,rejected and running unchanged,0.0,1
+invalid,1,"edit-config (frame-rate 500, allowed 1..90)",102.549,0
+invalid,1,discard-changes,101.512,1
+invalid,1,rejected and running unchanged,0.0,1
+invalid,2,"edit-config (frame-rate 500, allowed 1..90)",102.327,0
+invalid,2,discard-changes,101.728,1
+invalid,2,rejected and running unchanged,0.0,1
+invalid,3,"edit-config (frame-rate 500, allowed 1..90)",104.169,0
+invalid,3,discard-changes,100.437,1
+invalid,3,rejected and running unchanged,0.0,1
+invalid,4,"edit-config (frame-rate 500, allowed 1..90)",104.265,0
+invalid,4,discard-changes,101.545,1
+invalid,4,rejected and running unchanged,0.0,1
+invalid,5,"edit-config (frame-rate 500, allowed 1..90)",103.076,0
+invalid,5,discard-changes,101.57,1
+invalid,5,rejected and running unchanged,0.0,1
+invalid,6,"edit-config (frame-rate 500, allowed 1..90)",102.499,0
+invalid,6,discard-changes,102.507,1
+invalid,6,rejected and running unchanged,0.0,1
+invalid,7,"edit-config (frame-rate 500, allowed 1..90)",103.776,0
+invalid,7,discard-changes,101.88,1
+invalid,7,rejected and running unchanged,0.0,1
+invalid,8,"edit-config (frame-rate 500, allowed 1..90)",103.042,0
+invalid,8,discard-changes,101.596,1
+invalid,8,rejected and running unchanged,0.0,1
+invalid,9,"edit-config (frame-rate 500, allowed 1..90)",102.438,0
+invalid,9,discard-changes,102.256,1
+invalid,9,rejected and running unchanged,0.0,1
+invalid,10,"edit-config (frame-rate 500, allowed 1..90)",103.171,0
+invalid,10,discard-changes,102.773,1
+invalid,10,rejected and running unchanged,0.0,1
+invalid,11,"edit-config (frame-rate 500, allowed 1..90)",104.439,0
+invalid,11,discard-changes,102.668,1
+invalid,11,rejected and running unchanged,0.0,1
+invalid,12,"edit-config (frame-rate 500, allowed 1..90)",102.501,0
+invalid,12,discard-changes,101.702,1
+invalid,12,rejected and running unchanged,0.0,1
+invalid,13,"edit-config (frame-rate 500, allowed 1..90)",101.395,0
+invalid,13,discard-changes,101.699,1
+invalid,13,rejected and running unchanged,0.0,1
+invalid,14,"edit-config (frame-rate 500, allowed 1..90)",102.831,0
+invalid,14,discard-changes,101.718,1
+invalid,14,rejected and running unchanged,0.0,1
+invalid,15,"edit-config (frame-rate 500, allowed 1..90)",102.402,0
+invalid,15,discard-changes,101.712,1
+invalid,15,rejected and running unchanged,0.0,1
+invalid,16,"edit-config (frame-rate 500, allowed 1..90)",102.571,0
+invalid,16,discard-changes,101.521,1
+invalid,16,rejected and running unchanged,0.0,1
+invalid,17,"edit-config (frame-rate 500, allowed 1..90)",102.565,0
+invalid,17,discard-changes,101.875,1
+invalid,17,rejected and running unchanged,0.0,1
+invalid,18,"edit-config (frame-rate 500, allowed 1..90)",102.428,0
+invalid,18,discard-changes,101.702,1
+invalid,18,rejected and running unchanged,0.0,1
+invalid,19,"edit-config (frame-rate 500, allowed 1..90)",102.44,0
+invalid,19,discard-changes,101.586,1
+invalid,19,rejected and running unchanged,0.0,1
+invalid,20,"edit-config (frame-rate 500, allowed 1..90)",102.842,0
+invalid,20,discard-changes,101.586,1
+invalid,20,rejected and running unchanged,0.0,1
+invalid,21,"edit-config (frame-rate 500, allowed 1..90)",102.701,0
+invalid,21,discard-changes,101.773,1
+invalid,21,rejected and running unchanged,0.0,1
+invalid,22,"edit-config (frame-rate 500, allowed 1..90)",102.451,0
+invalid,22,discard-changes,101.673,1
+invalid,22,rejected and running unchanged,0.0,1
+invalid,23,"edit-config (frame-rate 500, allowed 1..90)",102.5,0
+invalid,23,discard-changes,101.795,1
+invalid,23,rejected and running unchanged,0.0,1
+invalid,24,"edit-config (frame-rate 500, allowed 1..90)",102.79,0
+invalid,24,discard-changes,101.746,1
+invalid,24,rejected and running unchanged,0.0,1
+invalid,25,"edit-config (frame-rate 500, allowed 1..90)",102.55,0
+invalid,25,discard-changes,101.567,1
+invalid,25,rejected and running unchanged,0.0,1
+invalid,26,"edit-config (frame-rate 500, allowed 1..90)",102.592,0
+invalid,26,discard-changes,101.563,1
+invalid,26,rejected and running unchanged,0.0,1
+invalid,27,"edit-config (frame-rate 500, allowed 1..90)",102.544,0
+invalid,27,discard-changes,101.882,1
+invalid,27,rejected and running unchanged,0.0,1
+invalid,28,"edit-config (frame-rate 500, allowed 1..90)",102.594,0
+invalid,28,discard-changes,101.576,1
+invalid,28,rejected and running unchanged,0.0,1
+invalid,29,"edit-config (frame-rate 500, allowed 1..90)",102.68,0
+invalid,29,discard-changes,101.554,1
+invalid,29,rejected and running unchanged,0.0,1

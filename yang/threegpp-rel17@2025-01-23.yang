@@ -1,0 +1,83 @@
+module threegpp-rel17 {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:threegpp-rel17";
+  prefix threegpp-17;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import network-layer {
+    prefix nl;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import device-layer {
+    prefix dl;
+  }
+
+  organization
+    "Ericsson Research Hungary";
+  contact
+    "Editor:     Marcell Balogh
+     <mailto:marcell.balogh@ericsson.com>";
+  description
+    "This module defines a generic wireless network interface
+     to be extended with specific implementations.";
+
+  revision 2025-01-23 {
+    description
+      "Initial revision.";
+  }
+
+  augment "/nw:networks/nw:network/nt:link/nl:network-layer-link-attributes" {
+    when "/nw:networks/nw:network/nt:link/dl:device-layer-link-attributes/dl:physical-link-type = 'radio'";
+    description
+      "Contains network layer link attributes";
+    leaf fiveqi {
+      type uint8;
+      description
+        "5G QoS Identifier";
+    }
+    leaf gfbr {
+      type uint8;
+      description
+        "Guaranteed Flow Bit Rate";
+    }
+    leaf mfbr {
+      type uint8;
+      description
+        "Maximum Flow Bit Rate";
+    }
+    leaf pdb {
+      type uint8;
+      description
+        "Packet Delay Budget";
+    }
+    leaf per {
+      type uint8;
+      description
+        "Packet Error Rate";
+    }
+  }
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    when "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes/dl:wired = 'false'";
+    leaf max-data-transfer {
+      type uint16;
+      units "Gbps";
+      description
+        "Maximum data transfer rate in Gbps";
+    }
+    leaf max-power-transfer {
+      type uint16;
+      units "W";
+      description
+        "Maximum power transfer in W";
+    }
+    leaf wireless-protocol {
+      type string;
+      description
+        "Wireless protocol version (e.g., 802.11g, 3GPPrel17, Bluetooth 5.0).";
+    }
+  }
+}

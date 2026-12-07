@@ -1,0 +1,112 @@
+module monitor-control-loop {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:monitor-control-loop";
+  prefix mcl;
+
+  organization
+    "Ericsson Research Hungary";
+  description
+    "A YANG module for modeling a control loop capable of reconfiguring
+     multiple variables based on feedback and referencing external attributes.";
+
+  revision 2025-02-03 {
+    description
+      "Initial revision.";
+  }
+
+  container monitor-control-loop {
+    description
+      "Represents the control loop structure.";
+    list input-list {
+      key "id";
+      description
+        "A list of values that servers as the input for the control loop.";
+      leaf id {
+        type uint32;
+        description
+          "The unique identifier for an entity (e.g. a stream that is to be included or excluded in/from a process).";
+      }
+    }
+    container feedback-values {
+      list feedback-value {
+        key "id";
+        description
+          "The list of feedback values of the control loop.";
+        leaf id {
+          type uint32;
+          description
+            "The unique identifier for an entity (e.g. a stream that is to be included or excluded in/from a process).";
+        }
+      }
+    }
+    leaf referenced-attribute {
+      type string;
+      description
+        "A referenced attribute from another YANG module.";
+    }
+    action apply-reconfiguration {
+      description
+        "Action to reconfigure the variable based on the calculated difference.";
+
+      input {
+        list input-list {
+          key "id";
+          description
+            "A list of values that servers as the input for the control loop.";
+          leaf id {
+            type uint32;
+            description
+              "The unique identifier for an entity (e.g. a stream that is to be included or excluded in/from a process).";
+          }
+        }
+        container feedback-values {
+          list feedback-value {
+            key "id";
+            description
+              "The list of feedback values of the control loop.";
+            leaf id {
+              type uint32;
+              description
+                "The unique identifier for an entity (e.g. a stream that is to be included or excluded in/from a process).";
+            }
+          }
+        }
+        leaf referenced-attribute {
+          type leafref {
+            path "/mcl:monitor-control-loop/mcl:referenced-attribute";
+          }
+          mandatory true;
+          description
+            "The referenced attribute to be modified.";
+        }
+      }
+      output {
+        list modified-values {
+          description
+            "List of modified values of the referenced attribute.";
+          leaf modified-value {
+            type string;
+          }
+        }
+        leaf success {
+          type boolean;
+          description
+            "The status of the reconfiguration.";
+        }
+      }
+    }
+  }
+
+  notification feedback-update {
+    description
+      "Notification triggered when the feedback variable is updated.";
+    leaf feedback-variable {
+      type leafref {
+        path "/mcl:monitor-control-loop/mcl:feedback-values/feedback-value/id";
+      }
+      description
+        "The updated value of the feedback variable
+         from the Network Control Loop container.";
+    }
+  }
+}

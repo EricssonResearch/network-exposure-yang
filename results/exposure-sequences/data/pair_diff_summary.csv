@@ -1,0 +1,4 @@
+pair,transition,added,removed,stated,not_stated,stated_not_found
+capif-discover,"pre: the invoker is onboarded, service APIs are published at the CAPIF core function; add: discovered(invoker, API) for every published API (the invoker holds the interface details); remove: nothing (publication persists)",6,5,6,5,0
+seal-identity,pre: token for the identity management API; add: improv (identities of the VAL users provisioned at the identity management server; no graph element); remove: nothing,5,4,0,9,0
+nwdaf-events-subscription,"pre: authorised consumer; add: subscribed(consumer, analytics) and, as effect feedback, the analytics notifications; remove: nothing",12,0,0,12,2

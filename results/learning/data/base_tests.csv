@@ -1,0 +1,21 @@
+test_set,comparison,agent_success,other_success,n_instances,only_agent_succeeds,only_other_succeeds,p_mcnemar_max_over_seeds,tests,test,p_holm
+in-distribution,RL agent vs Rule table,0.988,0.5933333333333334,150,58,0,6.938893903907228e-18,5,"exact McNemar, largest p over the agent seeds",3.469446951953614e-17
+in-distribution,RL agent vs Catalogue search,0.988,0.6933333333333334,150,45,1,1.3358203432289883e-12,5,"exact McNemar, largest p over the agent seeds",5.343281372915953e-12
+in-distribution,RL agent vs Rule table + capacity rule + authored fixes,0.988,0.9866666666666667,150,2,2,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+in-distribution,RL agent vs Exact solver (20 s),0.988,1.0,150,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+in-distribution,"RL agent vs RL agent, up to three rollouts",0.988,0.9986666666666667,150,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+unseen procedure family,RL agent (pool-trained) vs Rule table,0.804,0.5,150,36,0,2.9103830456733704e-11,5,"exact McNemar, largest p over the agent seeds",1.4551915228366852e-10
+unseen procedure family,RL agent (pool-trained) vs Catalogue search,0.804,0.5333333333333333,150,32,1,7.916241884231567e-09,5,"exact McNemar, largest p over the agent seeds",3.166496753692627e-08
+unseen procedure family,RL agent (pool-trained) vs Rule table + capacity rule + authored fixes,0.804,0.9933333333333333,150,1,25,8.046627044677734e-07,5,"exact McNemar, largest p over the agent seeds",1.6093254089355469e-06
+unseen procedure family,RL agent (pool-trained) vs Exact solver (20 s),0.804,1.0,150,0,23,2.384185791015625e-07,5,"exact McNemar, largest p over the agent seeds",7.152557373046875e-07
+unseen procedure family,"RL agent (pool-trained) vs RL agent, up to three rollouts",0.804,0.9626666666666667,150,0,14,0.0001220703125,5,"exact McNemar, largest p over the agent seeds",0.0001220703125
+unseen layouts,RL agent (pool-trained) vs Rule table,0.8186666666666667,0.32666666666666666,150,59,0,3.469446951953614e-18,5,"exact McNemar, largest p over the agent seeds",1.734723475976807e-17
+unseen layouts,RL agent (pool-trained) vs Catalogue search,0.8186666666666667,0.5,150,37,4,1.0258372640237212e-07,5,"exact McNemar, largest p over the agent seeds",4.103349056094885e-07
+unseen layouts,RL agent (pool-trained) vs Rule table + capacity rule + authored fixes,0.8186666666666667,0.9733333333333334,150,4,16,0.01181793212890625,5,"exact McNemar, largest p over the agent seeds",0.01181793212890625
+unseen layouts,RL agent (pool-trained) vs Exact solver (20 s),0.8186666666666667,1.0,150,0,16,3.0517578125e-05,5,"exact McNemar, largest p over the agent seeds",9.1552734375e-05
+unseen layouts,"RL agent (pool-trained) vs RL agent, up to three rollouts",0.8186666666666667,0.956,150,0,11,0.0009765625,5,"exact McNemar, largest p over the agent seeds",0.001953125
+real scenarios,RL agent vs Rule table,1.0,1.0,4,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+real scenarios,RL agent vs Catalogue search,1.0,1.0,4,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+real scenarios,RL agent vs Rule table + capacity rule + authored fixes,1.0,1.0,4,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+real scenarios,RL agent vs Exact solver (20 s),1.0,1.0,4,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0
+real scenarios,"RL agent vs RL agent, up to three rollouts",1.0,1.0,4,0,0,1.0,5,"exact McNemar, largest p over the agent seeds",1.0

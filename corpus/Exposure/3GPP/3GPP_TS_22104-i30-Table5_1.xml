@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+<!-- 
+3GPP TS 22.104 V18.4.0 (2023-03)
+Table 5.2-1: Periodic deterministic communication service performance requirements
+Row 1: Motion control (A.2.2.1) 
+-->
+<!-- https://www.etsi.org/deliver/etsi_ts/123400_123499/123436/18.04.00_60/ts_123436v180400p.pdf -->
+
+    <ncl:network-control-loops>
+        <ncl:id>cl-1</ncl:id>
+
+        <ncl:controller>
+            <ncl:link-id>link1</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link1</ncl:link-id>
+
+                <ncl:source>
+                    <ncl:source-node>val-client</ncl:source-node>
+                    <ncl:source-tp>app-val-cli-interface</ncl:source-tp>
+                </ncl:source>
+
+                <ncl:destination>
+                    <ncl:dest-node>val-server</ncl:dest-node>
+                    <ncl:dest-tp>app-val-srv-interface</ncl:dest-tp>
+                </ncl:destination>
+
+                <ncl:comm-service-availability>99999</ncl:comm-service-availability>
+                <ncl:comm-service-reliability>10 years</ncl:comm-service-reliability>
+                <ncl:e2e-latency>0.5</ncl:e2e-latency>
+                <ncl:service-bit-rate>100</ncl:service-bit-rate>
+                <ncl:message-size>50</ncl:message-size>
+                <ncl:transfer-interval>0.5</ncl:transfer-interval>
+                <ncl:survival-time>0.5</ncl:survival-time>
+                <ncl:ue-speed>75</ncl:ue-speed>
+                <ncl:ue-num>20</ncl:ue-num>
+                <ncl:service-area>50 m x 10 m x 10 m</ncl:service-area>
+
+            </ncl:link>
+        </ncl:controller>
+
+
+    <!-- feedback links -->
+        <ncl:feedback>
+            <ncl:link-id>link2</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link2</ncl:link-id>
+
+                <ncl:source>
+                    <ncl:source-node>val-server</ncl:source-node>
+                    <ncl:source-tp>app-val-srv-interface</ncl:source-tp>
+                </ncl:source>
+
+                <ncl:destination>
+                    <ncl:dest-node>val-client</ncl:dest-node>
+                    <ncl:dest-tp>app-val-cli-interface</ncl:dest-tp>
+                </ncl:destination>
+
+                <ncl:comm-service-availability>99999</ncl:comm-service-availability>
+                <ncl:comm-service-reliability>10 years</ncl:comm-service-reliability>
+                <ncl:e2e-latency>0.5</ncl:e2e-latency>
+                <ncl:service-bit-rate>100</ncl:service-bit-rate>
+                <ncl:message-size>50</ncl:message-size>
+                <ncl:transfer-interval>0.5</ncl:transfer-interval>
+                <ncl:survival-time>0.5</ncl:survival-time>
+                <ncl:ue-speed>75</ncl:ue-speed>
+                <ncl:ue-num>20</ncl:ue-num>
+                <ncl:service-area>50 m x 10 m x 10 m</ncl:service-area>
+
+            </ncl:link>
+        </ncl:feedback>
+
+
+    </ncl:network-control-loops>
+
+    <!-- Application Layer -->
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+			<al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+		</network-types>
+
+        <supporting-network>
+            <network-ref>network-layer</network-ref>
+        </supporting-network>
+
+    <!-- Application Layer nodes -->
+
+        <node>
+            <node-id>val-client</node-id>
+            <nt:termination-point>
+                <nt:tp-id>app-val-cli-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+
+        <node>
+            <node-id>val-server</node-id>
+            <nt:termination-point>
+                <nt:tp-id>app-val-srv-interface</nt:tp-id>
+            </nt:termination-point>
+        </node>
+
+    <!-- Application Layer links -->
+
+        <nt:link>
+            <nt:link-id>val-uu</nt:link-id>
+            <nt:source>
+                <nt:source-node>val-client</nt:source-node>
+                <nt:source-tp>app-val-cli-interface</nt:source-tp>
+            </nt:source>
+            <nt:destination>
+                <nt:dest-node>val-server</nt:dest-node>
+                <nt:dest-tp>app-val-srv-interface</nt:dest-tp>
+            </nt:destination>
+        </nt:link>
+    </network>
+
+</networks>

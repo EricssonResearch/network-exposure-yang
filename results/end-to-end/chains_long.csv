@@ -1,0 +1,86 @@
+intent,method,training_seed,drop,deployments,met,end,variants,outcomes,loop_periods_total,final_variant,final_cost,cost_of_all_deployments,delivered_over_required_final,qos_requests_total
+scenario3,rule_table,,0,4,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",51,n78-100-60,6.5,18.5,0.9327,158
+scenario3,exact_solver_catalogue,,0,4,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",51,n78-100-60,6.5,18.5,0.9327,158
+scenario3,exact_solver_calibrated,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2132,2
+scenario3,exact_solver_calibrated,,1,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2143,2
+scenario3,exact_solver_calibrated,,2,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2128,2
+scenario3,exact_solver_calibrated,,3,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2139,2
+scenario3,exact_solver_calibrated,,4,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2143,2
+scenario3,exact_solver_calibrated,,5,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2143,2
+scenario3,exact_solver_calibrated,,6,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2143,2
+scenario3,exact_solver_calibrated,,7,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2136,2
+scenario3,exact_solver_calibrated,,8,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2143,2
+scenario3,exact_solver_calibrated,,9,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,1.2139,2
+scenario3,lookup_rule_training_simulations,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9983,2
+scenario3,rl_agent_sim,0,0,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9327,34
+scenario3,rl_agent_sim,0,1,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9287,34
+scenario3,rl_agent_sim,0,2,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9299,34
+scenario3,rl_agent_sim,0,3,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",15,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,0,4,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",18,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,0,5,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9286,34
+scenario3,rl_agent_sim,0,6,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9305,34
+scenario3,rl_agent_sim,0,7,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9282,34
+scenario3,rl_agent_sim,0,8,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9186,34
+scenario3,rl_agent_sim,0,9,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9271,34
+scenario3,rl_agent_sim,1,0,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9327,34
+scenario3,rl_agent_sim,1,1,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9287,34
+scenario3,rl_agent_sim,1,2,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9299,34
+scenario3,rl_agent_sim,1,3,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",15,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,1,4,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",18,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,1,5,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9286,34
+scenario3,rl_agent_sim,1,6,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9305,34
+scenario3,rl_agent_sim,1,7,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9282,34
+scenario3,rl_agent_sim,1,8,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9186,34
+scenario3,rl_agent_sim,1,9,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9271,34
+scenario3,rl_agent_sim,2,0,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9327,34
+scenario3,rl_agent_sim,2,1,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9287,34
+scenario3,rl_agent_sim,2,2,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9299,34
+scenario3,rl_agent_sim,2,3,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",15,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,2,4,2,1,met,n78-100-60 > n257-200-120,"alarm: capacity below the intent, fallback allocation > intent met",18,n257-200-120,9.0,15.5,0.9993,44
+scenario3,rl_agent_sim,2,5,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9286,34
+scenario3,rl_agent_sim,2,6,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9305,34
+scenario3,rl_agent_sim,2,7,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9282,34
+scenario3,rl_agent_sim,2,8,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9186,34
+scenario3,rl_agent_sim,2,9,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9271,34
+ho-n2-r5-sta,rule_table,,0,1,1,met,wifi-ap,intent met,1,wifi-ap,1.0,1.0,0.998,0
+ho-n2-r5-sta,exact_solver_catalogue,,0,1,1,met,wifi-ap,intent met,1,wifi-ap,1.0,1.0,0.998,0
+ho-n2-r5-sta,exact_solver_calibrated,,0,1,1,met,wifi-ap,intent met,1,wifi-ap,1.0,1.0,0.998,0
+ho-n2-r5-sta,lookup_rule_training_simulations,,0,1,1,met,n41-50-30,intent met,1,n41-50-30,5.0,5.0,0.9995,0
+ho-n2-r5-sta,rl_agent_sim,0,0,1,1,met,n41-50-30,intent met,1,n41-50-30,5.0,5.0,0.9995,0
+ho-n2-r5-sta,rl_agent_sim,1,0,1,1,met,n41-50-30,intent met,1,n41-50-30,5.0,5.0,0.9995,0
+ho-n2-r5-sta,rl_agent_sim,2,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9995,0
+ho-n2-r30-mob,rule_table,,0,1,1,met,n41-50-30,intent met,6,n41-50-30,5.0,5.0,0.9162,4
+ho-n2-r30-mob,exact_solver_catalogue,,0,1,1,met,n41-50-30,intent met,6,n41-50-30,5.0,5.0,0.9162,4
+ho-n2-r30-mob,exact_solver_calibrated,,0,1,1,met,n41-50-30,intent met,6,n41-50-30,5.0,5.0,0.9162,4
+ho-n2-r30-mob,lookup_rule_training_simulations,,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,1.0,0
+ho-n2-r30-mob,rl_agent_sim,0,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,1.0,0
+ho-n2-r30-mob,rl_agent_sim,1,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,1.0,0
+ho-n2-r30-mob,rl_agent_sim,2,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,1.0,0
+ho-n4-r15-sta,rule_table,,0,2,1,met,wifi-ap > n41-50-30,alarm: no exposure procedure in the model > intent met,3,n41-50-30,5.0,6.0,0.9987,0
+ho-n4-r15-sta,exact_solver_catalogue,,0,2,1,met,wifi-ap > n41-50-30,alarm: no exposure procedure in the model > intent met,3,n41-50-30,5.0,6.0,0.9987,0
+ho-n4-r15-sta,exact_solver_calibrated,,0,1,1,met,n41-50-30,intent met,1,n41-50-30,5.0,5.0,0.9987,0
+ho-n4-r15-sta,lookup_rule_training_simulations,,0,1,1,met,n78-100-30,intent met,1,n78-100-30,6.0,6.0,0.999,0
+ho-n4-r15-sta,rl_agent_sim,0,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9992,0
+ho-n4-r15-sta,rl_agent_sim,1,0,1,1,met,n78-100-30,intent met,1,n78-100-30,6.0,6.0,0.999,0
+ho-n4-r15-sta,rl_agent_sim,2,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9992,0
+ho-n5-r20-mob,rule_table,,0,2,1,met,n41-50-30 > n78-100-30,"alarm: capacity below the intent, fallback allocation > intent met",18,n78-100-30,6.0,11.0,0.9975,30
+ho-n5-r20-mob,exact_solver_catalogue,,0,2,1,met,n41-50-30 > n78-100-30,"alarm: capacity below the intent, fallback allocation > intent met",18,n78-100-30,6.0,11.0,0.9975,30
+ho-n5-r20-mob,exact_solver_calibrated,,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9986,0
+ho-n5-r20-mob,lookup_rule_training_simulations,,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9986,0
+ho-n5-r20-mob,rl_agent_sim,0,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9988,0
+ho-n5-r20-mob,rl_agent_sim,1,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9986,0
+ho-n5-r20-mob,rl_agent_sim,2,0,1,1,met,n78-100-60,intent met,1,n78-100-60,6.5,6.5,0.9986,0
+ho-n7-r20-sta,rule_table,,0,4,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",50,n78-100-60,6.5,18.5,0.9332,126
+ho-n7-r20-sta,exact_solver_catalogue,,0,4,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",50,n78-100-60,6.5,18.5,0.9332,126
+ho-n7-r20-sta,exact_solver_calibrated,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9987,0
+ho-n7-r20-sta,lookup_rule_training_simulations,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9987,0
+ho-n7-r20-sta,rl_agent_sim,0,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9987,0
+ho-n7-r20-sta,rl_agent_sim,1,0,1,1,met,n78-100-60,intent met,12,n78-100-60,6.5,6.5,0.9332,28
+ho-n7-r20-sta,rl_agent_sim,2,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9987,0
+ho-n5-r30-sta,rule_table,,0,5,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60 > n257-200-120,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",55,n257-200-120,9.0,27.5,0.9994,95
+ho-n5-r30-sta,exact_solver_catalogue,,0,5,1,met,wifi-ap > n41-50-30 > n78-100-30 > n78-100-60 > n257-200-120,"alarm: no exposure procedure in the model > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > alarm: capacity below the intent, fallback allocation > intent met",55,n257-200-120,9.0,27.5,0.9994,95
+ho-n5-r30-sta,exact_solver_calibrated,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9994,0
+ho-n5-r30-sta,lookup_rule_training_simulations,,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9994,0
+ho-n5-r30-sta,rl_agent_sim,0,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9994,0
+ho-n5-r30-sta,rl_agent_sim,1,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9994,0
+ho-n5-r30-sta,rl_agent_sim,2,0,1,1,met,n257-200-120,intent met,1,n257-200-120,9.0,9.0,0.9994,0

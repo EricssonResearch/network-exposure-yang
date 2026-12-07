@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id></ncl:network-control-loops><network><network-id>device-layer</network-id><network-types><dl:device-layer-topology /></network-types><node>
+      <node-id>nurse-pc-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>nurse-pc-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>nurse-pc-2</node-id>
+      <nt:termination-point>
+        <nt:tp-id>nurse-pc-2-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>tablet-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>tablet-1-radio</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology /></network-types><supporting-network><network-ref>device-layer</network-ref></supporting-network><node>
+      <node-id>hospital-nw</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>nurse-pc-1</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>nurse-pc-2</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>tablet-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>hospital-nw-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    
+    </network></networks>

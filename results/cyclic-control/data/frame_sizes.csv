@@ -1,0 +1,3 @@
+direction,udp_payload_bytes_seen_at_the_emulator,simulated_packetsize_byte
+o2t,40,40
+t2o,40,40

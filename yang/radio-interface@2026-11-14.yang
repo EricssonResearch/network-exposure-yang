@@ -1,0 +1,146 @@
+module radio-interface {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:radio-interface";
+  prefix ri;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import device-layer {
+    prefix dl;
+  }
+
+  organization
+    "Ericsson Research Hungary";
+  contact
+    "Editor:     Marcell Balogh
+     <mailto:marcell.balogh@ericsson.com>";
+  description
+    "This module defines a generic wireless network interface
+     to be extended with specific implementations.";
+
+  revision 2026-11-14 {
+    description
+      "The termination-point augmentation gains three optional leaves that
+       identify the NR carrier a radio port operates: operating-band,
+       channel-bandwidth and subcarrier-spacing (terms of 3GPP TS 38.101-1
+       and TS 38.101-2). A model can thereby state which radio variant of
+       an access asset is deployed; max-data-rate remains the rate the
+       port offers. All other nodes are unchanged. Backwards compatible.";
+    reference
+      "3GPP TS 38.101-1, NR; User Equipment (UE) radio transmission and
+       reception; Part 1: Range 1 Standalone.
+       3GPP TS 38.101-2, NR; User Equipment (UE) radio transmission and
+       reception; Part 2: Range 2 Standalone.";
+  }
+  revision 2026-11-10 {
+    description
+      "The termination-point augmentation also carries max-data-transfer, max-power-transfer and wireless-protocol (previously link-only), because every asset instance of the corpus describes the radio on the port. The 'when' condition of the termination-point augmentation, which referenced the whole datastore (any port of type 'wireless'), is removed: instances use port-type 'radio'/'wifi'/'nr'. Widened to decimal64 (LoRaWAN/NFC rates below 1 Mbit/s). Backwards compatible.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision 2025-01-23 {
+    description
+      "Initial revision.
+       https://help.mikrotik.com/docs/spaces/ROS/pages/8978446/Wireless+Interface";
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    leaf max-data-transfer {
+      type decimal64 {
+        fraction-digits 6;
+      }
+      units "Mbit/s";
+      description
+        "Peak data rate of the radio technology on this port (6 fraction
+         digits: NFC/LoRaWAN rates such as 0.1152 Mbit/s). Added 2026-11-10.";
+    }
+    leaf max-power-transfer {
+      type decimal64 {
+        fraction-digits 3;
+      }
+      units "mW";
+      description
+        "Maximum transmit power of the radio on this port. Added 2026-11-10.";
+    }
+    leaf wireless-protocol {
+      type string;
+      description
+        "Radio protocol (802.11ax, 3GPP-5G-NR, 802.15.1, LoRaWAN, NFC, ...). Added 2026-11-10.";
+    }
+    leaf radio-type {
+      type string;
+      description
+        "wireless type (e.g., cellular, wifi, bluetooth).";
+    }
+    leaf max-data-rate {
+      type uint32;
+      units "Mbps";
+      description
+        "Rate this radio interface can sustain, in Mbit/s.  The link
+         leaf max-data-transfer states the peak the radio technology
+         permits; this states what the interface itself offers, which
+         is the figure a declared flow has to fit into.";
+    }
+    leaf operating-band {
+      type string {
+        pattern 'n[1-9][0-9]{0,2}';
+      }
+      description
+        "NR operating band of the carrier on this port, by its designation
+         in 3GPP TS 38.101-1, Table 5.2-1 (frequency range 1, e.g. n41,
+         n78) or TS 38.101-2, Table 5.2-1 (frequency range 2, e.g. n257).
+         Added 2026-11-14.";
+      reference
+        "3GPP TS 38.101-1, clause 5.2; 3GPP TS 38.101-2, clause 5.2";
+    }
+    leaf channel-bandwidth {
+      type uint16;
+      units "MHz";
+      description
+        "Channel bandwidth of the NR carrier on this port (BW_Channel in
+         3GPP TS 38.101-1 and TS 38.101-2, clause 5.3; the values an
+         operating band supports per subcarrier spacing are those of
+         Table 5.3.5-1 of the respective part). Added 2026-11-14.";
+      reference
+        "3GPP TS 38.101-1, clause 5.3; 3GPP TS 38.101-2, clause 5.3";
+    }
+    leaf subcarrier-spacing {
+      type uint16 {
+        range "15 | 30 | 60 | 120 | 480 | 960";
+      }
+      units "kHz";
+      description
+        "Subcarrier spacing (SCS) of the NR carrier on this port; together
+         with channel-bandwidth it determines the maximum transmission
+         bandwidth configuration N_RB (3GPP TS 38.101-1, Table 5.3.2-1;
+         TS 38.101-2, Table 5.3.2-1). Added 2026-11-14.";
+      reference
+        "3GPP TS 38.101-1, clause 5.3.2; 3GPP TS 38.101-2, clause 5.3.2";
+    }
+  }
+  augment "/nw:networks/nw:network/nt:link/dl:device-layer-link-attributes" {
+    when "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes/dl:port-type = 'wireless'";
+    leaf max-data-transfer {
+      type uint16;
+      units "Gbps";
+      description
+        "maximum data transfer rate in Gbps";
+    }
+    leaf max-power-transfer {
+      type uint16;
+      units "W";
+      description
+        "maximum power transfer in W";
+    }
+    leaf wireless-protocol {
+      type string;
+      description
+        " Wireless protocol version (e.g., 802.11g, 3GPPrel17, Bluetooth 5.0).";
+    }
+  }
+}

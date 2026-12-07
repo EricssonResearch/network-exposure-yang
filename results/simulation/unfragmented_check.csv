@@ -1,0 +1,8 @@
+config,datagram,n_ues,offered_sum_mbps,sum_goodput_mbps,mean_deficit,mean_delay_ms
+n78-100-60,1400 bytes (one IP packet),6,180.0,179.9,0.0005,3.76
+n78-100-60,1500 bytes (two IP fragments),6,180.0,179.88,0.0007,3.73
+n78-100-60,1400 bytes (one IP packet),6,210.0,137.29,0.3462,112.67
+n78-100-60,1400 bytes (one IP packet),6,240.0,93.48,0.6105,165.56
+n78-100-60,1500 bytes (two IP fragments),6,240.0,101.2,0.5783,153.27
+n78-50-30,1400 bytes (one IP packet),6,120.0,49.33,0.5889,304.96
+n78-50-30,1500 bytes (two IP fragments),6,120.0,52.84,0.5597,285.46

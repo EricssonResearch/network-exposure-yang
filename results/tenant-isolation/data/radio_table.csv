@@ -1,0 +1,46 @@
+condition,note,n_seeds,sim_time_s,tenant,streams,kind,five_qi,weight,nominal_weight,reserved_mbps,offered_mbps,delivered_mbps_mean,delivered_mbps_min_seed,delivered_mbps_max_seed,per_stream_min_mbps,per_stream_max_mbps,delivered_over_reserved,delivered_over_min_reserved_offered,delivered_over_offered,predicted_mbps,delay_ms_mean,cell_delivered_mbps
+K0_saturation,"8 x 40 offered on the default bearer, two observers",2,12.0,A,4,cbr,9,10,10,0,160.0,80.52,80.51,80.53,20.13,20.14,,,0.503,80.52,712.0,161.04
+K0_saturation,"8 x 40 offered on the default bearer, two observers",2,12.0,B,4,cbr,9,10,10,0,160.0,80.52,80.51,80.52,20.13,20.14,,,0.503,80.52,712.3,161.04
+T2-0_in_profile,both tenants send what is reserved; no priority,2,12.0,A,2,cbr,9,10,10,60,60.0,59.98,59.97,59.98,29.98,29.99,1.0,1.0,1.0,60.0,3.5,119.95
+T2-0_in_profile,both tenants send what is reserved; no priority,2,12.0,B,4,cbr,9,10,10,60,60.0,59.97,59.97,59.97,14.99,14.99,1.0,1.0,1.0,60.0,3.9,119.95
+T2-1_B_rate_x2.7,B exceeds its reservation with larger streams (160); no priority,2,12.0,A,2,cbr,9,10,10,60,60.0,53.87,53.87,53.87,26.94,26.94,0.898,0.898,0.898,53.68,399.8,161.62
+T2-1_B_rate_x2.7,B exceeds its reservation with larger streams (160); no priority,2,12.0,B,4,cbr,9,10,10,60,160.0,107.74,107.74,107.75,26.93,26.94,1.796,1.796,0.673,107.36,525.9,161.62
+T2-2_B_more_flows,B exceeds its reservation with more streams (160); no priority,2,12.0,A,2,cbr,9,10,10,60,60.0,32.09,32.09,32.09,16.04,16.05,0.535,0.535,0.535,32.21,863.9,160.46
+T2-2_B_more_flows,B exceeds its reservation with more streams (160); no priority,2,12.0,B,8,cbr,9,10,10,60,160.0,128.37,128.37,128.38,16.04,16.05,2.14,2.14,0.802,128.83,710.8,160.46
+T2-3_A_prioritised,"as T2-2, A on 5QI 2, B on the default bearer",2,12.0,A,2,cbr,2,60,60,60,60.0,59.98,59.98,59.98,29.99,29.99,1.0,1.0,1.0,60.0,3.4,160.64
+T2-3_A_prioritised,"as T2-2, A on 5QI 2, B on the default bearer",2,12.0,B,8,cbr,9,10,10,60,160.0,100.67,100.66,100.68,12.58,12.59,1.678,1.678,0.629,101.04,1015.0,160.64
+T2-4_same_class,"as T2-2, both tenants on 5QI 2",2,12.0,A,2,cbr,2,60,60,60,60.0,32.09,32.09,32.09,16.04,16.05,0.535,0.535,0.535,32.21,864.2,160.46
+T2-4_same_class,"as T2-2, both tenants on 5QI 2",2,12.0,B,8,cbr,2,60,60,60,160.0,128.37,128.36,128.37,16.04,16.05,2.139,2.139,0.802,128.83,711.1,160.46
+T2-5_two_classes,"as T2-2, A on 5QI 3 (level 30), B on 5QI 4 (level 50)",2,12.0,A,2,cbr,3,70,70,60,60.0,41.61,41.61,41.62,20.8,20.81,0.694,0.694,0.694,41.75,651.9,160.45
+T2-5_two_classes,"as T2-2, A on 5QI 3 (level 30), B on 5QI 4 (level 50)",2,12.0,B,8,cbr,4,50,50,60,160.0,118.84,118.84,118.84,14.85,14.86,1.981,1.981,0.743,119.29,816.8,160.45
+T2-6_A_exceeds,"prioritised tenant A doubles its rate, B sends what is reserved",2,12.0,A,2,cbr,2,60,60,60,120.0,119.95,119.95,119.95,59.97,59.98,1.999,1.999,1.0,120.0,3.4,161.66
+T2-6_A_exceeds,"prioritised tenant A doubles its rate, B sends what is reserved",2,12.0,B,4,cbr,9,10,10,60,60.0,41.7,41.7,41.71,10.42,10.43,0.695,0.695,0.695,41.04,1094.8,161.66
+T2-7_B_policed,as T2-2 with B's sources limited to its reservation (rate treatment at the sources); no priority,2,12.0,A,2,cbr,9,10,10,60,60.0,59.98,59.97,59.98,29.99,29.99,1.0,1.0,1.0,60.0,3.6,119.95
+T2-7_B_policed,as T2-2 with B's sources limited to its reservation (rate treatment at the sources); no priority,2,12.0,B,8,cbr,9,10,10,60,60.0,59.97,59.97,59.98,7.5,7.5,1.0,1.0,1.0,60.0,4.6,119.95
+T3-0_in_profile,"rate class, delay-critical class, best effort; all within the reservation",2,12.0,A,2,cbr,2,60,60,60,60.0,59.98,59.98,59.98,29.99,29.99,1.0,1.0,1.0,60.0,3.8,127.95
+T3-0_in_profile,"rate class, delay-critical class, best effort; all within the reservation",2,12.0,L,4,cbr,83,78,78,15,8.0,8.0,8.0,8.0,2.0,2.0,0.533,1.0,1.0,8.0,4.8,127.95
+T3-0_in_profile,"rate class, delay-critical class, best effort; all within the reservation",2,12.0,C,4,cbr,9,10,10,60,60.0,59.97,59.97,59.97,14.99,14.99,0.999,0.999,0.999,60.0,4.2,127.95
+T3-1_C_overload,best-effort tenant C offers 200,2,12.0,A,2,cbr,2,60,60,60,60.0,59.97,59.97,59.97,29.98,29.99,1.0,1.0,1.0,60.0,4.0,154.79
+T3-1_C_overload,best-effort tenant C offers 200,2,12.0,L,4,cbr,83,78,78,15,8.0,8.0,8.0,8.0,2.0,2.0,0.533,1.0,1.0,8.0,4.4,154.79
+T3-1_C_overload,best-effort tenant C offers 200,2,12.0,C,8,cbr,9,10,10,60,200.0,86.82,86.73,86.91,10.84,10.87,1.447,1.447,0.434,93.04,1240.7,154.79
+T3-2_C_overload_no_priority,"as T3-1, every stream on the default bearer",2,12.0,A,2,cbr,9,10,10,60,60.0,29.69,29.69,29.7,14.84,14.85,0.495,0.495,0.495,30.61,934.2,156.46
+T3-2_C_overload_no_priority,"as T3-1, every stream on the default bearer",2,12.0,L,4,cbr,9,10,10,15,8.0,8.0,8.0,8.0,2.0,2.0,0.533,1.0,1.0,8.0,4.4,156.46
+T3-2_C_overload_no_priority,"as T3-1, every stream on the default bearer",2,12.0,C,8,cbr,9,10,10,60,200.0,118.76,118.76,118.77,14.84,14.85,1.979,1.979,0.594,122.43,904.9,156.46
+SH-0_scheduler_only,"all offer their required rates; no priority, nothing shaped",2,12.0,A,2,cbr,9,10,10,0,60.0,29.09,29.09,29.09,14.54,14.55,,,0.485,29.28,953.7,160.02
+SH-0_scheduler_only,"all offer their required rates; no priority, nothing shaped",2,12.0,B,6,cbr,9,10,10,0,90.0,87.29,87.28,87.3,14.54,14.55,,,0.97,87.84,138.1,160.02
+SH-0_scheduler_only,"all offer their required rates; no priority, nothing shaped",2,12.0,C,3,cbr,9,10,10,0,60.0,43.64,43.63,43.64,14.53,14.55,,,0.727,43.92,842.9,160.02
+SH-1_shaped_to_max_min,sources shaped to the model's max-min allocation at the capacity value 150 (each tenant 71.4 % of its required rate),2,12.0,A,2,cbr,9,10,10,0,42.86,42.84,42.84,42.84,21.42,21.42,,,1.0,42.86,4.3,149.94
+SH-1_shaped_to_max_min,sources shaped to the model's max-min allocation at the capacity value 150 (each tenant 71.4 % of its required rate),2,12.0,B,6,cbr,9,10,10,0,64.29,64.26,64.26,64.26,10.71,10.71,,,1.0,64.29,3.8,149.94
+SH-1_shaped_to_max_min,sources shaped to the model's max-min allocation at the capacity value 150 (each tenant 71.4 % of its required rate),2,12.0,C,3,cbr,9,10,10,0,42.86,42.84,42.84,42.84,14.28,14.28,,,1.0,42.86,3.5,149.94
+SH-2_weights_prop_to_rate,all offer their required rates; 5QI chosen so that the weight of a stream is proportional to its rate (60 : 30 : 40),2,12.0,A,2,cbr,2,60,60,0,60.0,59.97,59.97,59.98,29.98,29.99,,,1.0,60.0,3.9,158.15
+SH-2_weights_prop_to_rate,all offer their required rates; 5QI chosen so that the weight of a stream is proportional to its rate (60 : 30 : 40),2,12.0,B,6,cbr,7,10,30,0,90.0,65.45,65.34,65.56,10.89,10.93,,,0.727,67.36,1020.2,158.15
+SH-2_weights_prop_to_rate,all offer their required rates; 5QI chosen so that the weight of a stream is proportional to its rate (60 : 30 : 40),2,12.0,C,3,cbr,6,10,40,0,60.0,32.72,32.67,32.78,10.89,10.93,,,0.545,33.68,1186.4,158.15
+SH-3_gbr_classes,"all offer their required rates; GBR classes ordered like the rates: 5QI 1, 4, 2 (weights 80 : 50 : 60); added after SH-2 showed that non-GBR classes carry no uplink weight in the simulator",2,12.0,A,2,cbr,1,80,80,0,60.0,40.06,40.05,40.07,20.02,20.04,,,0.668,40.26,682.0,160.02
+SH-3_gbr_classes,"all offer their required rates; GBR classes ordered like the rates: 5QI 1, 4, 2 (weights 80 : 50 : 60); added after SH-2 showed that non-GBR classes carry no uplink weight in the simulator",2,12.0,B,6,cbr,4,50,50,0,90.0,74.95,74.94,74.95,12.49,12.49,,,0.833,75.49,734.4,160.02
+SH-3_gbr_classes,"all offer their required rates; GBR classes ordered like the rates: 5QI 1, 4, 2 (weights 80 : 50 : 60); added after SH-2 showed that non-GBR classes carry no uplink weight in the simulator",2,12.0,C,3,cbr,2,60,60,0,60.0,45.02,45.0,45.03,15.0,15.01,,,0.75,45.29,803.9,160.02
+T2-3_A_prioritised_20s,T2-3 with 20 s of simulated time,1,20.0,A,2,cbr,2,60,60,60,60.0,59.99,59.99,59.99,29.99,29.99,1.0,1.0,1.0,60.0,3.4,160.67
+T2-3_A_prioritised_20s,T2-3 with 20 s of simulated time,1,20.0,B,8,cbr,9,10,10,60,160.0,100.68,100.68,100.68,12.58,12.59,1.678,1.678,0.629,101.04,1123.6,160.67
+T2-2_video,T2-2 with frame-based video sources,2,20.0,A,2,video,9,10,10,60,60.0,4.75,4.7,4.79,2.35,2.41,0.079,0.079,0.079,32.21,582.3,85.2
+T2-2_video,T2-2 with frame-based video sources,2,20.0,B,8,video,9,10,10,60,160.0,80.45,80.45,80.45,9.88,10.22,1.341,1.341,0.503,128.83,740.4,85.2
+T2-3_video,T2-3 with frame-based video sources,2,20.0,A,2,video,2,60,60,60,60.0,59.88,59.82,59.94,29.88,30.0,0.998,0.998,0.998,60.0,23.8,86.77
+T2-3_video,T2-3 with frame-based video sources,2,20.0,B,8,video,9,10,10,60,160.0,26.89,26.68,27.1,3.16,3.55,0.448,0.448,0.168,101.04,956.2,86.77

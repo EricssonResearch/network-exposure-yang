@@ -1,0 +1,103 @@
+{
+ "schema": 2,
+ "key": "fd0f71fb956958d4209aad38a705d3a3d02c2d30",
+ "spec": {
+  "access": "5g",
+  "sim_time": 8.0,
+  "band_hz": 3500000000.0,
+  "numerology": 1,
+  "direction": "tangential",
+  "observer_mobility": "static",
+  "scheduler": "TdmaPF",
+  "ues": [
+   {
+    "rate_mbps": 20.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   },
+   {
+    "rate_mbps": 20.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   },
+   {
+    "rate_mbps": 20.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   }
+  ],
+  "geometry": "all_around"
+ },
+ "seed": 0,
+ "flows": [
+  {
+   "ue": 0,
+   "node": 2,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 20.0,
+   "goodput_mbps": 19.9354,
+   "thr_mbps": 19.9994,
+   "delay_ms": 27.4541,
+   "jitter_ms": 1.5649,
+   "frame_loss": 0.00664,
+   "tx_frames": 301,
+   "rx_frames": 299,
+   "fragments_per_frame": 29,
+   "deficit": 0.00323,
+   "deficit_thr": 3e-05,
+   "found": true
+  },
+  {
+   "ue": 1,
+   "node": 3,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 20.0,
+   "goodput_mbps": 19.8656,
+   "thr_mbps": 19.8835,
+   "delay_ms": 27.997,
+   "jitter_ms": 1.7779,
+   "frame_loss": 0.00334,
+   "tx_frames": 299,
+   "rx_frames": 298,
+   "fragments_per_frame": 29,
+   "deficit": 0.00672,
+   "deficit_thr": 0.00582,
+   "found": true
+  },
+  {
+   "ue": 2,
+   "node": 4,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 20.0,
+   "goodput_mbps": 19.9345,
+   "thr_mbps": 19.9744,
+   "delay_ms": 29.05,
+   "jitter_ms": 2.3084,
+   "frame_loss": 0.00664,
+   "tx_frames": 301,
+   "rx_frames": 299,
+   "fragments_per_frame": 29,
+   "deficit": 0.00328,
+   "deficit_thr": 0.00128,
+   "found": true
+  }
+ ],
+ "agg": {
+  "n_flows": 3,
+  "deficit_mean": 0.00441,
+  "deficit_thr_mean": 0.00238,
+  "goodput_sum_mbps": 59.7355,
+  "delay_ms_mean": 28.16703,
+  "jitter_ms_mean": 1.88373,
+  "frame_loss_mean": 0.00554,
+  "thr_sum_mbps": 59.8573,
+  "req_sum_mbps": 60.0,
+  "all_flows_found": true
+ },
+ "wall_s": 41.48,
+ "rss_mb": 855,
+ "source": "ns3_eval"
+}

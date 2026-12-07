@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Access: Wi‑Fi AR Maintenance (canonical example)
+     Layers: device-layer (AR HMD, Wi‑Fi AP, Edge box), network-layer (Wi‑Fi controller, Edge renderer), application-layer (AR maintenance app)
+     Control loop: app → wifi-controller → edge-renderer; feedback: AR stream/events → app through controller.
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+  <ncl:network-control-loops>
+    <ncl:id>cl-1</ncl:id>
+    <!-- Control: App configures session via Wi‑Fi controller to Edge renderer -->
+    <ncl:controller>
+      <ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>ar-maintenance-app</ncl:source-node>
+          <ncl:source-tp>ar-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>wifi-controller</ncl:dest-node>
+          <ncl:dest-tp>wifi-controller-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <ncl:controller>
+      <ncl:link-id>c2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>wifi-controller</ncl:source-node>
+          <ncl:source-tp>wifi-controller-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>edge-renderer</ncl:dest-node>
+          <ncl:dest-tp>edge-renderer-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+
+    <!-- Feedback: AR headset stream/events via AP → controller → app -->
+    <ncl:feedback>
+      <ncl:link-id>f1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>ar-hmd-1</ncl:source-node>
+          <ncl:source-tp>ar-hmd-1-radio</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>wifi-ap-1</ncl:dest-node>
+          <ncl:dest-tp>wifi-ap-1-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+    <ncl:feedback>
+      <ncl:link-id>f2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>wifi-ap-1</ncl:source-node>
+          <ncl:source-tp>wifi-ap-1-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>wifi-controller</ncl:dest-node>
+          <ncl:dest-tp>wifi-controller-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+    <ncl:feedback>
+      <ncl:link-id>f3</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f3</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>wifi-controller</ncl:source-node>
+          <ncl:source-tp>wifi-controller-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>ar-maintenance-app</ncl:dest-node>
+          <ncl:dest-tp>ar-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+    </network-types>
+
+    <node>
+      <node-id>ar-hmd-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>ar-hmd-1-radio</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>wifi-ap-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>wifi-ap-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>wifi-ap-1-radio-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>edge-box-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>edge-box-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- AP uplink to edge-box (wired) -->
+    <nt:link>
+      <nt:link-id>wifi-ap-1-eth-to-edge</nt:link-id>
+      <nt:source>
+        <nt:source-node>wifi-ap-1</nt:source-node>
+        <nt:source-tp>wifi-ap-1-eth-0</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>edge-box-1</nt:dest-node>
+        <nt:dest-tp>edge-box-1-eth-0</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Network Layer -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>wifi-controller</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>wifi-ap-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>wifi-controller-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>edge-renderer</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>edge-box-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>edge-renderer-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- AR HMD associates to AP (radio) represented as link to AP logical interface -->
+    <nt:link>
+      <nt:link-id>hmd-to-ap</nt:link-id>
+      <nt:source>
+        <nt:source-node>ar-hmd-1</nt:source-node>
+        <nt:source-tp>ar-hmd-1-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>wifi-ap-1</nt:dest-node>
+        <nt:dest-tp>wifi-ap-1-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <!-- AP to edge renderer logical connectivity -->
+    <nt:link>
+      <nt:link-id>ap-to-renderer</nt:link-id>
+      <nt:source>
+        <nt:source-node>wifi-ap-1</nt:source-node>
+        <nt:source-tp>wifi-ap-1-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>edge-renderer</nt:dest-node>
+        <nt:dest-tp>edge-renderer-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <!-- Define AP logical interface -->
+    <node>
+      <node-id>wifi-ap-1</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>wifi-ap-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>wifi-ap-1-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+  </network>
+
+  <!-- Application Layer -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>ar-maintenance-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>wifi-controller</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>edge-renderer</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>ar-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <nt:link>
+      <nt:link-id>app-to-controller</nt:link-id>
+      <nt:source>
+        <nt:source-node>ar-maintenance-app</nt:source-node>
+        <nt:source-tp>ar-app-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>wifi-controller</nt:dest-node>
+        <nt:dest-tp>wifi-controller-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+</networks>

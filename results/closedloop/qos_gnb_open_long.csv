@@ -1,0 +1,401 @@
+condition,seed,stream,stream_class,required_mbps,offered_mbps,delivered_mbps,delay_ms,frame_loss,in_gnb
+"no request, required rates",1,0,30 Mbit/s stream,30.0,30.0,29.9989,21.3386,0.00098,0
+"no request, required rates",1,1,30 Mbit/s stream,30.0,30.0,30.0593,21.7734,0.00098,0
+"no request, required rates",1,2,camera stream,10.0,10.0,10.0078,10.176,0.00098,0
+"no request, required rates",1,3,camera stream,10.0,10.0,10.0009,10.3417,0.0,0
+"no request, required rates",1,4,camera stream,10.0,10.0,9.96,10.4493,0.00098,0
+"no request, required rates",1,5,camera stream,10.0,10.0,10.0193,10.59,0.00098,0
+"no request, required rates",1,6,camera stream,10.0,10.0,9.9999,10.5796,0.00098,0
+"no request, required rates",1,7,camera stream,10.0,10.0,10.0193,10.7868,0.00098,0
+"no request, required rates",1,8,camera stream,10.0,10.0,9.9992,10.942,0.0,0
+"no request, required rates",1,9,camera stream,10.0,10.0,10.0093,11.0258,0.00098,0
+"no request, desired rates",1,0,30 Mbit/s stream,30.0,30.0,2.3527,576.7747,0.92165,0
+"no request, desired rates",1,1,30 Mbit/s stream,30.0,30.0,2.4117,589.1038,0.91984,0
+"no request, desired rates",1,2,camera stream,10.0,20.0,10.0563,738.7133,0.49804,0
+"no request, desired rates",1,3,camera stream,10.0,20.0,10.1577,731.3872,0.49216,0
+"no request, desired rates",1,4,camera stream,10.0,20.0,10.2737,739.6421,0.48476,0
+"no request, desired rates",1,5,camera stream,10.0,20.0,9.9605,734.6669,0.50342,0
+"no request, desired rates",1,6,camera stream,10.0,20.0,10.0972,735.1887,0.49559,0
+"no request, desired rates",1,7,camera stream,10.0,20.0,10.0003,733.8824,0.50147,0
+"no request, desired rates",1,8,camera stream,10.0,20.0,10.0774,741.9306,0.49608,0
+"no request, desired rates",1,9,camera stream,10.0,20.0,10.04,743.6894,0.49902,0
+"gNB only, required rates",1,0,30 Mbit/s stream,30.0,30.0,29.9989,23.4353,0.00098,1
+"gNB only, required rates",1,1,30 Mbit/s stream,30.0,30.0,30.0593,23.7443,0.00098,1
+"gNB only, required rates",1,2,camera stream,10.0,10.0,10.0078,17.5635,0.00098,0
+"gNB only, required rates",1,3,camera stream,10.0,10.0,9.9911,17.5871,0.00098,0
+"gNB only, required rates",1,4,camera stream,10.0,10.0,9.96,17.9235,0.00098,0
+"gNB only, required rates",1,5,camera stream,10.0,10.0,10.0095,17.9887,0.00196,0
+"gNB only, required rates",1,6,camera stream,10.0,10.0,9.9901,18.1403,0.00196,0
+"gNB only, required rates",1,7,camera stream,10.0,10.0,10.0193,18.3655,0.00098,0
+"gNB only, required rates",1,8,camera stream,10.0,10.0,9.9894,18.8285,0.00098,0
+"gNB only, required rates",1,9,camera stream,10.0,10.0,10.0093,18.7055,0.00098,0
+"gNB only, desired rates",1,0,30 Mbit/s stream,30.0,30.0,29.9989,23.7463,0.00098,1
+"gNB only, desired rates",1,1,30 Mbit/s stream,30.0,30.0,30.0593,24.006,0.00098,1
+"gNB only, desired rates",1,2,camera stream,10.0,20.0,3.3527,953.1197,0.83268,0
+"gNB only, desired rates",1,3,camera stream,10.0,20.0,3.3141,942.883,0.83431,0
+"gNB only, desired rates",1,4,camera stream,10.0,20.0,3.2745,947.3295,0.83579,0
+"gNB only, desired rates",1,5,camera stream,10.0,20.0,3.0784,916.8763,0.84653,0
+"gNB only, desired rates",1,6,camera stream,10.0,20.0,3.3137,945.1059,0.83448,0
+"gNB only, desired rates",1,7,camera stream,10.0,20.0,3.4318,966.3218,0.82893,0
+"gNB only, desired rates",1,8,camera stream,10.0,20.0,3.3129,951.6637,0.83431,0
+"gNB only, desired rates",1,9,camera stream,10.0,20.0,3.2158,943.2899,0.83953,0
+"no request, required rates",2,0,30 Mbit/s stream,30.0,30.0,29.8539,21.4887,0.00098,0
+"no request, required rates",2,1,30 Mbit/s stream,30.0,30.0,29.9117,21.7557,0.00196,0
+"no request, required rates",2,2,camera stream,10.0,10.0,9.989,10.1778,0.00098,0
+"no request, required rates",2,3,camera stream,10.0,10.0,9.9701,10.2498,0.0,0
+"no request, required rates",2,4,camera stream,10.0,10.0,10.0392,10.3553,0.0,0
+"no request, required rates",2,5,camera stream,10.0,10.0,10.0187,10.5757,0.00098,0
+"no request, required rates",2,6,camera stream,10.0,10.0,10.001,10.6507,0.00098,0
+"no request, required rates",2,7,camera stream,10.0,10.0,10.0295,10.8373,0.00098,0
+"no request, required rates",2,8,camera stream,10.0,10.0,10.0189,10.9673,0.00098,0
+"no request, required rates",2,9,camera stream,10.0,10.0,10.0,11.0028,0.00098,0
+"no request, desired rates",2,0,30 Mbit/s stream,30.0,30.0,2.5303,600.0097,0.91535,0
+"no request, desired rates",2,1,30 Mbit/s stream,30.0,30.0,2.5589,605.7172,0.91462,0
+"no request, desired rates",2,2,camera stream,10.0,20.0,10.1953,742.2835,0.4902,0
+"no request, desired rates",2,3,camera stream,10.0,20.0,10.3523,742.6173,0.48083,0
+"no request, desired rates",2,4,camera stream,10.0,20.0,9.901,737.3879,0.50684,0
+"no request, desired rates",2,5,camera stream,10.0,20.0,10.038,738.9387,0.49951,0
+"no request, desired rates",2,6,camera stream,10.0,20.0,10.1181,734.6247,0.49461,0
+"no request, desired rates",2,7,camera stream,10.0,20.0,9.9224,741.8644,0.50586,0
+"no request, desired rates",2,8,camera stream,10.0,20.0,9.9985,737.2728,0.50147,0
+"no request, desired rates",2,9,camera stream,10.0,20.0,10.0578,737.8475,0.49755,0
+"gNB only, required rates",2,0,30 Mbit/s stream,30.0,30.0,29.8539,23.5599,0.00098,1
+"gNB only, required rates",2,1,30 Mbit/s stream,30.0,30.0,29.9117,23.6036,0.00196,1
+"gNB only, required rates",2,2,camera stream,10.0,10.0,9.989,17.2949,0.00098,0
+"gNB only, required rates",2,3,camera stream,10.0,10.0,9.9602,17.4311,0.00098,0
+"gNB only, required rates",2,4,camera stream,10.0,10.0,10.0294,17.6534,0.00098,0
+"gNB only, required rates",2,5,camera stream,10.0,10.0,10.0187,17.9531,0.00098,0
+"gNB only, required rates",2,6,camera stream,10.0,10.0,10.001,18.0746,0.00098,0
+"gNB only, required rates",2,7,camera stream,10.0,10.0,10.0295,18.0593,0.00098,0
+"gNB only, required rates",2,8,camera stream,10.0,10.0,10.0091,18.4178,0.00196,0
+"gNB only, required rates",2,9,camera stream,10.0,10.0,10.0,18.5405,0.00098,0
+"gNB only, desired rates",2,0,30 Mbit/s stream,30.0,30.0,29.8539,23.6766,0.00098,1
+"gNB only, desired rates",2,1,30 Mbit/s stream,30.0,30.0,29.9117,24.0765,0.00196,1
+"gNB only, desired rates",2,2,camera stream,10.0,20.0,3.5492,974.8466,0.82255,0
+"gNB only, desired rates",2,3,camera stream,10.0,20.0,3.5488,974.3467,0.82203,0
+"gNB only, desired rates",2,4,camera stream,10.0,20.0,3.1959,934.1422,0.84082,0
+"gNB only, desired rates",2,5,camera stream,10.0,20.0,3.5483,973.3254,0.82307,0
+"gNB only, desired rates",2,6,camera stream,10.0,20.0,3.2942,942.2064,0.83546,0
+"gNB only, desired rates",2,7,camera stream,10.0,20.0,3.3336,957.5223,0.83398,0
+"gNB only, desired rates",2,8,camera stream,10.0,20.0,3.4506,964.7236,0.82796,0
+"gNB only, desired rates",2,9,camera stream,10.0,20.0,3.2149,938.2507,0.83937,0
+"no request, required rates",0,0,30 Mbit/s stream,30.0,30.0,30.0582,20.9492,0.00098,0
+"no request, required rates",0,1,30 Mbit/s stream,30.0,30.0,29.8519,21.2389,0.00098,0
+"no request, required rates",0,2,camera stream,10.0,10.0,10.0001,10.1007,0.00098,0
+"no request, required rates",0,3,camera stream,10.0,10.0,9.9801,10.3629,0.00098,0
+"no request, required rates",0,4,camera stream,10.0,10.0,9.9897,10.484,0.0,0
+"no request, required rates",0,5,camera stream,10.0,10.0,10.0114,10.5021,0.00098,0
+"no request, required rates",0,6,camera stream,10.0,10.0,9.9799,10.6214,0.00098,0
+"no request, required rates",0,7,camera stream,10.0,10.0,9.9603,10.8083,0.00098,0
+"no request, required rates",0,8,camera stream,10.0,10.0,9.9896,10.9705,0.00098,0
+"no request, required rates",0,9,camera stream,10.0,10.0,9.9903,10.9487,0.00098,0
+"no request, desired rates",0,0,30 Mbit/s stream,30.0,30.0,2.5593,603.7939,0.91496,0
+"no request, desired rates",0,1,30 Mbit/s stream,30.0,30.0,2.3825,576.5672,0.92028,0
+"no request, desired rates",0,2,camera stream,10.0,20.0,10.059,735.1712,0.49755,0
+"no request, desired rates",0,3,camera stream,10.0,20.0,10.1961,745.078,0.4897,0
+"no request, desired rates",0,4,camera stream,10.0,20.0,10.176,732.2806,0.49068,0
+"no request, desired rates",0,5,camera stream,10.0,20.0,10.0012,737.4671,0.50098,0
+"no request, desired rates",0,6,camera stream,10.0,20.0,10.0982,742.5945,0.4946,0
+"no request, desired rates",0,7,camera stream,10.0,20.0,10.3316,739.3461,0.48181,0
+"no request, desired rates",0,8,camera stream,10.0,20.0,10.1958,743.3838,0.4902,0
+"no request, desired rates",0,9,camera stream,10.0,20.0,10.1372,747.7886,0.49314,0
+"gNB only, required rates",0,0,30 Mbit/s stream,30.0,30.0,30.0582,23.3454,0.00098,1
+"gNB only, required rates",0,1,30 Mbit/s stream,30.0,30.0,29.8225,23.6232,0.00197,1
+"gNB only, required rates",0,2,camera stream,10.0,10.0,10.0001,17.4413,0.00098,0
+"gNB only, required rates",0,3,camera stream,10.0,10.0,9.9801,17.507,0.00098,0
+"gNB only, required rates",0,4,camera stream,10.0,10.0,9.9799,17.7997,0.00098,0
+"gNB only, required rates",0,5,camera stream,10.0,10.0,10.0212,17.7457,0.0,0
+"gNB only, required rates",0,6,camera stream,10.0,10.0,9.9799,17.9393,0.00098,0
+"gNB only, required rates",0,7,camera stream,10.0,10.0,9.9603,18.1841,0.00098,0
+"gNB only, required rates",0,8,camera stream,10.0,10.0,9.9896,18.5873,0.00098,0
+"gNB only, required rates",0,9,camera stream,10.0,10.0,9.9903,18.4835,0.00098,0
+"gNB only, desired rates",0,0,30 Mbit/s stream,30.0,30.0,30.0582,23.8804,0.00098,1
+"gNB only, desired rates",0,1,30 Mbit/s stream,30.0,30.0,29.8225,24.2342,0.00197,1
+"gNB only, desired rates",0,2,camera stream,10.0,20.0,3.294,943.8067,0.83546,0
+"gNB only, desired rates",0,3,camera stream,10.0,20.0,3.3324,948.9412,0.83317,0
+"gNB only, desired rates",0,4,camera stream,10.0,20.0,3.3727,945.2583,0.83121,0
+"gNB only, desired rates",0,5,camera stream,10.0,20.0,3.275,943.1035,0.83659,0
+"gNB only, desired rates",0,6,camera stream,10.0,20.0,3.5686,981.8057,0.82139,0
+"gNB only, desired rates",0,7,camera stream,10.0,20.0,3.4309,963.1452,0.82793,0
+"gNB only, desired rates",0,8,camera stream,10.0,20.0,3.0979,921.9584,0.8451,0
+"gNB only, desired rates",0,9,camera stream,10.0,20.0,3.3725,964.145,0.83137,0
+"no request, required rates",5,0,30 Mbit/s stream,30.0,30.0,30.0603,21.2166,0.00195,0
+"no request, required rates",5,1,30 Mbit/s stream,30.0,30.0,30.0578,21.4087,0.00098,0
+"no request, required rates",5,2,camera stream,10.0,10.0,9.9912,10.1596,0.00098,0
+"no request, required rates",5,3,camera stream,10.0,10.0,10.0194,10.228,0.00098,0
+"no request, required rates",5,4,camera stream,10.0,10.0,9.9606,10.4717,0.00098,0
+"no request, required rates",5,5,camera stream,10.0,10.0,9.9896,10.6066,0.00098,0
+"no request, required rates",5,6,camera stream,10.0,10.0,10.0005,10.6685,0.00098,0
+"no request, required rates",5,7,camera stream,10.0,10.0,10.009,10.8118,0.00098,0
+"no request, required rates",5,8,camera stream,10.0,10.0,10.0396,11.0278,0.00098,0
+"no request, required rates",5,9,camera stream,10.0,10.0,10.0295,10.976,0.0,0
+"no request, desired rates",5,0,30 Mbit/s stream,30.0,30.0,2.4707,602.3352,0.91797,0
+"no request, desired rates",5,1,30 Mbit/s stream,30.0,30.0,2.4117,591.3117,0.91984,0
+"no request, desired rates",5,2,camera stream,10.0,20.0,10.1381,739.3338,0.49314,0
+"no request, desired rates",5,3,camera stream,10.0,20.0,10.001,737.5608,0.50147,0
+"no request, desired rates",5,4,camera stream,10.0,20.0,10.3136,742.4737,0.48279,0
+"no request, desired rates",5,5,camera stream,10.0,20.0,10.1172,734.5878,0.49412,0
+"no request, desired rates",5,6,camera stream,10.0,20.0,10.059,740.2334,0.49755,0
+"no request, desired rates",5,7,camera stream,10.0,20.0,10.0584,736.6356,0.49804,0
+"no request, desired rates",5,8,camera stream,10.0,20.0,9.9414,733.8437,0.50537,0
+"no request, desired rates",5,9,camera stream,10.0,20.0,10.0003,730.162,0.50147,0
+"gNB only, required rates",5,0,30 Mbit/s stream,30.0,30.0,30.0898,23.2102,0.00098,1
+"gNB only, required rates",5,1,30 Mbit/s stream,30.0,30.0,30.0578,23.5349,0.00098,1
+"gNB only, required rates",5,2,camera stream,10.0,10.0,9.9912,17.4946,0.00098,0
+"gNB only, required rates",5,3,camera stream,10.0,10.0,10.0194,17.6852,0.00098,0
+"gNB only, required rates",5,4,camera stream,10.0,10.0,9.9606,17.904,0.00098,0
+"gNB only, required rates",5,5,camera stream,10.0,10.0,9.9896,17.9432,0.00098,0
+"gNB only, required rates",5,6,camera stream,10.0,10.0,10.0005,17.997,0.00098,0
+"gNB only, required rates",5,7,camera stream,10.0,10.0,10.009,18.1947,0.00098,0
+"gNB only, required rates",5,8,camera stream,10.0,10.0,10.0299,18.6289,0.00195,0
+"gNB only, required rates",5,9,camera stream,10.0,10.0,10.0198,18.8012,0.00098,0
+"gNB only, desired rates",5,0,30 Mbit/s stream,30.0,30.0,30.0603,23.4198,0.00195,1
+"gNB only, desired rates",5,1,30 Mbit/s stream,30.0,30.0,30.0578,23.6925,0.00098,1
+"gNB only, desired rates",5,2,camera stream,10.0,20.0,3.5688,979.7227,0.82157,0
+"gNB only, desired rates",5,3,camera stream,10.0,20.0,3.3926,960.1429,0.83089,0
+"gNB only, desired rates",5,4,camera stream,10.0,20.0,3.3924,957.9525,0.82989,0
+"gNB only, desired rates",5,5,camera stream,10.0,20.0,3.5292,974.0188,0.82353,0
+"gNB only, desired rates",5,6,camera stream,10.0,20.0,3.569,978.9785,0.82174,0
+"gNB only, desired rates",5,7,camera stream,10.0,20.0,3.098,915.8625,0.8454,0
+"gNB only, desired rates",5,8,camera stream,10.0,20.0,3.2944,951.8566,0.8361,0
+"gNB only, desired rates",5,9,camera stream,10.0,20.0,3.1762,931.0212,0.84164,0
+"no request, required rates",7,0,30 Mbit/s stream,30.0,30.0,29.9117,21.2216,0.00196,0
+"no request, required rates",7,1,30 Mbit/s stream,30.0,30.0,29.9401,21.5876,0.00196,0
+"no request, required rates",7,2,camera stream,10.0,10.0,10.009,10.3917,0.0,0
+"no request, required rates",7,3,camera stream,10.0,10.0,10.019,10.3837,0.0,0
+"no request, required rates",7,4,camera stream,10.0,10.0,9.9887,10.3122,0.0,0
+"no request, required rates",7,5,camera stream,10.0,10.0,9.9799,10.4128,0.0,0
+"no request, required rates",7,6,camera stream,10.0,10.0,9.9695,10.7387,0.00196,0
+"no request, required rates",7,7,camera stream,10.0,10.0,10.0192,10.7476,0.0,0
+"no request, required rates",7,8,camera stream,10.0,10.0,9.9905,10.8222,0.00098,0
+"no request, required rates",7,9,camera stream,10.0,10.0,9.9797,10.953,0.00098,0
+"no request, desired rates",7,0,30 Mbit/s stream,30.0,30.0,2.4708,590.7002,0.91757,0
+"no request, desired rates",7,1,30 Mbit/s stream,30.0,30.0,2.3531,576.5363,0.92157,0
+"no request, desired rates",7,2,camera stream,10.0,20.0,10.0566,733.0416,0.49755,0
+"no request, desired rates",7,3,camera stream,10.0,20.0,10.0201,733.1419,0.5,0
+"no request, desired rates",7,4,camera stream,10.0,20.0,10.2148,734.2353,0.48871,0
+"no request, desired rates",7,5,camera stream,10.0,20.0,10.176,739.4064,0.49018,0
+"no request, desired rates",7,6,camera stream,10.0,20.0,10.2346,741.7256,0.48773,0
+"no request, desired rates",7,7,camera stream,10.0,20.0,9.962,733.4095,0.50294,0
+"no request, desired rates",7,8,camera stream,10.0,20.0,10.1767,734.4418,0.49118,0
+"no request, desired rates",7,9,camera stream,10.0,20.0,10.1372,726.5991,0.49264,0
+"gNB only, required rates",7,0,30 Mbit/s stream,30.0,30.0,29.9117,23.7048,0.00196,1
+"gNB only, required rates",7,1,30 Mbit/s stream,30.0,30.0,29.9401,23.7208,0.00196,1
+"gNB only, required rates",7,2,camera stream,10.0,10.0,9.9992,17.4081,0.00098,0
+"gNB only, required rates",7,3,camera stream,10.0,10.0,10.0092,17.48,0.00098,0
+"gNB only, required rates",7,4,camera stream,10.0,10.0,9.9788,17.5435,0.00098,0
+"gNB only, required rates",7,5,camera stream,10.0,10.0,9.9701,17.6178,0.00098,0
+"gNB only, required rates",7,6,camera stream,10.0,10.0,9.9793,18.0539,0.00098,0
+"gNB only, required rates",7,7,camera stream,10.0,10.0,10.0094,18.308,0.00098,0
+"gNB only, required rates",7,8,camera stream,10.0,10.0,9.9905,18.2597,0.00098,0
+"gNB only, required rates",7,9,camera stream,10.0,10.0,9.9797,18.5702,0.00098,0
+"gNB only, desired rates",7,0,30 Mbit/s stream,30.0,30.0,29.9117,24.0261,0.00196,1
+"gNB only, desired rates",7,1,30 Mbit/s stream,30.0,30.0,29.9401,23.5998,0.00196,1
+"gNB only, desired rates",7,2,camera stream,10.0,20.0,3.3525,942.1983,0.83252,0
+"gNB only, desired rates",7,3,camera stream,10.0,20.0,3.49,958.8476,0.82583,0
+"gNB only, desired rates",7,4,camera stream,10.0,20.0,3.5091,958.1557,0.82434,0
+"gNB only, desired rates",7,5,camera stream,10.0,20.0,3.0584,902.1831,0.84676,0
+"gNB only, desired rates",7,6,camera stream,10.0,20.0,3.4114,958.5103,0.82924,0
+"gNB only, desired rates",7,7,camera stream,10.0,20.0,3.3338,937.4671,0.83366,0
+"gNB only, desired rates",7,8,camera stream,10.0,20.0,3.2945,936.3724,0.83529,0
+"gNB only, desired rates",7,9,camera stream,10.0,20.0,3.3529,938.0444,0.83219,0
+"no request, required rates",6,0,30 Mbit/s stream,30.0,30.0,30.0023,21.4084,0.00098,0
+"no request, required rates",6,1,30 Mbit/s stream,30.0,30.0,30.0296,21.2383,0.00098,0
+"no request, required rates",6,2,camera stream,10.0,10.0,9.9801,10.1868,0.00098,0
+"no request, required rates",6,3,camera stream,10.0,10.0,9.9788,10.1776,0.00098,0
+"no request, required rates",6,4,camera stream,10.0,10.0,10.0192,10.3565,0.00098,0
+"no request, required rates",6,5,camera stream,10.0,10.0,9.9602,10.563,0.00098,0
+"no request, required rates",6,6,camera stream,10.0,10.0,9.9705,10.7242,0.00098,0
+"no request, required rates",6,7,camera stream,10.0,10.0,9.9892,10.8163,0.0,0
+"no request, required rates",6,8,camera stream,10.0,10.0,9.9708,10.8253,0.00098,0
+"no request, required rates",6,9,camera stream,10.0,10.0,9.9904,11.0104,0.00098,0
+"no request, desired rates",6,0,30 Mbit/s stream,30.0,30.0,2.4124,585.5269,0.91969,0
+"no request, desired rates",6,1,30 Mbit/s stream,30.0,30.0,2.5295,603.1731,0.91585,0
+"no request, desired rates",6,2,camera stream,10.0,20.0,10.2357,739.9508,0.48773,0
+"no request, desired rates",6,3,camera stream,10.0,20.0,10.2145,744.5716,0.48871,0
+"no request, desired rates",6,4,camera stream,10.0,20.0,10.0187,738.0356,0.50049,0
+"no request, desired rates",6,5,camera stream,10.0,20.0,10.2149,739.3445,0.48771,0
+"no request, desired rates",6,6,camera stream,10.0,20.0,10.216,739.3561,0.48821,0
+"no request, desired rates",6,7,camera stream,10.0,20.0,10.1363,739.3636,0.49264,0
+"no request, desired rates",6,8,camera stream,10.0,20.0,10.1762,737.4625,0.49018,0
+"no request, desired rates",6,9,camera stream,10.0,20.0,10.1371,736.9035,0.49314,0
+"gNB only, required rates",6,0,30 Mbit/s stream,30.0,30.0,30.0023,23.4555,0.00098,1
+"gNB only, required rates",6,1,30 Mbit/s stream,30.0,30.0,30.0296,23.6348,0.00098,1
+"gNB only, required rates",6,2,camera stream,10.0,10.0,9.9801,17.3561,0.00098,0
+"gNB only, required rates",6,3,camera stream,10.0,10.0,9.9788,17.5711,0.00098,0
+"gNB only, required rates",6,4,camera stream,10.0,10.0,10.0093,17.8043,0.00196,0
+"gNB only, required rates",6,5,camera stream,10.0,10.0,9.9602,17.7999,0.00098,0
+"gNB only, required rates",6,6,camera stream,10.0,10.0,9.9705,18.2819,0.00098,0
+"gNB only, required rates",6,7,camera stream,10.0,10.0,9.9892,18.4439,0.0,0
+"gNB only, required rates",6,8,camera stream,10.0,10.0,9.9708,18.6773,0.00098,0
+"gNB only, required rates",6,9,camera stream,10.0,10.0,9.9904,18.5446,0.00098,0
+"gNB only, desired rates",6,0,30 Mbit/s stream,30.0,30.0,30.0023,23.9785,0.00098,1
+"gNB only, desired rates",6,1,30 Mbit/s stream,30.0,30.0,30.0296,23.6547,0.00098,1
+"gNB only, desired rates",6,2,camera stream,10.0,20.0,3.1566,922.4115,0.842,0
+"gNB only, desired rates",6,3,camera stream,10.0,20.0,3.4701,963.8525,0.8263,0
+"gNB only, desired rates",6,4,camera stream,10.0,20.0,3.3728,955.3169,0.83187,0
+"gNB only, desired rates",6,5,camera stream,10.0,20.0,3.294,945.2054,0.83481,0
+"gNB only, desired rates",6,6,camera stream,10.0,20.0,3.3137,943.0596,0.83399,0
+"gNB only, desired rates",6,7,camera stream,10.0,20.0,3.2349,937.6361,0.83808,0
+"gNB only, desired rates",6,8,camera stream,10.0,20.0,3.3727,956.3415,0.83104,0
+"gNB only, desired rates",6,9,camera stream,10.0,20.0,3.3139,949.4621,0.83431,0
+"no request, required rates",4,0,30 Mbit/s stream,30.0,30.0,30.0579,21.5223,0.00195,0
+"no request, required rates",4,1,30 Mbit/s stream,30.0,30.0,30.0295,21.64,0.00098,0
+"no request, required rates",4,2,camera stream,10.0,10.0,10.0098,10.1989,0.0,0
+"no request, required rates",4,3,camera stream,10.0,10.0,9.9889,10.34,0.00098,0
+"no request, required rates",4,4,camera stream,10.0,10.0,9.9708,10.4977,0.0,0
+"no request, required rates",4,5,camera stream,10.0,10.0,10.0099,10.5221,0.00098,0
+"no request, required rates",4,6,camera stream,10.0,10.0,9.9989,10.7441,0.00098,0
+"no request, required rates",4,7,camera stream,10.0,10.0,9.989,10.755,0.00098,0
+"no request, required rates",4,8,camera stream,10.0,10.0,9.9803,10.878,0.00098,0
+"no request, required rates",4,9,camera stream,10.0,10.0,9.9694,10.9427,0.0,0
+"no request, desired rates",4,0,30 Mbit/s stream,30.0,30.0,2.5,604.0403,0.91699,0
+"no request, desired rates",4,1,30 Mbit/s stream,30.0,30.0,2.6178,614.5661,0.91292,0
+"no request, desired rates",4,2,camera stream,10.0,20.0,10.1182,740.4061,0.49461,0
+"no request, desired rates",4,3,camera stream,10.0,20.0,10.1751,731.502,0.49118,0
+"no request, desired rates",4,4,camera stream,10.0,20.0,10.3134,741.7312,0.48279,0
+"no request, desired rates",4,5,camera stream,10.0,20.0,10.1185,738.2431,0.49511,0
+"no request, desired rates",4,6,camera stream,10.0,20.0,10.1558,740.1369,0.49265,0
+"no request, desired rates",4,7,camera stream,10.0,20.0,10.195,730.9507,0.4902,0
+"no request, desired rates",4,8,camera stream,10.0,20.0,10.1761,735.7988,0.49068,0
+"no request, desired rates",4,9,camera stream,10.0,20.0,10.2154,737.232,0.48771,0
+"gNB only, required rates",4,0,30 Mbit/s stream,30.0,30.0,30.0579,23.1935,0.00195,1
+"gNB only, required rates",4,1,30 Mbit/s stream,30.0,30.0,30.0295,23.9155,0.00098,1
+"gNB only, required rates",4,2,camera stream,10.0,10.0,10.0098,17.3587,0.0,0
+"gNB only, required rates",4,3,camera stream,10.0,10.0,9.9889,17.6831,0.00098,0
+"gNB only, required rates",4,4,camera stream,10.0,10.0,9.961,17.7094,0.00098,0
+"gNB only, required rates",4,5,camera stream,10.0,10.0,10.0099,18.0465,0.00098,0
+"gNB only, required rates",4,6,camera stream,10.0,10.0,9.9989,18.1045,0.00098,0
+"gNB only, required rates",4,7,camera stream,10.0,10.0,9.989,18.3274,0.00098,0
+"gNB only, required rates",4,8,camera stream,10.0,10.0,9.9705,18.197,0.00196,0
+"gNB only, required rates",4,9,camera stream,10.0,10.0,9.9596,18.6629,0.00098,0
+"gNB only, desired rates",4,0,30 Mbit/s stream,30.0,30.0,30.0579,23.0578,0.00195,1
+"gNB only, desired rates",4,1,30 Mbit/s stream,30.0,30.0,30.0001,24.113,0.00196,1
+"gNB only, desired rates",4,2,camera stream,10.0,20.0,3.4507,967.6896,0.82762,0
+"gNB only, desired rates",4,3,camera stream,10.0,20.0,3.5874,975.9907,0.82059,0
+"gNB only, desired rates",4,4,camera stream,10.0,20.0,3.451,965.6121,0.82694,0
+"gNB only, desired rates",4,5,camera stream,10.0,20.0,3.3334,947.2555,0.83366,0
+"gNB only, desired rates",4,6,camera stream,10.0,20.0,3.4504,971.7271,0.82762,0
+"gNB only, desired rates",4,7,camera stream,10.0,20.0,3.3911,953.7395,0.83039,0
+"gNB only, desired rates",4,8,camera stream,10.0,20.0,3.5096,973.2674,0.82434,0
+"gNB only, desired rates",4,9,camera stream,10.0,20.0,3.3921,959.4302,0.82989,0
+"no request, required rates",3,0,30 Mbit/s stream,30.0,30.0,29.9716,21.3834,0.00196,0
+"no request, required rates",3,1,30 Mbit/s stream,30.0,30.0,29.9398,21.3166,0.00098,0
+"no request, required rates",3,2,camera stream,10.0,10.0,9.9994,10.1938,0.0,0
+"no request, required rates",3,3,camera stream,10.0,10.0,9.9701,10.3536,0.0,0
+"no request, required rates",3,4,camera stream,10.0,10.0,10.0006,10.4688,0.0,0
+"no request, required rates",3,5,camera stream,10.0,10.0,10.0387,10.4815,0.0,0
+"no request, required rates",3,6,camera stream,10.0,10.0,10.0303,10.7219,0.0,0
+"no request, required rates",3,7,camera stream,10.0,10.0,9.9911,10.767,0.0,0
+"no request, required rates",3,8,camera stream,10.0,10.0,9.9989,10.8985,0.00098,0
+"no request, required rates",3,9,camera stream,10.0,10.0,10.029,11.1384,0.00098,0
+"no request, desired rates",3,0,30 Mbit/s stream,30.0,30.0,2.3821,580.8493,0.92067,0
+"no request, desired rates",3,1,30 Mbit/s stream,30.0,30.0,2.5592,605.7582,0.91462,0
+"no request, desired rates",3,2,camera stream,10.0,20.0,10.1957,730.8693,0.4902,0
+"no request, desired rates",3,3,camera stream,10.0,20.0,10.2738,740.2183,0.48476,0
+"no request, desired rates",3,4,camera stream,10.0,20.0,10.1772,738.55,0.49118,0
+"no request, desired rates",3,5,camera stream,10.0,20.0,9.9793,737.8646,0.50293,0
+"no request, desired rates",3,6,camera stream,10.0,20.0,10.0402,745.1881,0.49951,0
+"no request, desired rates",3,7,camera stream,10.0,20.0,10.1773,734.2757,0.49068,0
+"no request, desired rates",3,8,camera stream,10.0,20.0,10.1166,741.319,0.49461,0
+"no request, desired rates",3,9,camera stream,10.0,20.0,9.9403,740.4133,0.50488,0
+"gNB only, required rates",3,0,30 Mbit/s stream,30.0,30.0,29.9716,23.5157,0.00196,1
+"gNB only, required rates",3,1,30 Mbit/s stream,30.0,30.0,29.9398,23.5023,0.00098,1
+"gNB only, required rates",3,2,camera stream,10.0,10.0,9.9897,17.1495,0.00098,0
+"gNB only, required rates",3,3,camera stream,10.0,10.0,9.9603,17.326,0.00098,0
+"gNB only, required rates",3,4,camera stream,10.0,10.0,9.9907,17.592,0.00098,0
+"gNB only, required rates",3,5,camera stream,10.0,10.0,10.029,17.725,0.00098,0
+"gNB only, required rates",3,6,camera stream,10.0,10.0,10.0205,17.9022,0.00098,0
+"gNB only, required rates",3,7,camera stream,10.0,10.0,9.9813,18.1863,0.00098,0
+"gNB only, required rates",3,8,camera stream,10.0,10.0,9.9891,18.1651,0.00196,0
+"gNB only, required rates",3,9,camera stream,10.0,10.0,10.029,18.6013,0.00098,0
+"gNB only, desired rates",3,0,30 Mbit/s stream,30.0,30.0,29.9716,23.0122,0.00196,1
+"gNB only, desired rates",3,1,30 Mbit/s stream,30.0,30.0,29.9398,24.1558,0.00098,1
+"gNB only, desired rates",3,2,camera stream,10.0,20.0,3.4898,954.3913,0.82549,0
+"gNB only, desired rates",3,3,camera stream,10.0,20.0,3.686,975.3975,0.81514,0
+"gNB only, desired rates",3,4,camera stream,10.0,20.0,3.4707,956.2111,0.82647,0
+"gNB only, desired rates",3,5,camera stream,10.0,20.0,3.4114,947.8977,0.83008,0
+"gNB only, desired rates",3,6,camera stream,10.0,20.0,3.6474,983.7684,0.81818,0
+"gNB only, desired rates",3,7,camera stream,10.0,20.0,3.2162,924.6576,0.83906,0
+"gNB only, desired rates",3,8,camera stream,10.0,20.0,3.2936,938.6008,0.83546,0
+"gNB only, desired rates",3,9,camera stream,10.0,20.0,3.5673,969.4161,0.82227,0
+"no request, required rates",9,0,30 Mbit/s stream,30.0,30.0,29.9404,20.9728,0.00098,0
+"no request, required rates",9,1,30 Mbit/s stream,30.0,30.0,30.0876,21.0368,0.00195,0
+"no request, required rates",9,2,camera stream,10.0,10.0,9.9514,10.2178,0.0,0
+"no request, required rates",9,3,camera stream,10.0,10.0,10.0103,10.118,0.0,0
+"no request, required rates",9,4,camera stream,10.0,10.0,10.0085,10.3613,0.00098,0
+"no request, required rates",9,5,camera stream,10.0,10.0,9.9996,10.4442,0.0,0
+"no request, required rates",9,6,camera stream,10.0,10.0,10.0092,10.6354,0.00098,0
+"no request, required rates",9,7,camera stream,10.0,10.0,10.0289,10.8077,0.00098,0
+"no request, required rates",9,8,camera stream,10.0,10.0,10.001,10.8021,0.00098,0
+"no request, required rates",9,9,camera stream,10.0,10.0,9.9896,10.9462,0.0,0
+"no request, desired rates",9,0,30 Mbit/s stream,30.0,30.0,2.4999,591.4072,0.91658,0
+"no request, desired rates",9,1,30 Mbit/s stream,30.0,30.0,2.4117,586.4055,0.92,0
+"no request, desired rates",9,2,camera stream,10.0,20.0,10.3533,740.4038,0.4798,0
+"no request, desired rates",9,3,camera stream,10.0,20.0,10.0785,728.7558,0.49657,0
+"no request, desired rates",9,4,camera stream,10.0,20.0,10.0569,736.9398,0.49804,0
+"no request, desired rates",9,5,camera stream,10.0,20.0,10.2149,742.1084,0.48922,0
+"no request, desired rates",9,6,camera stream,10.0,20.0,9.9602,733.9705,0.50294,0
+"no request, desired rates",9,7,camera stream,10.0,20.0,9.9601,737.3426,0.50391,0
+"no request, desired rates",9,8,camera stream,10.0,20.0,10.0984,736.8269,0.49559,0
+"no request, desired rates",9,9,camera stream,10.0,20.0,10.176,734.0701,0.49068,0
+"gNB only, required rates",9,0,30 Mbit/s stream,30.0,30.0,29.911,23.3438,0.00196,1
+"gNB only, required rates",9,1,30 Mbit/s stream,30.0,30.0,30.0876,23.2982,0.00195,1
+"gNB only, required rates",9,2,camera stream,10.0,10.0,9.9416,17.3215,0.00099,0
+"gNB only, required rates",9,3,camera stream,10.0,10.0,10.0005,17.4126,0.00098,0
+"gNB only, required rates",9,4,camera stream,10.0,10.0,10.0085,17.6597,0.00098,0
+"gNB only, required rates",9,5,camera stream,10.0,10.0,9.9898,17.8212,0.00098,0
+"gNB only, required rates",9,6,camera stream,10.0,10.0,10.0092,18.0037,0.00098,0
+"gNB only, required rates",9,7,camera stream,10.0,10.0,10.0289,18.2405,0.00098,0
+"gNB only, required rates",9,8,camera stream,10.0,10.0,10.001,18.2569,0.00098,0
+"gNB only, required rates",9,9,camera stream,10.0,10.0,9.9798,18.482,0.00098,0
+"gNB only, desired rates",9,0,30 Mbit/s stream,30.0,30.0,29.911,23.7692,0.00196,1
+"gNB only, desired rates",9,1,30 Mbit/s stream,30.0,30.0,30.0876,24.0604,0.00195,1
+"gNB only, desired rates",9,2,camera stream,10.0,20.0,3.2357,943.7508,0.83744,0
+"gNB only, desired rates",9,3,camera stream,10.0,20.0,3.4114,958.6932,0.82958,0
+"gNB only, desired rates",9,4,camera stream,10.0,20.0,3.2744,944.9613,0.83659,0
+"gNB only, desired rates",9,5,camera stream,10.0,20.0,3.2935,949.5095,0.83529,0
+"gNB only, desired rates",9,6,camera stream,10.0,20.0,3.2937,945.5478,0.83562,0
+"gNB only, desired rates",9,7,camera stream,10.0,20.0,3.3135,948.2605,0.83496,0
+"gNB only, desired rates",9,8,camera stream,10.0,20.0,3.1765,928.4651,0.84133,0
+"gNB only, desired rates",9,9,camera stream,10.0,20.0,3.3533,951.4015,0.83219,0
+"no request, required rates",8,0,30 Mbit/s stream,30.0,30.0,30.0591,21.7386,0.00098,0
+"no request, required rates",8,1,30 Mbit/s stream,30.0,30.0,30.0296,22.0089,0.00196,0
+"no request, required rates",8,2,camera stream,10.0,10.0,10.0089,10.2569,0.00098,0
+"no request, required rates",8,3,camera stream,10.0,10.0,10.0292,10.268,0.0,0
+"no request, required rates",8,4,camera stream,10.0,10.0,9.98,10.4882,0.00098,0
+"no request, required rates",8,5,camera stream,10.0,10.0,10.0003,10.5943,0.0,0
+"no request, required rates",8,6,camera stream,10.0,10.0,9.9805,10.6954,0.00098,0
+"no request, required rates",8,7,camera stream,10.0,10.0,10.0479,10.8264,0.00097,0
+"no request, required rates",8,8,camera stream,10.0,10.0,10.0005,10.9809,0.00098,0
+"no request, required rates",8,9,camera stream,10.0,10.0,9.9993,11.0888,0.00098,0
+"no request, desired rates",8,0,30 Mbit/s stream,30.0,30.0,2.3237,575.7107,0.92278,0
+"no request, desired rates",8,1,30 Mbit/s stream,30.0,30.0,2.3821,583.7134,0.92082,0
+"no request, desired rates",8,2,camera stream,10.0,20.0,9.9995,744.7788,0.50098,0
+"no request, desired rates",8,3,camera stream,10.0,20.0,9.9803,730.6535,0.50244,0
+"no request, desired rates",8,4,camera stream,10.0,20.0,10.1951,738.7252,0.4897,0
+"no request, desired rates",8,5,camera stream,10.0,20.0,10.0984,733.4677,0.4951,0
+"no request, desired rates",8,6,camera stream,10.0,20.0,10.1768,739.573,0.49068,0
+"no request, desired rates",8,7,camera stream,10.0,20.0,9.9019,732.3407,0.5078,0
+"no request, desired rates",8,8,camera stream,10.0,20.0,10.098,739.0997,0.49559,0
+"no request, desired rates",8,9,camera stream,10.0,20.0,10.1173,742.8175,0.49461,0
+"gNB only, required rates",8,0,30 Mbit/s stream,30.0,30.0,30.0297,23.4377,0.00196,1
+"gNB only, required rates",8,1,30 Mbit/s stream,30.0,30.0,30.0296,23.542,0.00196,1
+"gNB only, required rates",8,2,camera stream,10.0,10.0,10.0089,17.4092,0.00098,0
+"gNB only, required rates",8,3,camera stream,10.0,10.0,10.0194,17.6337,0.00098,0
+"gNB only, required rates",8,4,camera stream,10.0,10.0,9.98,17.7624,0.00098,0
+"gNB only, required rates",8,5,camera stream,10.0,10.0,9.9905,17.9366,0.00098,0
+"gNB only, required rates",8,6,camera stream,10.0,10.0,9.9805,18.0667,0.00098,0
+"gNB only, required rates",8,7,camera stream,10.0,10.0,10.0479,18.2798,0.00097,0
+"gNB only, required rates",8,8,camera stream,10.0,10.0,10.0005,18.5469,0.00098,0
+"gNB only, required rates",8,9,camera stream,10.0,10.0,9.9993,18.7319,0.00098,0
+"gNB only, desired rates",8,0,30 Mbit/s stream,30.0,30.0,30.0297,23.8923,0.00196,1
+"gNB only, desired rates",8,1,30 Mbit/s stream,30.0,30.0,30.0296,23.5439,0.00196,1
+"gNB only, desired rates",8,2,camera stream,10.0,20.0,3.1174,927.4097,0.84442,0
+"gNB only, desired rates",8,3,camera stream,10.0,20.0,3.1176,912.1145,0.84457,0
+"gNB only, desired rates",8,4,camera stream,10.0,20.0,3.4111,959.5723,0.82924,0
+"gNB only, desired rates",8,5,camera stream,10.0,20.0,3.2743,942.2639,0.83627,0
+"gNB only, desired rates",8,6,camera stream,10.0,20.0,3.2158,937.5082,0.83906,0
+"gNB only, desired rates",8,7,camera stream,10.0,20.0,3.2352,937.6138,0.83918,0
+"gNB only, desired rates",8,8,camera stream,10.0,20.0,3.2551,942.5737,0.83741,0
+"gNB only, desired rates",8,9,camera stream,10.0,20.0,3.2152,946.8529,0.83937,0

@@ -1,0 +1,961 @@
+variant,seed,metric,value
+loopback-http/single,0,analysis (routing + max-min),8.13
+loopback-http/single,0,graph isomorphism,2.6
+loopback-http/single,0,parameter extraction,0.04
+loopback-http/single,0,API payload construction,0.01
+loopback-http/single,0,state update,0.02
+loopback-http/single,0,HTTP round-trip (concurrent),11.36
+loopback-http/single,0,end-to-end (sum of stages),22.16
+loopback-http/single,0,wall-clock orchestrate(),63.30759299453348
+loopback-http/single,1,analysis (routing + max-min),6.85
+loopback-http/single,1,graph isomorphism,2.57
+loopback-http/single,1,parameter extraction,0.03
+loopback-http/single,1,API payload construction,0.01
+loopback-http/single,1,state update,0.02
+loopback-http/single,1,HTTP round-trip (concurrent),12.99
+loopback-http/single,1,end-to-end (sum of stages),22.47
+loopback-http/single,1,wall-clock orchestrate(),63.02921799942851
+loopback-http/single,2,analysis (routing + max-min),6.78
+loopback-http/single,2,graph isomorphism,2.54
+loopback-http/single,2,parameter extraction,0.03
+loopback-http/single,2,API payload construction,0.01
+loopback-http/single,2,state update,0.02
+loopback-http/single,2,HTTP round-trip (concurrent),20.25
+loopback-http/single,2,end-to-end (sum of stages),29.63
+loopback-http/single,2,wall-clock orchestrate(),70.09327498963103
+loopback-http/single,3,analysis (routing + max-min),6.65
+loopback-http/single,3,graph isomorphism,2.91
+loopback-http/single,3,parameter extraction,0.03
+loopback-http/single,3,API payload construction,0.01
+loopback-http/single,3,state update,0.02
+loopback-http/single,3,HTTP round-trip (concurrent),8.97
+loopback-http/single,3,end-to-end (sum of stages),18.59
+loopback-http/single,3,wall-clock orchestrate(),59.94367800303735
+loopback-http/single,4,analysis (routing + max-min),7.97
+loopback-http/single,4,graph isomorphism,2.67
+loopback-http/single,4,parameter extraction,0.03
+loopback-http/single,4,API payload construction,0.01
+loopback-http/single,4,state update,0.02
+loopback-http/single,4,HTTP round-trip (concurrent),8.92
+loopback-http/single,4,end-to-end (sum of stages),19.62
+loopback-http/single,4,wall-clock orchestrate(),60.711813013767824
+loopback-http/single,5,analysis (routing + max-min),7.13
+loopback-http/single,5,graph isomorphism,2.54
+loopback-http/single,5,parameter extraction,0.03
+loopback-http/single,5,API payload construction,0.01
+loopback-http/single,5,state update,0.02
+loopback-http/single,5,HTTP round-trip (concurrent),5.83
+loopback-http/single,5,end-to-end (sum of stages),15.56
+loopback-http/single,5,wall-clock orchestrate(),56.13977901521139
+loopback-http/single,6,analysis (routing + max-min),6.97
+loopback-http/single,6,graph isomorphism,2.51
+loopback-http/single,6,parameter extraction,0.03
+loopback-http/single,6,API payload construction,0.01
+loopback-http/single,6,state update,0.02
+loopback-http/single,6,HTTP round-trip (concurrent),10.46
+loopback-http/single,6,end-to-end (sum of stages),20.0
+loopback-http/single,6,wall-clock orchestrate(),60.410835983930156
+loopback-http/single,7,analysis (routing + max-min),6.8
+loopback-http/single,7,graph isomorphism,2.84
+loopback-http/single,7,parameter extraction,0.03
+loopback-http/single,7,API payload construction,0.01
+loopback-http/single,7,state update,0.02
+loopback-http/single,7,HTTP round-trip (concurrent),7.91
+loopback-http/single,7,end-to-end (sum of stages),17.61
+loopback-http/single,7,wall-clock orchestrate(),58.5414860106539
+loopback-http/single,8,analysis (routing + max-min),6.87
+loopback-http/single,8,graph isomorphism,2.71
+loopback-http/single,8,parameter extraction,0.03
+loopback-http/single,8,API payload construction,0.01
+loopback-http/single,8,state update,0.02
+loopback-http/single,8,HTTP round-trip (concurrent),8.82
+loopback-http/single,8,end-to-end (sum of stages),18.46
+loopback-http/single,8,wall-clock orchestrate(),60.288727981969714
+loopback-http/single,9,analysis (routing + max-min),6.69
+loopback-http/single,9,graph isomorphism,2.67
+loopback-http/single,9,parameter extraction,0.04
+loopback-http/single,9,API payload construction,0.01
+loopback-http/single,9,state update,0.02
+loopback-http/single,9,HTTP round-trip (concurrent),7.05
+loopback-http/single,9,end-to-end (sum of stages),16.48
+loopback-http/single,9,wall-clock orchestrate(),56.79652199614793
+loopback-http/single,10,analysis (routing + max-min),6.64
+loopback-http/single,10,graph isomorphism,2.61
+loopback-http/single,10,parameter extraction,0.03
+loopback-http/single,10,API payload construction,0.01
+loopback-http/single,10,state update,0.02
+loopback-http/single,10,HTTP round-trip (concurrent),7.3
+loopback-http/single,10,end-to-end (sum of stages),16.61
+loopback-http/single,10,wall-clock orchestrate(),57.570374017814174
+loopback-http/single,11,analysis (routing + max-min),7.07
+loopback-http/single,11,graph isomorphism,2.69
+loopback-http/single,11,parameter extraction,0.03
+loopback-http/single,11,API payload construction,0.01
+loopback-http/single,11,state update,0.02
+loopback-http/single,11,HTTP round-trip (concurrent),5.83
+loopback-http/single,11,end-to-end (sum of stages),15.65
+loopback-http/single,11,wall-clock orchestrate(),57.89068999001756
+loopback-http/single,12,analysis (routing + max-min),6.82
+loopback-http/single,12,graph isomorphism,2.59
+loopback-http/single,12,parameter extraction,0.03
+loopback-http/single,12,API payload construction,0.01
+loopback-http/single,12,state update,0.02
+loopback-http/single,12,HTTP round-trip (concurrent),5.7
+loopback-http/single,12,end-to-end (sum of stages),15.17
+loopback-http/single,12,wall-clock orchestrate(),55.888912989757955
+loopback-http/single,13,analysis (routing + max-min),6.65
+loopback-http/single,13,graph isomorphism,2.54
+loopback-http/single,13,parameter extraction,0.03
+loopback-http/single,13,API payload construction,0.01
+loopback-http/single,13,state update,0.02
+loopback-http/single,13,HTTP round-trip (concurrent),8.98
+loopback-http/single,13,end-to-end (sum of stages),18.23
+loopback-http/single,13,wall-clock orchestrate(),59.52835298376158
+loopback-http/single,14,analysis (routing + max-min),7.0
+loopback-http/single,14,graph isomorphism,2.72
+loopback-http/single,14,parameter extraction,0.03
+loopback-http/single,14,API payload construction,0.01
+loopback-http/single,14,state update,0.02
+loopback-http/single,14,HTTP round-trip (concurrent),12.93
+loopback-http/single,14,end-to-end (sum of stages),22.71
+loopback-http/single,14,wall-clock orchestrate(),63.48308900487609
+loopback-http/single,15,analysis (routing + max-min),6.71
+loopback-http/single,15,graph isomorphism,2.54
+loopback-http/single,15,parameter extraction,0.03
+loopback-http/single,15,API payload construction,0.01
+loopback-http/single,15,state update,0.02
+loopback-http/single,15,HTTP round-trip (concurrent),8.81
+loopback-http/single,15,end-to-end (sum of stages),18.12
+loopback-http/single,15,wall-clock orchestrate(),59.133354981895536
+loopback-http/single,16,analysis (routing + max-min),6.92
+loopback-http/single,16,graph isomorphism,2.55
+loopback-http/single,16,parameter extraction,0.03
+loopback-http/single,16,API payload construction,0.01
+loopback-http/single,16,state update,0.02
+loopback-http/single,16,HTTP round-trip (concurrent),6.87
+loopback-http/single,16,end-to-end (sum of stages),16.4
+loopback-http/single,16,wall-clock orchestrate(),57.302364002680406
+loopback-http/single,17,analysis (routing + max-min),6.65
+loopback-http/single,17,graph isomorphism,2.55
+loopback-http/single,17,parameter extraction,0.04
+loopback-http/single,17,API payload construction,0.01
+loopback-http/single,17,state update,0.02
+loopback-http/single,17,HTTP round-trip (concurrent),5.75
+loopback-http/single,17,end-to-end (sum of stages),15.02
+loopback-http/single,17,wall-clock orchestrate(),55.67763900035061
+loopback-http/single,18,analysis (routing + max-min),6.98
+loopback-http/single,18,graph isomorphism,2.55
+loopback-http/single,18,parameter extraction,0.03
+loopback-http/single,18,API payload construction,0.01
+loopback-http/single,18,state update,0.02
+loopback-http/single,18,HTTP round-trip (concurrent),9.85
+loopback-http/single,18,end-to-end (sum of stages),19.44
+loopback-http/single,18,wall-clock orchestrate(),60.44125900371
+loopback-http/single,19,analysis (routing + max-min),6.81
+loopback-http/single,19,graph isomorphism,2.54
+loopback-http/single,19,parameter extraction,0.03
+loopback-http/single,19,API payload construction,0.01
+loopback-http/single,19,state update,0.02
+loopback-http/single,19,HTTP round-trip (concurrent),6.79
+loopback-http/single,19,end-to-end (sum of stages),16.2
+loopback-http/single,19,wall-clock orchestrate(),73.26138200005516
+loopback-http/single,20,analysis (routing + max-min),7.07
+loopback-http/single,20,graph isomorphism,2.55
+loopback-http/single,20,parameter extraction,0.03
+loopback-http/single,20,API payload construction,0.01
+loopback-http/single,20,state update,0.02
+loopback-http/single,20,HTTP round-trip (concurrent),13.15
+loopback-http/single,20,end-to-end (sum of stages),22.830000000000002
+loopback-http/single,20,wall-clock orchestrate(),63.905969000188634
+loopback-http/single,21,analysis (routing + max-min),11.52
+loopback-http/single,21,graph isomorphism,2.55
+loopback-http/single,21,parameter extraction,0.03
+loopback-http/single,21,API payload construction,0.01
+loopback-http/single,21,state update,0.02
+loopback-http/single,21,HTTP round-trip (concurrent),11.2
+loopback-http/single,21,end-to-end (sum of stages),25.33
+loopback-http/single,21,wall-clock orchestrate(),70.70059998659417
+loopback-http/single,22,analysis (routing + max-min),6.81
+loopback-http/single,22,graph isomorphism,2.58
+loopback-http/single,22,parameter extraction,0.03
+loopback-http/single,22,API payload construction,0.01
+loopback-http/single,22,state update,0.04
+loopback-http/single,22,HTTP round-trip (concurrent),13.62
+loopback-http/single,22,end-to-end (sum of stages),23.09
+loopback-http/single,22,wall-clock orchestrate(),70.86694301688112
+loopback-http/single,23,analysis (routing + max-min),7.5
+loopback-http/single,23,graph isomorphism,2.85
+loopback-http/single,23,parameter extraction,0.04
+loopback-http/single,23,API payload construction,0.01
+loopback-http/single,23,state update,0.04
+loopback-http/single,23,HTTP round-trip (concurrent),20.31
+loopback-http/single,23,end-to-end (sum of stages),30.75
+loopback-http/single,23,wall-clock orchestrate(),73.69266398018226
+loopback-http/single,24,analysis (routing + max-min),6.88
+loopback-http/single,24,graph isomorphism,2.53
+loopback-http/single,24,parameter extraction,0.03
+loopback-http/single,24,API payload construction,0.01
+loopback-http/single,24,state update,0.02
+loopback-http/single,24,HTTP round-trip (concurrent),6.82
+loopback-http/single,24,end-to-end (sum of stages),16.29
+loopback-http/single,24,wall-clock orchestrate(),59.419738012366
+loopback-http/single,25,analysis (routing + max-min),6.65
+loopback-http/single,25,graph isomorphism,2.53
+loopback-http/single,25,parameter extraction,0.03
+loopback-http/single,25,API payload construction,0.01
+loopback-http/single,25,state update,0.02
+loopback-http/single,25,HTTP round-trip (concurrent),5.87
+loopback-http/single,25,end-to-end (sum of stages),15.11
+loopback-http/single,25,wall-clock orchestrate(),56.37143101193942
+loopback-http/single,26,analysis (routing + max-min),6.64
+loopback-http/single,26,graph isomorphism,2.55
+loopback-http/single,26,parameter extraction,0.03
+loopback-http/single,26,API payload construction,0.01
+loopback-http/single,26,state update,0.02
+loopback-http/single,26,HTTP round-trip (concurrent),7.74
+loopback-http/single,26,end-to-end (sum of stages),16.99
+loopback-http/single,26,wall-clock orchestrate(),57.10881599225104
+loopback-http/single,27,analysis (routing + max-min),8.4
+loopback-http/single,27,graph isomorphism,2.76
+loopback-http/single,27,parameter extraction,0.04
+loopback-http/single,27,API payload construction,0.01
+loopback-http/single,27,state update,0.02
+loopback-http/single,27,HTTP round-trip (concurrent),7.01
+loopback-http/single,27,end-to-end (sum of stages),18.24
+loopback-http/single,27,wall-clock orchestrate(),58.85009799385443
+loopback-http/single,28,analysis (routing + max-min),6.65
+loopback-http/single,28,graph isomorphism,2.53
+loopback-http/single,28,parameter extraction,0.03
+loopback-http/single,28,API payload construction,0.01
+loopback-http/single,28,state update,0.02
+loopback-http/single,28,HTTP round-trip (concurrent),10.18
+loopback-http/single,28,end-to-end (sum of stages),19.419999999999998
+loopback-http/single,28,wall-clock orchestrate(),60.38141800672747
+loopback-http/single,29,analysis (routing + max-min),6.67
+loopback-http/single,29,graph isomorphism,2.57
+loopback-http/single,29,parameter extraction,0.03
+loopback-http/single,29,API payload construction,0.01
+loopback-http/single,29,state update,0.04
+loopback-http/single,29,HTTP round-trip (concurrent),9.68
+loopback-http/single,29,end-to-end (sum of stages),19.0
+loopback-http/single,29,wall-clock orchestrate(),67.50993998139165
+loopback-http/multi,0,analysis (routing + max-min),7.12
+loopback-http/multi,0,graph isomorphism,2.94
+loopback-http/multi,0,parameter extraction,0.05
+loopback-http/multi,0,API payload construction,0.02
+loopback-http/multi,0,state update,0.03
+loopback-http/multi,0,HTTP round-trip (concurrent),12.68
+loopback-http/multi,0,end-to-end (sum of stages),22.84
+loopback-http/multi,0,wall-clock orchestrate(),64.05153998639435
+loopback-http/multi,1,analysis (routing + max-min),7.01
+loopback-http/multi,1,graph isomorphism,2.66
+loopback-http/multi,1,parameter extraction,0.04
+loopback-http/multi,1,API payload construction,0.01
+loopback-http/multi,1,state update,0.03
+loopback-http/multi,1,HTTP round-trip (concurrent),15.46
+loopback-http/multi,1,end-to-end (sum of stages),25.21
+loopback-http/multi,1,wall-clock orchestrate(),67.6139389979653
+loopback-http/multi,2,analysis (routing + max-min),7.2
+loopback-http/multi,2,graph isomorphism,2.63
+loopback-http/multi,2,parameter extraction,0.04
+loopback-http/multi,2,API payload construction,0.01
+loopback-http/multi,2,state update,0.03
+loopback-http/multi,2,HTTP round-trip (concurrent),22.79
+loopback-http/multi,2,end-to-end (sum of stages),32.699999999999996
+loopback-http/multi,2,wall-clock orchestrate(),74.12562699755654
+loopback-http/multi,3,analysis (routing + max-min),6.7
+loopback-http/multi,3,graph isomorphism,2.59
+loopback-http/multi,3,parameter extraction,0.04
+loopback-http/multi,3,API payload construction,0.01
+loopback-http/multi,3,state update,0.03
+loopback-http/multi,3,HTTP round-trip (concurrent),15.01
+loopback-http/multi,3,end-to-end (sum of stages),24.38
+loopback-http/multi,3,wall-clock orchestrate(),65.10984199121594
+loopback-http/multi,4,analysis (routing + max-min),6.89
+loopback-http/multi,4,graph isomorphism,2.69
+loopback-http/multi,4,parameter extraction,0.04
+loopback-http/multi,4,API payload construction,0.01
+loopback-http/multi,4,state update,0.03
+loopback-http/multi,4,HTTP round-trip (concurrent),11.43
+loopback-http/multi,4,end-to-end (sum of stages),21.09
+loopback-http/multi,4,wall-clock orchestrate(),61.21713400352746
+loopback-http/multi,5,analysis (routing + max-min),7.35
+loopback-http/multi,5,graph isomorphism,2.57
+loopback-http/multi,5,parameter extraction,0.04
+loopback-http/multi,5,API payload construction,0.01
+loopback-http/multi,5,state update,0.03
+loopback-http/multi,5,HTTP round-trip (concurrent),12.39
+loopback-http/multi,5,end-to-end (sum of stages),22.39
+loopback-http/multi,5,wall-clock orchestrate(),65.33619199763052
+loopback-http/multi,6,analysis (routing + max-min),6.9
+loopback-http/multi,6,graph isomorphism,2.76
+loopback-http/multi,6,parameter extraction,0.04
+loopback-http/multi,6,API payload construction,0.01
+loopback-http/multi,6,state update,0.07
+loopback-http/multi,6,HTTP round-trip (concurrent),13.41
+loopback-http/multi,6,end-to-end (sum of stages),23.19
+loopback-http/multi,6,wall-clock orchestrate(),73.67356598842889
+loopback-http/multi,7,analysis (routing + max-min),7.72
+loopback-http/multi,7,graph isomorphism,2.7
+loopback-http/multi,7,parameter extraction,0.05
+loopback-http/multi,7,API payload construction,0.02
+loopback-http/multi,7,state update,0.03
+loopback-http/multi,7,HTTP round-trip (concurrent),11.84
+loopback-http/multi,7,end-to-end (sum of stages),22.36
+loopback-http/multi,7,wall-clock orchestrate(),68.14853200921789
+loopback-http/multi,8,analysis (routing + max-min),7.54
+loopback-http/multi,8,graph isomorphism,2.7
+loopback-http/multi,8,parameter extraction,0.04
+loopback-http/multi,8,API payload construction,0.01
+loopback-http/multi,8,state update,0.1
+loopback-http/multi,8,HTTP round-trip (concurrent),25.25
+loopback-http/multi,8,end-to-end (sum of stages),35.64
+loopback-http/multi,8,wall-clock orchestrate(),89.20746299554594
+loopback-http/multi,9,analysis (routing + max-min),6.86
+loopback-http/multi,9,graph isomorphism,2.54
+loopback-http/multi,9,parameter extraction,0.04
+loopback-http/multi,9,API payload construction,0.01
+loopback-http/multi,9,state update,0.03
+loopback-http/multi,9,HTTP round-trip (concurrent),14.64
+loopback-http/multi,9,end-to-end (sum of stages),24.12
+loopback-http/multi,9,wall-clock orchestrate(),65.43298601172864
+loopback-http/multi,10,analysis (routing + max-min),7.15
+loopback-http/multi,10,graph isomorphism,2.61
+loopback-http/multi,10,parameter extraction,0.04
+loopback-http/multi,10,API payload construction,0.01
+loopback-http/multi,10,state update,0.03
+loopback-http/multi,10,HTTP round-trip (concurrent),9.52
+loopback-http/multi,10,end-to-end (sum of stages),19.36
+loopback-http/multi,10,wall-clock orchestrate(),61.494713998399675
+loopback-http/multi,11,analysis (routing + max-min),7.14
+loopback-http/multi,11,graph isomorphism,2.73
+loopback-http/multi,11,parameter extraction,0.04
+loopback-http/multi,11,API payload construction,0.01
+loopback-http/multi,11,state update,0.03
+loopback-http/multi,11,HTTP round-trip (concurrent),13.35
+loopback-http/multi,11,end-to-end (sum of stages),23.3
+loopback-http/multi,11,wall-clock orchestrate(),65.53932101815008
+loopback-http/multi,12,analysis (routing + max-min),7.36
+loopback-http/multi,12,graph isomorphism,2.8
+loopback-http/multi,12,parameter extraction,0.04
+loopback-http/multi,12,API payload construction,0.01
+loopback-http/multi,12,state update,0.05
+loopback-http/multi,12,HTTP round-trip (concurrent),11.81
+loopback-http/multi,12,end-to-end (sum of stages),22.07
+loopback-http/multi,12,wall-clock orchestrate(),67.85603001480922
+loopback-http/multi,13,analysis (routing + max-min),7.07
+loopback-http/multi,13,graph isomorphism,2.64
+loopback-http/multi,13,parameter extraction,0.04
+loopback-http/multi,13,API payload construction,0.01
+loopback-http/multi,13,state update,0.03
+loopback-http/multi,13,HTTP round-trip (concurrent),16.23
+loopback-http/multi,13,end-to-end (sum of stages),26.02
+loopback-http/multi,13,wall-clock orchestrate(),67.8242220019456
+loopback-http/multi,14,analysis (routing + max-min),7.2
+loopback-http/multi,14,graph isomorphism,2.73
+loopback-http/multi,14,parameter extraction,0.04
+loopback-http/multi,14,API payload construction,0.01
+loopback-http/multi,14,state update,0.03
+loopback-http/multi,14,HTTP round-trip (concurrent),14.74
+loopback-http/multi,14,end-to-end (sum of stages),24.75
+loopback-http/multi,14,wall-clock orchestrate(),67.43471400113776
+loopback-http/multi,15,analysis (routing + max-min),7.36
+loopback-http/multi,15,graph isomorphism,2.64
+loopback-http/multi,15,parameter extraction,0.04
+loopback-http/multi,15,API payload construction,0.01
+loopback-http/multi,15,state update,0.03
+loopback-http/multi,15,HTTP round-trip (concurrent),11.82
+loopback-http/multi,15,end-to-end (sum of stages),21.900000000000002
+loopback-http/multi,15,wall-clock orchestrate(),63.7473379902076
+loopback-http/multi,16,analysis (routing + max-min),7.54
+loopback-http/multi,16,graph isomorphism,2.74
+loopback-http/multi,16,parameter extraction,0.04
+loopback-http/multi,16,API payload construction,0.01
+loopback-http/multi,16,state update,0.03
+loopback-http/multi,16,HTTP round-trip (concurrent),12.91
+loopback-http/multi,16,end-to-end (sum of stages),23.27
+loopback-http/multi,16,wall-clock orchestrate(),65.4342950147111
+loopback-http/multi,17,analysis (routing + max-min),6.9
+loopback-http/multi,17,graph isomorphism,2.96
+loopback-http/multi,17,parameter extraction,0.06
+loopback-http/multi,17,API payload construction,0.02
+loopback-http/multi,17,state update,0.05
+loopback-http/multi,17,HTTP round-trip (concurrent),12.4
+loopback-http/multi,17,end-to-end (sum of stages),22.39
+loopback-http/multi,17,wall-clock orchestrate(),69.02807898586616
+loopback-http/multi,18,analysis (routing + max-min),7.84
+loopback-http/multi,18,graph isomorphism,2.62
+loopback-http/multi,18,parameter extraction,0.04
+loopback-http/multi,18,API payload construction,0.01
+loopback-http/multi,18,state update,0.03
+loopback-http/multi,18,HTTP round-trip (concurrent),14.54
+loopback-http/multi,18,end-to-end (sum of stages),25.08
+loopback-http/multi,18,wall-clock orchestrate(),73.72953600133769
+loopback-http/multi,19,analysis (routing + max-min),7.92
+loopback-http/multi,19,graph isomorphism,3.25
+loopback-http/multi,19,parameter extraction,0.05
+loopback-http/multi,19,API payload construction,0.01
+loopback-http/multi,19,state update,0.03
+loopback-http/multi,19,HTTP round-trip (concurrent),10.62
+loopback-http/multi,19,end-to-end (sum of stages),21.88
+loopback-http/multi,19,wall-clock orchestrate(),71.865292993607
+loopback-http/multi,20,analysis (routing + max-min),6.94
+loopback-http/multi,20,graph isomorphism,4.2
+loopback-http/multi,20,parameter extraction,0.04
+loopback-http/multi,20,API payload construction,0.01
+loopback-http/multi,20,state update,0.03
+loopback-http/multi,20,HTTP round-trip (concurrent),14.46
+loopback-http/multi,20,end-to-end (sum of stages),25.68
+loopback-http/multi,20,wall-clock orchestrate(),74.68899499508552
+loopback-http/multi,21,analysis (routing + max-min),7.02
+loopback-http/multi,21,graph isomorphism,2.58
+loopback-http/multi,21,parameter extraction,0.04
+loopback-http/multi,21,API payload construction,0.02
+loopback-http/multi,21,state update,0.04
+loopback-http/multi,21,HTTP round-trip (concurrent),14.83
+loopback-http/multi,21,end-to-end (sum of stages),24.53
+loopback-http/multi,21,wall-clock orchestrate(),65.786205988843
+loopback-http/multi,22,analysis (routing + max-min),6.96
+loopback-http/multi,22,graph isomorphism,2.61
+loopback-http/multi,22,parameter extraction,0.04
+loopback-http/multi,22,API payload construction,0.01
+loopback-http/multi,22,state update,0.03
+loopback-http/multi,22,HTTP round-trip (concurrent),36.38
+loopback-http/multi,22,end-to-end (sum of stages),46.03
+loopback-http/multi,22,wall-clock orchestrate(),87.15005699195899
+loopback-http/multi,23,analysis (routing + max-min),6.82
+loopback-http/multi,23,graph isomorphism,2.67
+loopback-http/multi,23,parameter extraction,0.04
+loopback-http/multi,23,API payload construction,0.01
+loopback-http/multi,23,state update,0.03
+loopback-http/multi,23,HTTP round-trip (concurrent),19.98
+loopback-http/multi,23,end-to-end (sum of stages),29.55
+loopback-http/multi,23,wall-clock orchestrate(),69.99030502629466
+loopback-http/multi,24,analysis (routing + max-min),6.81
+loopback-http/multi,24,graph isomorphism,3.34
+loopback-http/multi,24,parameter extraction,0.06
+loopback-http/multi,24,API payload construction,0.03
+loopback-http/multi,24,state update,0.03
+loopback-http/multi,24,HTTP round-trip (concurrent),15.17
+loopback-http/multi,24,end-to-end (sum of stages),25.439999999999998
+loopback-http/multi,24,wall-clock orchestrate(),66.54968901420943
+loopback-http/multi,25,analysis (routing + max-min),7.18
+loopback-http/multi,25,graph isomorphism,2.64
+loopback-http/multi,25,parameter extraction,0.05
+loopback-http/multi,25,API payload construction,0.01
+loopback-http/multi,25,state update,0.03
+loopback-http/multi,25,HTTP round-trip (concurrent),15.64
+loopback-http/multi,25,end-to-end (sum of stages),25.55
+loopback-http/multi,25,wall-clock orchestrate(),65.53833198267967
+loopback-http/multi,26,analysis (routing + max-min),7.33
+loopback-http/multi,26,graph isomorphism,2.53
+loopback-http/multi,26,parameter extraction,0.04
+loopback-http/multi,26,API payload construction,0.01
+loopback-http/multi,26,state update,0.03
+loopback-http/multi,26,HTTP round-trip (concurrent),11.27
+loopback-http/multi,26,end-to-end (sum of stages),21.21
+loopback-http/multi,26,wall-clock orchestrate(),61.56683899462223
+loopback-http/multi,27,analysis (routing + max-min),7.06
+loopback-http/multi,27,graph isomorphism,2.72
+loopback-http/multi,27,parameter extraction,0.04
+loopback-http/multi,27,API payload construction,0.01
+loopback-http/multi,27,state update,0.03
+loopback-http/multi,27,HTTP round-trip (concurrent),12.41
+loopback-http/multi,27,end-to-end (sum of stages),22.27
+loopback-http/multi,27,wall-clock orchestrate(),63.45922697801143
+loopback-http/multi,28,analysis (routing + max-min),7.31
+loopback-http/multi,28,graph isomorphism,2.62
+loopback-http/multi,28,parameter extraction,0.04
+loopback-http/multi,28,API payload construction,0.01
+loopback-http/multi,28,state update,0.03
+loopback-http/multi,28,HTTP round-trip (concurrent),11.5
+loopback-http/multi,28,end-to-end (sum of stages),21.509999999999998
+loopback-http/multi,28,wall-clock orchestrate(),61.91017699893564
+loopback-http/multi,29,analysis (routing + max-min),6.7
+loopback-http/multi,29,graph isomorphism,2.6
+loopback-http/multi,29,parameter extraction,0.04
+loopback-http/multi,29,API payload construction,0.01
+loopback-http/multi,29,state update,0.03
+loopback-http/multi,29,HTTP round-trip (concurrent),11.42
+loopback-http/multi,29,end-to-end (sum of stages),20.8
+loopback-http/multi,29,wall-clock orchestrate(),61.43841199809685
+in-process/single,0,analysis (routing + max-min),7.5
+in-process/single,0,graph isomorphism,2.76
+in-process/single,0,parameter extraction,0.03
+in-process/single,0,API payload construction,0.01
+in-process/single,0,state update,0.02
+in-process/single,0,HTTP round-trip (concurrent),9.82
+in-process/single,0,end-to-end (sum of stages),20.14
+in-process/single,0,wall-clock orchestrate(),39.21730801812373
+in-process/single,1,analysis (routing + max-min),6.66
+in-process/single,1,graph isomorphism,2.62
+in-process/single,1,parameter extraction,0.03
+in-process/single,1,API payload construction,0.01
+in-process/single,1,state update,0.02
+in-process/single,1,HTTP round-trip (concurrent),11.51
+in-process/single,1,end-to-end (sum of stages),20.85
+in-process/single,1,wall-clock orchestrate(),40.81805198802613
+in-process/single,2,analysis (routing + max-min),6.75
+in-process/single,2,graph isomorphism,2.57
+in-process/single,2,parameter extraction,0.04
+in-process/single,2,API payload construction,0.01
+in-process/single,2,state update,0.02
+in-process/single,2,HTTP round-trip (concurrent),18.84
+in-process/single,2,end-to-end (sum of stages),28.23
+in-process/single,2,wall-clock orchestrate(),48.78716799430549
+in-process/single,3,analysis (routing + max-min),6.99
+in-process/single,3,graph isomorphism,2.59
+in-process/single,3,parameter extraction,0.03
+in-process/single,3,API payload construction,0.01
+in-process/single,3,state update,0.01
+in-process/single,3,HTTP round-trip (concurrent),7.24
+in-process/single,3,end-to-end (sum of stages),16.87
+in-process/single,3,wall-clock orchestrate(),36.010556999826804
+in-process/single,4,analysis (routing + max-min),6.85
+in-process/single,4,graph isomorphism,2.55
+in-process/single,4,parameter extraction,0.03
+in-process/single,4,API payload construction,0.01
+in-process/single,4,state update,0.02
+in-process/single,4,HTTP round-trip (concurrent),7.55
+in-process/single,4,end-to-end (sum of stages),17.009999999999998
+in-process/single,4,wall-clock orchestrate(),37.486646993784234
+in-process/single,5,analysis (routing + max-min),6.66
+in-process/single,5,graph isomorphism,2.55
+in-process/single,5,parameter extraction,0.03
+in-process/single,5,API payload construction,0.01
+in-process/single,5,state update,0.02
+in-process/single,5,HTTP round-trip (concurrent),4.44
+in-process/single,5,end-to-end (sum of stages),13.71
+in-process/single,5,wall-clock orchestrate(),36.46435699192807
+in-process/single,6,analysis (routing + max-min),6.63
+in-process/single,6,graph isomorphism,2.54
+in-process/single,6,parameter extraction,0.03
+in-process/single,6,API payload construction,0.01
+in-process/single,6,state update,0.03
+in-process/single,6,HTTP round-trip (concurrent),8.72
+in-process/single,6,end-to-end (sum of stages),17.96
+in-process/single,6,wall-clock orchestrate(),38.993686001049355
+in-process/single,7,analysis (routing + max-min),6.65
+in-process/single,7,graph isomorphism,2.54
+in-process/single,7,parameter extraction,0.04
+in-process/single,7,API payload construction,0.01
+in-process/single,7,state update,0.05
+in-process/single,7,HTTP round-trip (concurrent),8.61
+in-process/single,7,end-to-end (sum of stages),17.9
+in-process/single,7,wall-clock orchestrate(),46.20736901415512
+in-process/single,8,analysis (routing + max-min),6.79
+in-process/single,8,graph isomorphism,2.9
+in-process/single,8,parameter extraction,0.03
+in-process/single,8,API payload construction,0.01
+in-process/single,8,state update,0.02
+in-process/single,8,HTTP round-trip (concurrent),8.4
+in-process/single,8,end-to-end (sum of stages),18.15
+in-process/single,8,wall-clock orchestrate(),41.02548901573755
+in-process/single,9,analysis (routing + max-min),6.74
+in-process/single,9,graph isomorphism,2.55
+in-process/single,9,parameter extraction,0.03
+in-process/single,9,API payload construction,0.01
+in-process/single,9,state update,0.02
+in-process/single,9,HTTP round-trip (concurrent),5.42
+in-process/single,9,end-to-end (sum of stages),14.77
+in-process/single,9,wall-clock orchestrate(),34.71820999402553
+in-process/single,10,analysis (routing + max-min),6.75
+in-process/single,10,graph isomorphism,2.52
+in-process/single,10,parameter extraction,0.03
+in-process/single,10,API payload construction,0.01
+in-process/single,10,state update,0.02
+in-process/single,10,HTTP round-trip (concurrent),5.34
+in-process/single,10,end-to-end (sum of stages),14.67
+in-process/single,10,wall-clock orchestrate(),35.9613090113271
+in-process/single,11,analysis (routing + max-min),6.73
+in-process/single,11,graph isomorphism,2.54
+in-process/single,11,parameter extraction,0.03
+in-process/single,11,API payload construction,0.01
+in-process/single,11,state update,0.02
+in-process/single,11,HTTP round-trip (concurrent),4.33
+in-process/single,11,end-to-end (sum of stages),13.66
+in-process/single,11,wall-clock orchestrate(),33.80498001934029
+in-process/single,12,analysis (routing + max-min),6.59
+in-process/single,12,graph isomorphism,2.54
+in-process/single,12,parameter extraction,0.03
+in-process/single,12,API payload construction,0.01
+in-process/single,12,state update,0.01
+in-process/single,12,HTTP round-trip (concurrent),4.23
+in-process/single,12,end-to-end (sum of stages),13.41
+in-process/single,12,wall-clock orchestrate(),33.21349498583004
+in-process/single,13,analysis (routing + max-min),7.01
+in-process/single,13,graph isomorphism,2.66
+in-process/single,13,parameter extraction,0.03
+in-process/single,13,API payload construction,0.01
+in-process/single,13,state update,0.02
+in-process/single,13,HTTP round-trip (concurrent),6.44
+in-process/single,13,end-to-end (sum of stages),16.17
+in-process/single,13,wall-clock orchestrate(),35.868228995241225
+in-process/single,14,analysis (routing + max-min),6.89
+in-process/single,14,graph isomorphism,2.55
+in-process/single,14,parameter extraction,0.03
+in-process/single,14,API payload construction,0.01
+in-process/single,14,state update,0.02
+in-process/single,14,HTTP round-trip (concurrent),11.49
+in-process/single,14,end-to-end (sum of stages),20.99
+in-process/single,14,wall-clock orchestrate(),40.35525498329662
+in-process/single,15,analysis (routing + max-min),6.88
+in-process/single,15,graph isomorphism,2.54
+in-process/single,15,parameter extraction,0.03
+in-process/single,15,API payload construction,0.01
+in-process/single,15,state update,0.02
+in-process/single,15,HTTP round-trip (concurrent),7.41
+in-process/single,15,end-to-end (sum of stages),16.89
+in-process/single,15,wall-clock orchestrate(),36.7190350079909
+in-process/single,16,analysis (routing + max-min),7.18
+in-process/single,16,graph isomorphism,2.62
+in-process/single,16,parameter extraction,0.04
+in-process/single,16,API payload construction,0.01
+in-process/single,16,state update,0.02
+in-process/single,16,HTTP round-trip (concurrent),5.36
+in-process/single,16,end-to-end (sum of stages),15.23
+in-process/single,16,wall-clock orchestrate(),35.03876199829392
+in-process/single,17,analysis (routing + max-min),6.75
+in-process/single,17,graph isomorphism,2.71
+in-process/single,17,parameter extraction,0.09
+in-process/single,17,API payload construction,0.01
+in-process/single,17,state update,0.02
+in-process/single,17,HTTP round-trip (concurrent),4.55
+in-process/single,17,end-to-end (sum of stages),14.129999999999999
+in-process/single,17,wall-clock orchestrate(),34.242432011524215
+in-process/single,18,analysis (routing + max-min),6.59
+in-process/single,18,graph isomorphism,2.62
+in-process/single,18,parameter extraction,0.03
+in-process/single,18,API payload construction,0.01
+in-process/single,18,state update,0.02
+in-process/single,18,HTTP round-trip (concurrent),8.62
+in-process/single,18,end-to-end (sum of stages),17.89
+in-process/single,18,wall-clock orchestrate(),38.35330900619738
+in-process/single,19,analysis (routing + max-min),6.61
+in-process/single,19,graph isomorphism,2.53
+in-process/single,19,parameter extraction,0.03
+in-process/single,19,API payload construction,0.01
+in-process/single,19,state update,0.02
+in-process/single,19,HTTP round-trip (concurrent),5.39
+in-process/single,19,end-to-end (sum of stages),14.59
+in-process/single,19,wall-clock orchestrate(),35.268184990854934
+in-process/single,20,analysis (routing + max-min),6.81
+in-process/single,20,graph isomorphism,2.61
+in-process/single,20,parameter extraction,0.03
+in-process/single,20,API payload construction,0.01
+in-process/single,20,state update,0.02
+in-process/single,20,HTTP round-trip (concurrent),11.32
+in-process/single,20,end-to-end (sum of stages),20.8
+in-process/single,20,wall-clock orchestrate(),40.45102899544872
+in-process/single,21,analysis (routing + max-min),7.0
+in-process/single,21,graph isomorphism,2.65
+in-process/single,21,parameter extraction,0.03
+in-process/single,21,API payload construction,0.01
+in-process/single,21,state update,0.02
+in-process/single,21,HTTP round-trip (concurrent),9.37
+in-process/single,21,end-to-end (sum of stages),19.08
+in-process/single,21,wall-clock orchestrate(),38.72914600651711
+in-process/single,22,analysis (routing + max-min),6.7
+in-process/single,22,graph isomorphism,2.53
+in-process/single,22,parameter extraction,0.03
+in-process/single,22,API payload construction,0.01
+in-process/single,22,state update,0.02
+in-process/single,22,HTTP round-trip (concurrent),8.49
+in-process/single,22,end-to-end (sum of stages),17.78
+in-process/single,22,wall-clock orchestrate(),38.06426702067256
+in-process/single,23,analysis (routing + max-min),6.61
+in-process/single,23,graph isomorphism,2.6
+in-process/single,23,parameter extraction,0.03
+in-process/single,23,API payload construction,0.01
+in-process/single,23,state update,0.07
+in-process/single,23,HTTP round-trip (concurrent),20.34
+in-process/single,23,end-to-end (sum of stages),29.66
+in-process/single,23,wall-clock orchestrate(),59.72402199404314
+in-process/single,24,analysis (routing + max-min),22.6
+in-process/single,24,graph isomorphism,2.59
+in-process/single,24,parameter extraction,0.03
+in-process/single,24,API payload construction,0.01
+in-process/single,24,state update,0.02
+in-process/single,24,HTTP round-trip (concurrent),5.48
+in-process/single,24,end-to-end (sum of stages),30.73
+in-process/single,24,wall-clock orchestrate(),54.2713179893326
+in-process/single,25,analysis (routing + max-min),7.27
+in-process/single,25,graph isomorphism,3.11
+in-process/single,25,parameter extraction,0.05
+in-process/single,25,API payload construction,0.01
+in-process/single,25,state update,0.02
+in-process/single,25,HTTP round-trip (concurrent),4.91
+in-process/single,25,end-to-end (sum of stages),15.37
+in-process/single,25,wall-clock orchestrate(),47.05517701222561
+in-process/single,26,analysis (routing + max-min),7.25
+in-process/single,26,graph isomorphism,2.93
+in-process/single,26,parameter extraction,0.04
+in-process/single,26,API payload construction,0.01
+in-process/single,26,state update,0.02
+in-process/single,26,HTTP round-trip (concurrent),6.43
+in-process/single,26,end-to-end (sum of stages),16.68
+in-process/single,26,wall-clock orchestrate(),42.82391502056271
+in-process/single,27,analysis (routing + max-min),7.21
+in-process/single,27,graph isomorphism,2.64
+in-process/single,27,parameter extraction,0.04
+in-process/single,27,API payload construction,0.01
+in-process/single,27,state update,0.01
+in-process/single,27,HTTP round-trip (concurrent),5.31
+in-process/single,27,end-to-end (sum of stages),15.219999999999999
+in-process/single,27,wall-clock orchestrate(),34.972044988535345
+in-process/single,28,analysis (routing + max-min),7.53
+in-process/single,28,graph isomorphism,2.66
+in-process/single,28,parameter extraction,0.04
+in-process/single,28,API payload construction,0.01
+in-process/single,28,state update,0.02
+in-process/single,28,HTTP round-trip (concurrent),8.54
+in-process/single,28,end-to-end (sum of stages),18.8
+in-process/single,28,wall-clock orchestrate(),39.823018974857405
+in-process/single,29,analysis (routing + max-min),8.19
+in-process/single,29,graph isomorphism,2.55
+in-process/single,29,parameter extraction,0.03
+in-process/single,29,API payload construction,0.01
+in-process/single,29,state update,0.02
+in-process/single,29,HTTP round-trip (concurrent),5.43
+in-process/single,29,end-to-end (sum of stages),16.23
+in-process/single,29,wall-clock orchestrate(),36.23039397643879
+in-process/multi,0,analysis (routing + max-min),6.87
+in-process/multi,0,graph isomorphism,2.6
+in-process/multi,0,parameter extraction,0.04
+in-process/multi,0,API payload construction,0.01
+in-process/multi,0,state update,0.03
+in-process/multi,0,HTTP round-trip (concurrent),9.91
+in-process/multi,0,end-to-end (sum of stages),19.46
+in-process/multi,0,wall-clock orchestrate(),39.40932700061239
+in-process/multi,1,analysis (routing + max-min),8.15
+in-process/multi,1,graph isomorphism,3.39
+in-process/multi,1,parameter extraction,0.04
+in-process/multi,1,API payload construction,0.01
+in-process/multi,1,state update,0.03
+in-process/multi,1,HTTP round-trip (concurrent),11.68
+in-process/multi,1,end-to-end (sum of stages),23.3
+in-process/multi,1,wall-clock orchestrate(),44.48143899207935
+in-process/multi,2,analysis (routing + max-min),7.15
+in-process/multi,2,graph isomorphism,2.64
+in-process/multi,2,parameter extraction,0.04
+in-process/multi,2,API payload construction,0.01
+in-process/multi,2,state update,0.08
+in-process/multi,2,HTTP round-trip (concurrent),17.99
+in-process/multi,2,end-to-end (sum of stages),27.91
+in-process/multi,2,wall-clock orchestrate(),49.50589098734781
+in-process/multi,3,analysis (routing + max-min),7.49
+in-process/multi,3,graph isomorphism,2.65
+in-process/multi,3,parameter extraction,0.04
+in-process/multi,3,API payload construction,0.01
+in-process/multi,3,state update,0.03
+in-process/multi,3,HTTP round-trip (concurrent),10.8
+in-process/multi,3,end-to-end (sum of stages),21.02
+in-process/multi,3,wall-clock orchestrate(),41.790207993471995
+in-process/multi,4,analysis (routing + max-min),6.96
+in-process/multi,4,graph isomorphism,3.77
+in-process/multi,4,parameter extraction,0.04
+in-process/multi,4,API payload construction,0.01
+in-process/multi,4,state update,0.03
+in-process/multi,4,HTTP round-trip (concurrent),7.63
+in-process/multi,4,end-to-end (sum of stages),18.44
+in-process/multi,4,wall-clock orchestrate(),45.440957008395344
+in-process/multi,5,analysis (routing + max-min),7.57
+in-process/multi,5,graph isomorphism,3.55
+in-process/multi,5,parameter extraction,0.06
+in-process/multi,5,API payload construction,0.02
+in-process/multi,5,state update,0.03
+in-process/multi,5,HTTP round-trip (concurrent),9.9
+in-process/multi,5,end-to-end (sum of stages),21.13
+in-process/multi,5,wall-clock orchestrate(),42.83775799558498
+in-process/multi,6,analysis (routing + max-min),7.35
+in-process/multi,6,graph isomorphism,2.9
+in-process/multi,6,parameter extraction,0.04
+in-process/multi,6,API payload construction,0.01
+in-process/multi,6,state update,0.04
+in-process/multi,6,HTTP round-trip (concurrent),8.05
+in-process/multi,6,end-to-end (sum of stages),18.39
+in-process/multi,6,wall-clock orchestrate(),38.63634300068952
+in-process/multi,7,analysis (routing + max-min),8.17
+in-process/multi,7,graph isomorphism,2.77
+in-process/multi,7,parameter extraction,0.04
+in-process/multi,7,API payload construction,0.01
+in-process/multi,7,state update,0.03
+in-process/multi,7,HTTP round-trip (concurrent),8.94
+in-process/multi,7,end-to-end (sum of stages),19.96
+in-process/multi,7,wall-clock orchestrate(),41.36621000361629
+in-process/multi,8,analysis (routing + max-min),7.49
+in-process/multi,8,graph isomorphism,2.62
+in-process/multi,8,parameter extraction,0.04
+in-process/multi,8,API payload construction,0.01
+in-process/multi,8,state update,0.03
+in-process/multi,8,HTTP round-trip (concurrent),20.47
+in-process/multi,8,end-to-end (sum of stages),30.66
+in-process/multi,8,wall-clock orchestrate(),51.91073697642423
+in-process/multi,9,analysis (routing + max-min),7.99
+in-process/multi,9,graph isomorphism,3.58
+in-process/multi,9,parameter extraction,0.06
+in-process/multi,9,API payload construction,0.02
+in-process/multi,9,state update,0.03
+in-process/multi,9,HTTP round-trip (concurrent),12.63
+in-process/multi,9,end-to-end (sum of stages),24.310000000000002
+in-process/multi,9,wall-clock orchestrate(),45.91626601177268
+in-process/multi,10,analysis (routing + max-min),6.82
+in-process/multi,10,graph isomorphism,2.73
+in-process/multi,10,parameter extraction,0.04
+in-process/multi,10,API payload construction,0.01
+in-process/multi,10,state update,0.03
+in-process/multi,10,HTTP round-trip (concurrent),6.48
+in-process/multi,10,end-to-end (sum of stages),16.11
+in-process/multi,10,wall-clock orchestrate(),39.360775001114234
+in-process/multi,11,analysis (routing + max-min),6.89
+in-process/multi,11,graph isomorphism,3.04
+in-process/multi,11,parameter extraction,0.05
+in-process/multi,11,API payload construction,0.01
+in-process/multi,11,state update,0.03
+in-process/multi,11,HTTP round-trip (concurrent),10.11
+in-process/multi,11,end-to-end (sum of stages),20.13
+in-process/multi,11,wall-clock orchestrate(),42.244882992235944
+in-process/multi,12,analysis (routing + max-min),8.63
+in-process/multi,12,graph isomorphism,3.19
+in-process/multi,12,parameter extraction,0.04
+in-process/multi,12,API payload construction,0.01
+in-process/multi,12,state update,0.03
+in-process/multi,12,HTTP round-trip (concurrent),7.96
+in-process/multi,12,end-to-end (sum of stages),19.86
+in-process/multi,12,wall-clock orchestrate(),40.621876978548244
+in-process/multi,13,analysis (routing + max-min),6.77
+in-process/multi,13,graph isomorphism,2.71
+in-process/multi,13,parameter extraction,0.04
+in-process/multi,13,API payload construction,0.01
+in-process/multi,13,state update,0.03
+in-process/multi,13,HTTP round-trip (concurrent),12.88
+in-process/multi,13,end-to-end (sum of stages),22.44
+in-process/multi,13,wall-clock orchestrate(),43.11953199794516
+in-process/multi,14,analysis (routing + max-min),6.66
+in-process/multi,14,graph isomorphism,2.55
+in-process/multi,14,parameter extraction,0.04
+in-process/multi,14,API payload construction,0.01
+in-process/multi,14,state update,0.03
+in-process/multi,14,HTTP round-trip (concurrent),10.43
+in-process/multi,14,end-to-end (sum of stages),19.72
+in-process/multi,14,wall-clock orchestrate(),40.839744004188105
+in-process/multi,15,analysis (routing + max-min),6.71
+in-process/multi,15,graph isomorphism,2.73
+in-process/multi,15,parameter extraction,0.04
+in-process/multi,15,API payload construction,0.01
+in-process/multi,15,state update,0.03
+in-process/multi,15,HTTP round-trip (concurrent),8.16
+in-process/multi,15,end-to-end (sum of stages),17.68
+in-process/multi,15,wall-clock orchestrate(),37.01927699148655
+in-process/multi,16,analysis (routing + max-min),7.31
+in-process/multi,16,graph isomorphism,2.62
+in-process/multi,16,parameter extraction,0.04
+in-process/multi,16,API payload construction,0.01
+in-process/multi,16,state update,0.03
+in-process/multi,16,HTTP round-trip (concurrent),9.59
+in-process/multi,16,end-to-end (sum of stages),19.599999999999998
+in-process/multi,16,wall-clock orchestrate(),39.0684439917095
+in-process/multi,17,analysis (routing + max-min),6.87
+in-process/multi,17,graph isomorphism,2.66
+in-process/multi,17,parameter extraction,0.04
+in-process/multi,17,API payload construction,0.02
+in-process/multi,17,state update,0.04
+in-process/multi,17,HTTP round-trip (concurrent),10.04
+in-process/multi,17,end-to-end (sum of stages),19.669999999999998
+in-process/multi,17,wall-clock orchestrate(),40.41635699104518
+in-process/multi,18,analysis (routing + max-min),6.66
+in-process/multi,18,graph isomorphism,2.55
+in-process/multi,18,parameter extraction,0.04
+in-process/multi,18,API payload construction,0.01
+in-process/multi,18,state update,0.03
+in-process/multi,18,HTTP round-trip (concurrent),11.81
+in-process/multi,18,end-to-end (sum of stages),21.1
+in-process/multi,18,wall-clock orchestrate(),41.30442801397294
+in-process/multi,19,analysis (routing + max-min),6.62
+in-process/multi,19,graph isomorphism,2.76
+in-process/multi,19,parameter extraction,0.04
+in-process/multi,19,API payload construction,0.01
+in-process/multi,19,state update,0.03
+in-process/multi,19,HTTP round-trip (concurrent),5.97
+in-process/multi,19,end-to-end (sum of stages),15.43
+in-process/multi,19,wall-clock orchestrate(),34.837774001061916
+in-process/multi,20,analysis (routing + max-min),6.73
+in-process/multi,20,graph isomorphism,2.66
+in-process/multi,20,parameter extraction,0.04
+in-process/multi,20,API payload construction,0.01
+in-process/multi,20,state update,0.03
+in-process/multi,20,HTTP round-trip (concurrent),10.81
+in-process/multi,20,end-to-end (sum of stages),20.28
+in-process/multi,20,wall-clock orchestrate(),39.94051498011686
+in-process/multi,21,analysis (routing + max-min),6.75
+in-process/multi,21,graph isomorphism,2.66
+in-process/multi,21,parameter extraction,0.04
+in-process/multi,21,API payload construction,0.01
+in-process/multi,21,state update,0.04
+in-process/multi,21,HTTP round-trip (concurrent),12.1
+in-process/multi,21,end-to-end (sum of stages),21.6
+in-process/multi,21,wall-clock orchestrate(),41.93317799945362
+in-process/multi,22,analysis (routing + max-min),6.59
+in-process/multi,22,graph isomorphism,2.52
+in-process/multi,22,parameter extraction,0.04
+in-process/multi,22,API payload construction,0.01
+in-process/multi,22,state update,0.1
+in-process/multi,22,HTTP round-trip (concurrent),34.92
+in-process/multi,22,end-to-end (sum of stages),44.18
+in-process/multi,22,wall-clock orchestrate(),79.53337099752389
+in-process/multi,23,analysis (routing + max-min),7.13
+in-process/multi,23,graph isomorphism,2.6
+in-process/multi,23,parameter extraction,0.04
+in-process/multi,23,API payload construction,0.01
+in-process/multi,23,state update,0.03
+in-process/multi,23,HTTP round-trip (concurrent),17.29
+in-process/multi,23,end-to-end (sum of stages),27.099999999999998
+in-process/multi,23,wall-clock orchestrate(),51.846103015122935
+in-process/multi,24,analysis (routing + max-min),6.63
+in-process/multi,24,graph isomorphism,2.53
+in-process/multi,24,parameter extraction,0.04
+in-process/multi,24,API payload construction,0.01
+in-process/multi,24,state update,0.04
+in-process/multi,24,HTTP round-trip (concurrent),12.88
+in-process/multi,24,end-to-end (sum of stages),22.13
+in-process/multi,24,wall-clock orchestrate(),41.70468598022126
+in-process/multi,25,analysis (routing + max-min),6.8
+in-process/multi,25,graph isomorphism,3.26
+in-process/multi,25,parameter extraction,0.04
+in-process/multi,25,API payload construction,0.01
+in-process/multi,25,state update,0.03
+in-process/multi,25,HTTP round-trip (concurrent),12.76
+in-process/multi,25,end-to-end (sum of stages),22.9
+in-process/multi,25,wall-clock orchestrate(),41.617666982347146
+in-process/multi,26,analysis (routing + max-min),7.05
+in-process/multi,26,graph isomorphism,2.47
+in-process/multi,26,parameter extraction,0.04
+in-process/multi,26,API payload construction,0.01
+in-process/multi,26,state update,0.03
+in-process/multi,26,HTTP round-trip (concurrent),8.61
+in-process/multi,26,end-to-end (sum of stages),18.21
+in-process/multi,26,wall-clock orchestrate(),37.84985499805771
+in-process/multi,27,analysis (routing + max-min),6.92
+in-process/multi,27,graph isomorphism,2.58
+in-process/multi,27,parameter extraction,0.04
+in-process/multi,27,API payload construction,0.01
+in-process/multi,27,state update,0.03
+in-process/multi,27,HTTP round-trip (concurrent),9.2
+in-process/multi,27,end-to-end (sum of stages),18.779999999999998
+in-process/multi,27,wall-clock orchestrate(),40.58883900870569
+in-process/multi,28,analysis (routing + max-min),7.04
+in-process/multi,28,graph isomorphism,2.53
+in-process/multi,28,parameter extraction,0.04
+in-process/multi,28,API payload construction,0.01
+in-process/multi,28,state update,0.03
+in-process/multi,28,HTTP round-trip (concurrent),8.37
+in-process/multi,28,end-to-end (sum of stages),18.02
+in-process/multi,28,wall-clock orchestrate(),37.369144993135706
+in-process/multi,29,analysis (routing + max-min),7.02
+in-process/multi,29,graph isomorphism,2.56
+in-process/multi,29,parameter extraction,0.04
+in-process/multi,29,API payload construction,0.01
+in-process/multi,29,state update,0.03
+in-process/multi,29,HTTP round-trip (concurrent),8.78
+in-process/multi,29,end-to-end (sum of stages),18.439999999999998
+in-process/multi,29,wall-clock orchestrate(),37.579355004709214

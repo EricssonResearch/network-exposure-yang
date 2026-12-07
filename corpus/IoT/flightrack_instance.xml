@@ -1,0 +1,74 @@
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network">
+    <network>
+		<network-id>device-layer</network-id>
+		<network-types>
+			<dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+		</network-types>
+
+		<!-- flightrack device-layer topology -->
+		<node>
+			<node-id>flightrack-0-node</node-id>
+			<dl:device-layer-node-attributes
+				xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+				<dl:device-name>flightrack-0</dl:device-name>
+				<dl:device-type>flightrack</dl:device-type>
+			</dl:device-layer-node-attributes>
+			<nt:termination-point
+				xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+				<nt:tp-id>flightrack-0-rj45-0</nt:tp-id>
+				<dl:device-layer-termination-point-attributes
+					xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+					<dl:port-name>ethernet</dl:port-name>
+					<dl:port-type>rj45</dl:port-type>
+					<dl:wired>true</dl:wired>
+				</dl:device-layer-termination-point-attributes>
+			</nt:termination-point>
+			<nt:termination-point
+				xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+				<nt:tp-id>flightrack-0-rj45-1</nt:tp-id>
+				<dl:device-layer-termination-point-attributes
+					xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+					<dl:port-name>ethernet</dl:port-name>
+					<dl:port-type>rj45</dl:port-type>
+					<dl:wired>true</dl:wired>
+				</dl:device-layer-termination-point-attributes>
+			</nt:termination-point>
+		</node>
+	</network>
+
+	<network>
+		<network-id>network-layer</network-id>
+		<network-types>
+			<nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+		</network-types>
+		<!-- mini PC supporting network layer -->
+		<node>
+			<node-id>cloud-processing-node</node-id>
+			<supporting-node>
+				<network-ref>device-layer</network-ref>
+				<node-ref>flightrack-0-node</node-ref>
+			</supporting-node>
+			<nl:network-layer-node-attributes
+				xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer">
+				<nl:node-name>cloud-processing-node</nl:node-name>
+				<nl:node-type>generic</nl:node-type>
+			</nl:network-layer-node-attributes>
+			<nt:termination-point
+				xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+				<nt:tp-id>flightrack-0-eth-0</nt:tp-id>
+				<nt:supporting-termination-point>
+					<nt:network-ref>device-layer</nt:network-ref>
+					<nt:node-ref>flightrack-0-node</nt:node-ref>
+					<nt:tp-ref>flightrack-0-rj45-0</nt:tp-ref>
+				</nt:supporting-termination-point>
+				<nl:network-layer-termination-point-attributes
+					xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer">
+					<nl:interface-name>flightrack-0-eth</nl:interface-name>
+					<nl:interface-type>ethernet</nl:interface-type>
+					<nl:interface-status>up</nl:interface-status>
+					<nl:mac-address>00:1A:2B:3C:4D:5E</nl:mac-address>
+				</nl:network-layer-termination-point-attributes>
+			</nt:termination-point>
+		</node>
+	</network>
+</networks>

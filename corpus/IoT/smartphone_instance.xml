@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network">
+  <!-- Simple use-case control loop: mobile app request -> cloud service; feedback: response to app -->
+  <ncl:network-control-loops xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+    <ncl:id>smartphone-cloud-1</ncl:id>
+    <ncl:controller>
+      <ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>smartphone-mobile-apps</ncl:source-node>
+          <ncl:source-tp>http-client</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>cloud-service</ncl:dest-node>
+          <ncl:dest-tp>api-endpoint</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <ncl:feedback>
+      <ncl:link-id>f1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>cloud-service</ncl:source-node>
+          <ncl:source-tp>api-endpoint</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>smartphone-mobile-apps</ncl:dest-node>
+          <ncl:dest-tp>http-client</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer: smartphone hardware and nearby access equipment -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+    </network-types>
+
+    <!-- smartphone device (assumed Wi‑Fi 7, Bluetooth 5.x, NFC, USB-C; 5G NR + LTE) -->
+    <node>
+      <node-id>smartphone-1-node</node-id>
+      <dl:device-layer-node-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+        <dl:device-name>smartphone-smartphone-1</dl:device-name>
+        <dl:device-type>mobile</dl:device-type>
+      </dl:device-layer-node-attributes>
+
+      <!-- 5G NR radio (sub-6) -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-nr-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>5g-nr</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>3GPP-5G-NR</ri:wireless-protocol>
+          <ri:max-data-transfer>2000</ri:max-data-transfer>
+          <ri:max-power-transfer>250</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- LTE radio (fallback) -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-lte-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>lte</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>3GPP-LTE</ri:wireless-protocol>
+          <ri:max-data-transfer>300</ri:max-data-transfer>
+          <ri:max-power-transfer>200</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- Wi‑Fi (assumed 802.11be Wi‑Fi 7) -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-wifi-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>wifi</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>802.11be</ri:wireless-protocol>
+          <ri:max-data-transfer>2400</ri:max-data-transfer>
+          <ri:max-power-transfer>200</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- Bluetooth -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-bt-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>bluetooth</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>802.15.1</ri:wireless-protocol>
+          <ri:max-data-transfer>3</ri:max-data-transfer>
+          <ri:max-power-transfer>10</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- NFC (modeled as radio) -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-nfc</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>nfc</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>NFC</ri:wireless-protocol>
+          <ri:max-data-transfer>0.4</ri:max-data-transfer>
+          <ri:max-power-transfer>5</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- USB-C for data/power -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-usb-c</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:usb="urn:ietf:params:xml:ns:yang:usb-port">
+          <dl:port-name>usb-c</dl:port-name>
+          <dl:port-type>usb</dl:port-type>
+          <dl:wired>true</dl:wired>
+          <usb:version>usb3.2</usb:version>
+          <usb:power-consumption>3.0</usb:power-consumption>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+
+      <!-- Optional: camera sensor logical port for app semantics -->
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-camera-sensor</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+          <dl:port-name>camera-sensor</dl:port-name>
+          <dl:port-type>video</dl:port-type>
+          <dl:wired>false</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- Nearby access hardware: Home Wi‑Fi AP and 5G gNB radios -->
+    <node>
+      <node-id>home-wifi-ap-device</node-id>
+      <dl:device-layer-node-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+        <dl:device-name>home-wifi-ap-device</dl:device-name>
+        <dl:device-type>wifi-ap</dl:device-type>
+      </dl:device-layer-node-attributes>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>home-ap-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>wifi</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>802.11be</ri:wireless-protocol>
+          <ri:max-data-transfer>4800</ri:max-data-transfer>
+          <ri:max-power-transfer>200</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>gnb-device</node-id>
+      <dl:device-layer-node-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer">
+        <dl:device-name>macro-gnb</dl:device-name>
+        <dl:device-type>gnb-radio</dl:device-type>
+      </dl:device-layer-node-attributes>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>gnb-nr-air</nt:tp-id>
+        <dl:device-layer-termination-point-attributes xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ri="urn:ietf:params:xml:ns:yang:radio-interface">
+          <dl:port-name>nr-air</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+          <ri:wireless-protocol>3GPP-5G-NR</ri:wireless-protocol>
+          <ri:max-data-transfer>10000</ri:max-data-transfer>
+          <ri:max-power-transfer>500</ri:max-power-transfer>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- Device-layer air links: Wi‑Fi association and 5G Uu -->
+    <nt:link xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+      <nt:link-id>wifi-assoc-1</nt:link-id>
+      <nt:source>
+        <nt:source-node>smartphone-1-node</nt:source-node>
+        <nt:source-tp>smartphone-wifi-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>home-wifi-ap-device</nt:dest-node>
+        <nt:dest-tp>home-ap-radio</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <nt:link xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+      <nt:link-id>nr-uu-1</nt:link-id>
+      <nt:source>
+        <nt:source-node>smartphone-1-node</nt:source-node>
+        <nt:source-tp>smartphone-nr-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>gnb-device</nt:dest-node>
+        <nt:dest-tp>gnb-nr-air</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Network Layer: logical UE interfaces and access points -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <!-- UE logical network node (supports device) -->
+    <node>
+      <node-id>smartphone-net</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>smartphone-1-node</node-ref>
+      </supporting-node>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-nr</nt:tp-id>
+        <nt:supporting-termination-point>
+          <nt:network-ref>device-layer</nt:network-ref>
+          <nt:node-ref>smartphone-1-node</nt:node-ref>
+          <nt:tp-ref>smartphone-nr-radio</nt:tp-ref>
+        </nt:supporting-termination-point>
+      </nt:termination-point>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>smartphone-wifi</nt:tp-id>
+        <nt:supporting-termination-point>
+          <nt:network-ref>device-layer</nt:network-ref>
+          <nt:node-ref>smartphone-1-node</nt:node-ref>
+          <nt:tp-ref>smartphone-wifi-radio</nt:tp-ref>
+        </nt:supporting-termination-point>
+      </nt:termination-point>
+    </node>
+
+    <!-- Network AP nodes -->
+    <node>
+      <node-id>home-wifi-ap</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>home-wifi-ap-device</node-ref>
+      </supporting-node>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>home-ap-wlan</nt:tp-id>
+        <nt:supporting-termination-point>
+          <nt:network-ref>device-layer</nt:network-ref>
+          <nt:node-ref>home-wifi-ap-device</nt:node-ref>
+          <nt:tp-ref>home-ap-radio</nt:tp-ref>
+        </nt:supporting-termination-point>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>gnb</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>gnb-device</node-ref>
+      </supporting-node>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>gnb-nr</nt:tp-id>
+        <nt:supporting-termination-point>
+          <nt:network-ref>device-layer</nt:network-ref>
+          <nt:node-ref>gnb-device</nt:node-ref>
+          <nt:tp-ref>gnb-nr-air</nt:tp-ref>
+        </nt:supporting-termination-point>
+      </nt:termination-point>
+    </node>
+
+    <!-- Network-layer links for association/attachment -->
+    <nt:link xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+      <nt:link-id>wlan-assoc-nl-1</nt:link-id>
+      <nt:source>
+        <nt:source-node>smartphone-net</nt:source-node>
+        <nt:source-tp>smartphone-wifi</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>home-wifi-ap</nt:dest-node>
+        <nt:dest-tp>home-ap-wlan</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <nt:link xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+      <nt:link-id>nr-attach-nl-1</nt:link-id>
+      <nt:source>
+        <nt:source-node>smartphone-net</nt:source-node>
+        <nt:source-tp>smartphone-nr</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>gnb</nt:dest-node>
+        <nt:dest-tp>gnb-nr</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Application Layer: mobile apps and cloud service -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>smartphone-mobile-apps</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>smartphone-net</node-ref>
+      </supporting-node>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>http-client</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>cloud-service</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>home-wifi-ap</node-ref>
+      </supporting-node>
+      <nt:termination-point xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+        <nt:tp-id>api-endpoint</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- App <-> Cloud API link -->
+    <nt:link xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology">
+      <nt:link-id>app-to-cloud</nt:link-id>
+      <nt:source>
+        <nt:source-node>smartphone-mobile-apps</nt:source-node>
+        <nt:source-tp>http-client</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>cloud-service</nt:dest-node>
+        <nt:dest-tp>api-endpoint</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+</networks>

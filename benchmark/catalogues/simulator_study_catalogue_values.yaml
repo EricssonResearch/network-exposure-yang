@@ -1,0 +1,172 @@
+port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_ue_ll
+- nr_ue_ull
+- nr_cell
+- nr_cell_n2
+- nr_cell_n3
+- rj45
+- usb
+- n3
+- lora_node
+- lora_gw
+- tsn
+compatibility:
+  wifi_sta:
+  - wifi_ap
+  wifi_ap:
+  - wifi_sta
+  nr_ue:
+  - nr_cell
+  - nr_cell_n2
+  - nr_cell_n3
+  nr_ue_ll:
+  - nr_cell_n2
+  - nr_cell_n3
+  nr_ue_ull:
+  - nr_cell_n3
+  nr_cell:
+  - nr_ue
+  nr_cell_n2:
+  - nr_ue
+  - nr_ue_ll
+  nr_cell_n3:
+  - nr_ue
+  - nr_ue_ll
+  - nr_ue_ull
+  rj45:
+  - rj45
+  usb:
+  - usb
+  n3:
+  - n3
+  lora_node:
+  - lora_gw
+  lora_gw:
+  - lora_node
+  tsn:
+  - tsn
+wireless_port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_ue_ll
+- nr_ue_ull
+- nr_cell
+- nr_cell_n2
+- nr_cell_n3
+- lora_node
+- lora_gw
+mobility_forbidden_port_types:
+- wifi_sta
+- wifi_ap
+templates:
+  camera_dual:
+    role: end
+    kind: camera
+    ports:
+    - name: wifi-0
+      type: wifi_sta
+      capacity: 600
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+  drone_5g:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+  phone:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-sta-0
+      type: wifi_sta
+      capacity: 2400
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 3000
+  gnb_n41_50_30:
+    role: infra
+    cost: 3.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 150
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_n78_100_30:
+    role: infra
+    cost: 4.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 150
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_n78_100_60:
+    role: infra
+    cost: 4.5
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n2
+      capacity: 150
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_n257_200_120:
+    role: infra
+    cost: 7.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n3
+      capacity: 150
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  core_small:
+    role: infra
+    cost: 2.0
+    ports:
+    - name: n3-0
+      type: n3
+      capacity: 10000
+    - name: n3-1
+      type: n3
+      capacity: 10000
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+  wifi5_ap:
+    role: infra
+    cost: 1.0
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000

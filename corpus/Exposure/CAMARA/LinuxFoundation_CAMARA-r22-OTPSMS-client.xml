@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- CAMARA One Time Password SMS modeled with control loops
+    Builds on SMS but highlights OTP semantics (verification codes) and optional callbacks
+References: CAMARA sms (OTP flavors), conceptual mapping to messaging infrastructure via trusted AF
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+    <!-- exposure: client calls CAMARA OTP SMS -->
+    <ncl:network-control-loops>
+        <ncl:id>exposure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>link1</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link1</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>val-client</ncl:source-node>
+                    <ncl:source-tp>val-client-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>camara-OTPSMS</ncl:dest-node>
+                    <ncl:dest-tp>camara-OTPSMS-app-interface</ncl:dest-tp>
+                </ncl:destination>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- procedure: CAMARA -> Trusted AF -> SMSC -->
+    <ncl:network-control-loops>
+        <ncl:id>procedure</ncl:id>
+        <ncl:controller>
+            <ncl:link-id>link2</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link2</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>camara-OTPSMS</ncl:source-node>
+                    <ncl:source-tp>camara-OTPSMS-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>trusted-af</ncl:dest-node>
+                    <ncl:dest-tp>trusted-af-app-interface</ncl:dest-tp>
+                </ncl:destination>
+            </ncl:link>
+        </ncl:controller>
+        <ncl:controller>
+            <ncl:link-id>link3</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link3</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>trusted-af</ncl:source-node>
+                    <ncl:source-tp>trusted-af-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>smsc</ncl:dest-node>
+                    <ncl:dest-tp>smsc-app-interface</ncl:dest-tp>
+                </ncl:destination>
+            </ncl:link>
+        </ncl:controller>
+    </ncl:network-control-loops>
+
+    <!-- effect: delivery receipts (DLR) or OTP status back to CAMARA -->
+    <ncl:network-control-loops>
+        <ncl:id>effect</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>link4</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link4</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>smsc</ncl:source-node>
+                    <ncl:source-tp>smsc-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>camara-OTPSMS</ncl:dest-node>
+                    <ncl:dest-tp>camara-OTPSMS-app-interface</ncl:dest-tp>
+                </ncl:destination>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- feedback: CAMARA returns status to client (e.g., otpId state) -->
+    <ncl:network-control-loops>
+        <ncl:id>feedback</ncl:id>
+        <ncl:feedback>
+            <ncl:link-id>link5</ncl:link-id>
+<ncl:link>
+                <ncl:link-id>link5</ncl:link-id>
+                <ncl:source>
+                    <ncl:source-node>camara-OTPSMS</ncl:source-node>
+                    <ncl:source-tp>camara-OTPSMS-app-interface</ncl:source-tp>
+                </ncl:source>
+                <ncl:destination>
+                    <ncl:dest-node>val-client</ncl:dest-node>
+                    <ncl:dest-tp>val-client-app-interface</ncl:dest-tp>
+                </ncl:destination>
+            </ncl:link>
+        </ncl:feedback>
+    </ncl:network-control-loops>
+
+    <!-- Device Layer (minimal) -->
+    <network>
+        <network-id>device-layer</network-id>
+        <network-types>
+            <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+        </network-types>
+        <node>
+            <node-id>notebook-0</node-id>
+            <nt:termination-point><nt:tp-id>notebook-0-eth-0</nt:tp-id></nt:termination-point>
+        </node>
+    </network>
+
+    <!-- Network Layer -->
+    <network>
+        <network-id>network-layer</network-id>
+        <network-types>
+            <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+        </network-types>
+        <supporting-network><network-ref>device-layer</network-ref></supporting-network>
+        <node>
+            <node-id>notebook-nw</node-id>
+            <supporting-node><network-ref>device-layer</network-ref><node-ref>notebook-0</node-ref></supporting-node>
+            <nt:termination-point><nt:tp-id>notebook-nw-interface</nt:tp-id></nt:termination-point>
+        </node>
+        <node>
+            <node-id>smsc-network</node-id>
+            <supporting-node><network-ref>device-layer</network-ref><node-ref>notebook-0</node-ref></supporting-node>
+            <nt:termination-point><nt:tp-id>smsc-network-interface</nt:tp-id></nt:termination-point>
+        </node>
+        <node>
+            <node-id>camara-OTPSMS-network</node-id>
+            <supporting-node><network-ref>device-layer</network-ref><node-ref>notebook-0</node-ref></supporting-node>
+            <nt:termination-point><nt:tp-id>camara-OTPSMS-network-interface</nt:tp-id></nt:termination-point>
+        </node>
+        <node>
+            <node-id>trusted-af-network</node-id>
+            <supporting-node><network-ref>device-layer</network-ref><node-ref>notebook-0</node-ref></supporting-node>
+            <nt:termination-point><nt:tp-id>trusted-af-network-interface</nt:tp-id></nt:termination-point>
+        </node>
+        <nt:link>
+            <nt:link-id>camara-OTPSMS-smsc-link</nt:link-id>
+            <nt:source><nt:source-node>camara-OTPSMS-network</nt:source-node><nt:source-tp>camara-OTPSMS-network-interface</nt:source-tp></nt:source>
+            <nt:destination><nt:dest-node>smsc-network</nt:dest-node><nt:dest-tp>smsc-network-interface</nt:dest-tp></nt:destination>
+        </nt:link>
+    </network>
+
+    <!-- Application Layer -->
+    <network>
+        <network-id>application-layer</network-id>
+        <network-types>
+            <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+        </network-types>
+        <supporting-network><network-ref>network-layer</network-ref></supporting-network>
+        <node><node-id>val-client</node-id><supporting-node><network-ref>network-layer</network-ref><node-ref>notebook-nw</node-ref></supporting-node><nt:termination-point><nt:tp-id>val-client-app-interface</nt:tp-id></nt:termination-point></node>
+        <node><node-id>trusted-af</node-id><supporting-node><network-ref>network-layer</network-ref><node-ref>trusted-af-network</node-ref></supporting-node><nt:termination-point><nt:tp-id>trusted-af-app-interface</nt:tp-id></nt:termination-point></node>
+        <node><node-id>camara-OTPSMS</node-id><supporting-node><network-ref>network-layer</network-ref><node-ref>camara-OTPSMS-network</node-ref></supporting-node><nt:termination-point><nt:tp-id>camara-OTPSMS-app-interface</nt:tp-id></nt:termination-point></node>
+        <node><node-id>smsc</node-id><supporting-node><network-ref>network-layer</network-ref><node-ref>smsc-network</node-ref></supporting-node><nt:termination-point><nt:tp-id>smsc-app-interface</nt:tp-id></nt:termination-point></node>
+        <nt:link><nt:link-id>val-camara-otpsms</nt:link-id><nt:source><nt:source-node>val-client</nt:source-node><nt:source-tp>val-client-app-interface</nt:source-tp></nt:source><nt:destination><nt:dest-node>camara-OTPSMS</nt:dest-node><nt:dest-tp>camara-OTPSMS-app-interface</nt:dest-tp></nt:destination></nt:link>
+        <nt:link><nt:link-id>camara-trustedaf-link</nt:link-id><nt:source><nt:source-node>camara-OTPSMS</nt:source-node><nt:source-tp>camara-OTPSMS-app-interface</nt:source-tp></nt:source><nt:destination><nt:dest-node>trusted-af</nt:dest-node><nt:dest-tp>trusted-af-app-interface</nt:dest-tp></nt:destination></nt:link>
+        <nt:link><nt:link-id>trustedaf-smsc-link-app</nt:link-id><nt:source><nt:source-node>trusted-af</nt:source-node><nt:source-tp>trusted-af-app-interface</nt:source-tp></nt:source><nt:destination><nt:dest-node>smsc</nt:dest-node><nt:dest-tp>smsc-app-interface</nt:dest-tp></nt:destination></nt:link>
+    </network>
+
+</networks>

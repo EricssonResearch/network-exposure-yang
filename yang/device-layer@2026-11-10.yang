@@ -1,0 +1,273 @@
+module device-layer {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:device-layer";
+  prefix dl;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+
+  organization
+    "HSN-Lab & Ericsson Research Hungary";
+  contact
+    "Editor:    Attila Vidacs
+     <mailto:vidacs.attila@vik.bme.hu>
+
+     Editor:     Marcell Balogh
+     <mailto:balogh.marcell@edu.bme.hu>";
+  description
+    "This module defines a model for device-layer attributes.";
+
+  revision 2026-11-10 {
+    description
+      "Added optional node leaves security-hardened, kernel-security-features, resource-isolation, device-class, tenant, redundancy-group, redundancy-role, baseband-units-max and optional termination-point leaves bandwidth-mbps-current/-min/-max and bandwidth-adjustable, as used by the asset instances of the corpus. All additions are optional (backwards compatible).";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision 2026-11-09 {
+    description
+      "Added the camera-config container used by the NETCONF
+       configuration-management use case (ComCom journal, Sec. 5.5.2):
+       a camera's streaming parameters are provisioned through
+       netopeer2/sysrepo and enforced by this schema.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks With
+       Closed-loop Control Modelling of Network Exposure";
+  }
+  revision 2024-09-10 {
+    description
+      "hardcoded components outsorced,
+       added as augmentation target";
+    reference
+      "A YANG Data Model for Device layer in
+       Robot Network Topologies";
+  }
+  revision 2024-07-24 {
+    description
+      "enums updated, aligned with attibute docs";
+    reference
+      "A YANG Data Model for Device layer in
+       Robot Network Topologies";
+  }
+  revision 2024-06-13 {
+    description
+      "Initial revision";
+    reference
+      "A YANG Data Model for Device layer in
+       Robot Network Topologies";
+  }
+
+  augment "/nw:networks/nw:network/nw:network-types" {
+    description
+      "Device-layer augmentation with a presence attribute.";
+    container device-layer-topology {
+      presence "indicates device-layer topology";
+      description
+        "The presence of the container node indicates
+         device-layer topology.";
+    }
+  }
+  augment "/nw:networks/nw:network/nw:node" {
+    when "/nw:networks/nw:network/nw:network-types/dl:device-layer-topology";
+    description
+      "Contains node (physical device) attributes.";
+    container device-layer-node-attributes {
+      description
+        "Contains node (physical device) attributes.";
+      leaf device-name {
+        type string;
+        description
+          "Name of the device.";
+      }
+      leaf device-type {
+        type string;
+        description
+          "Used to reference a type of device -- for example, an specific
+           component with custom options.";
+      }
+      leaf weight {
+        type string;
+        description
+          " ";
+      }
+      leaf device-class {
+        type string;
+        description
+          "Functional class of the device (controller, coupler, field-device, ...). Added 2026-11-10.";
+      }
+      leaf tenant {
+        type string;
+        description
+          "Tenant owning the device. Added 2026-11-10.";
+      }
+      leaf security-hardened {
+        type boolean;
+        description
+          "Device runs a hardened configuration. Added 2026-11-10.";
+      }
+      leaf kernel-security-features {
+        type boolean;
+        description
+          "Kernel-level security features (secure boot, MAC) enabled. Added 2026-11-10.";
+      }
+      leaf resource-isolation {
+        type boolean;
+        description
+          "Workloads are isolated (containers/VMs). Added 2026-11-10.";
+      }
+      leaf redundancy-group {
+        type string;
+        description
+          "Redundancy group the device belongs to. Added 2026-11-10.";
+      }
+      leaf redundancy-role {
+        type string;
+        description
+          "primary | standby. Added 2026-11-10.";
+      }
+      leaf baseband-units-max {
+        type uint32;
+        description
+          "Maximum number of baseband units (RAN platforms). Added 2026-11-10.";
+      }
+      container camera-config {
+        presence
+          "Present on camera devices whose stream is managed over NETCONF.";
+        description
+          "Streaming configuration of a camera asset. Pushed with
+           NETCONF edit-config and realized by a sysrepo subscriber.";
+        leaf camera-enabled {
+          type boolean;
+          mandatory true;
+          description
+            "Whether the camera pipeline is streaming.";
+        }
+        leaf resolution {
+          type enumeration {
+            enum r640x480;
+            enum r1280x720;
+            enum r1920x1080;
+          }
+          default "r1280x720";
+          description
+            "Stream resolution.";
+        }
+        leaf frame-rate {
+          type uint8 {
+            range "1..90";
+          }
+          units "fps";
+          default "30";
+          description
+            "Stream frame rate.";
+        }
+      }
+    }
+  }
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point" {
+    when "/nw:networks/nw:network/nw:network-types/dl:device-layer-topology";
+    description
+      "Contains device-layer termination point (physical port) attributes";
+    container device-layer-termination-point-attributes {
+      description
+        "Contains device-layer termination point (physical port) attributes";
+      leaf port-name {
+        type string;
+        description
+          "Name of physical port connector. ";
+      }
+      leaf port-type {
+        type string;
+        description
+          "Format of physical port connector. E.g., RJ45, USB-C, radio etc.";
+      }
+      leaf wired {
+        type boolean;
+        description
+          "wired or wireless.";
+      }
+      leaf bandwidth-mbps-current {
+        type decimal64 {
+          fraction-digits 3;
+        }
+        units "Mbit/s";
+        description
+          "Currently configured/negotiated port bandwidth. Added 2026-11-10.";
+      }
+      leaf bandwidth-mbps-min {
+        type decimal64 {
+          fraction-digits 3;
+        }
+        units "Mbit/s";
+        description
+          "Minimum port bandwidth. Added 2026-11-10.";
+      }
+      leaf bandwidth-mbps-max {
+        type decimal64 {
+          fraction-digits 3;
+        }
+        units "Mbit/s";
+        description
+          "Maximum port bandwidth. Added 2026-11-10.";
+      }
+      leaf bandwidth-adjustable {
+        type boolean;
+        description
+          "Whether the port bandwidth can be re-negotiated/shaped at run time. Added 2026-11-10.";
+      }
+    }
+  }
+  augment "/nw:networks/nw:network/nt:link" {
+    when "/nw:networks/nw:network/nw:network-types/dl:device-layer-topology";
+    description
+      "Contains link (physical device) attributes";
+    container device-layer-link-attributes {
+      description
+        "Contains link attributes.";
+      leaf physical-link-name {
+        type string;
+        description
+          "Name of physical link.";
+      }
+      leaf physical-link-type {
+        type string;
+        description
+          "Serves as augmentation target,
+           Types of physical link. E.g, usb, cat5e, radio etc.";
+      }
+      leaf cable-length {
+        type uint8;
+        description
+          " ";
+      }
+      leaf reconfig {
+        type enumeration {
+          enum "none" {
+            description
+              "The link is fixed once installed.";
+          }
+          enum "hw_supported" {
+            description
+              "The link can be changed, but doing so requires a
+               physical intervention such as moving a cable.";
+          }
+          enum "sw_supported" {
+            description
+              "The link can be changed at runtime without physical
+               intervention, for example a wireless association
+               moving between access points.";
+          }
+        }
+        default "none";
+        description
+          "Whether this link can be reconfigured, and by what means.
+           Links marked sw_supported are the candidates a controller
+           may re-establish while the system is running.";
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+use_case,plans_one_unit,plans_two_units,power_law_holds,min_requests,max_requests,plans_with_min_requests
+drone,2,4,True,8,8,2
+camera,2,4,True,8,8,2
+remote,4,16,True,3,5,1
+alternatives-k1,1,1,True,8,8,1
+alternatives-k2,8,64,True,6,8,1
+alternatives-k3,15,225,True,6,9,1

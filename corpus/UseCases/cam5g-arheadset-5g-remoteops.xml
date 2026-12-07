@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Unified Use Case: 5G camera -> AR headset over 5G
+     Scenario: Drone video uplink from 5G camera is watched on AR headset via WebRTC; 
+               AR headset gesture controls (OpenXR) are sent back to control the drone (MAVLink via FC).
+     Transport: Both sides traverse a common 5G transport (5G camera via LTE/5G modem; AR headset via Wi‑Fi to 5G gateway/CPE).
+     Sources: Reuses structures from `cam5g-usecase-autonomy.xml` and `arheadset-remote-expert.xml`.
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:ale="urn:hsnlab:params:xml:ns:yang:application-layer-ext">
+
+  <!-- Control loops across 5G camera + AR headset over 5G -->
+  <ncl:network-control-loops>
+    <ncl:id>cam5g-arh-5g-remoteops-1</ncl:id>
+
+    <!-- Feedback: 5G camera camera frames to onboard video streamer (uplink to 5G) -->
+    <ncl:feedback>
+      <ncl:link-id>fb-video-cam5g-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>fb-video-cam5g-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>cam5g-1</ncl:source-node>
+          <ncl:source-tp>camera-csi</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>video-stream-app</ncl:dest-node>
+          <ncl:dest-tp>video-tp</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+
+    <!-- Feedback: Downlink video to AR headset WebRTC client (view on AR glasses) -->
+    <ncl:feedback>
+      <ncl:link-id>fb-video-arh-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>fb-video-arh-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>video-stream-app</ncl:source-node>
+          <ncl:source-tp>video-tp</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>webrtc-client</ncl:dest-node>
+          <ncl:dest-tp>webrtc-video-down</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+
+    <!-- Controller: AR headset gestures/control intents -> 5G camera flight controller (via network) -->
+    <ncl:controller>
+      <ncl:link-id>ctrl-arh-to-fc-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>ctrl-arh-to-fc-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>openxr-runtime</ncl:source-node>
+          <ncl:source-tp>openxr-local</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>fc-app</ncl:dest-node>
+          <ncl:dest-tp>fc-tp</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+
+    <!-- Controller: Optional bridge AR headset OpenXR -> WebRTC data channel (control commands) -->
+    <ncl:controller>
+      <ncl:link-id>ctrl-arh-webrtc-data-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>ctrl-arh-webrtc-data-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>openxr-runtime</ncl:source-node>
+          <ncl:source-tp>openxr-local</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>webrtc-client</ncl:dest-node>
+          <ncl:dest-tp>webrtc-data</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer: 5G camera and AR headset taps used in the scenario -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology/>
+    </network-types>
+
+    <!-- 5G camera device -->
+    <node>
+      <node-id>cam5g-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>camera-csi</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>tel1</nt:tp-id>
+      </nt:termination-point>
+      <!-- 5G UE radio TP to align with combined-cc naming -->
+      <nt:termination-point>
+        <nt:tp-id>ue-5g-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes>
+          <dl:port-name>5G UE Radio</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- AR headset device -->
+    <node>
+      <node-id>arheadset-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>rgb-camera</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>eye-cameras</nt:tp-id>
+      </nt:termination-point>
+      <!-- Optional: AR headset 5G UE radio to align with combined-cc naming -->
+      <nt:termination-point>
+        <nt:tp-id>arh-ue-5g-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes>
+          <dl:port-name>5G UE Radio (AR headset)</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- Generic Core Host Cluster (device-layer anchor for 5GC CNFs) -->
+    <node>
+      <node-id>core-host-cluster</node-id>
+      <dl:device-layer-node-attributes>
+        <dl:device-name>Core Host Cluster</dl:device-name>
+        <dl:device-type>cnf-hosts</dl:device-type>
+        <dl:security-hardened>true</dl:security-hardened>
+        <dl:kernel-security-features>true</dl:kernel-security-features>
+        <dl:resource-isolation>true</dl:resource-isolation>
+      </dl:device-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>host-nic-a</nt:tp-id>
+        <dl:device-layer-termination-point-attributes>
+          <dl:port-name>Host NIC A</dl:port-name>
+          <dl:port-type>ethernet</dl:port-type>
+          <dl:wired>true</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+      <!-- Removed second NIC (host-nic-b) to avoid redundancy -->
+    </node>
+
+    <!-- 5G Baseband Pool (RAN baseband) -->
+    <node>
+      <node-id>baseband-pool</node-id>
+      <dl:device-layer-node-attributes>
+        <dl:device-name>5G Baseband Pool</dl:device-name>
+        <dl:device-type>gnb-baseband</dl:device-type>
+        <dl:baseband-units-max>20</dl:baseband-units-max>
+      </dl:device-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>bb-n3</nt:tp-id>
+        <dl:device-layer-termination-point-attributes>
+          <dl:port-name>N3 phys</dl:port-name>
+          <dl:port-type>ethernet</dl:port-type>
+          <dl:wired>true</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- gNB device-side radio for physical Uu link representation -->
+    <node>
+      <node-id>gnb-device</node-id>
+      <dl:device-layer-node-attributes>
+        <dl:device-name>gNB Radio Unit</dl:device-name>
+        <dl:device-type>gnb-radio</dl:device-type>
+      </dl:device-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>gnb-radio</nt:tp-id>
+        <dl:device-layer-termination-point-attributes>
+          <dl:port-name>NR Air Interface</dl:port-name>
+          <dl:port-type>radio</dl:port-type>
+          <dl:wired>false</dl:wired>
+        </dl:device-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- Physical 5G Uu (radio) links between UEs and gNB at device layer -->
+    <nt:link>
+      <nt:link-id>uu-link-1</nt:link-id>
+      <nt:source>
+        <nt:source-node>cam5g-1</nt:source-node>
+        <nt:source-tp>ue-5g-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>gnb-device</nt:dest-node>
+        <nt:dest-tp>gnb-radio</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <nt:link>
+      <nt:link-id>uu-link-2</nt:link-id>
+      <nt:source>
+        <nt:source-node>arheadset-1</nt:source-node>
+        <nt:source-tp>arh-ue-5g-radio</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>gnb-device</nt:dest-node>
+        <nt:dest-tp>gnb-radio</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <!-- Device-layer physical backhaul links between CNF host and baseband pool -->
+    <nt:link>
+      <nt:link-id>backhaul-n3</nt:link-id>
+      <nt:source>
+        <nt:source-node>core-host-cluster</nt:source-node>
+        <nt:source-tp>host-nic-a</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>baseband-pool</nt:dest-node>
+        <nt:dest-tp>bb-n3</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Network Layer: per-device interfaces + a shared 5G transport anchor -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <!-- 5G camera LTE/5G interface -->
+    <node>
+      <node-id>cam5g-lte-if</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>cam5g-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>lte-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- AR headset Wi‑Fi interface (to 5G CPE/Gateway) -->
+    <node>
+      <node-id>arh-wifi-if</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>arheadset-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>wifi-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- Shared 5G transport anchor (abstract) -->
+    <node>
+      <node-id>fiveg-transport</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>core-host-cluster</node-ref>
+      </supporting-node>
+      <nl:network-layer-node-attributes>
+        <nl:node-name>5G Transport</nl:node-name>
+        <nl:node-type>core</nl:node-type>
+      </nl:network-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>upf</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- gNB at network layer (anchors N2/N3); supports device-layer baseband/gnb-device -->
+    <node>
+      <node-id>gnb-nl</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>baseband-pool</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>gnb-device</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>n3</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <!-- N3 user-plane link between gNB and UPF -->
+    <nt:link>
+      <nt:link-id>n3-link-gnb-upf</nt:link-id>
+      <nt:source>
+        <nt:source-node>gnb-nl</nt:source-node>
+        <nt:source-tp>n3</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>fiveg-transport</nt:dest-node>
+        <nt:dest-tp>upf</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Application Layer: 5G camera apps + AR headset apps sharing the 5G transport -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <!-- 5G camera video streamer (uplink) -->
+    <node>
+      <node-id>video-stream-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>cam5g-lte-if</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>fiveg-transport</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>Video Streaming</al:app-name>
+        <al:app-protocol>video</al:app-protocol>
+        <ale:app-role>video-streamer</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>video-tp</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>video</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>video</ale:modality>
+          <ale:stream-direction>uplink</ale:stream-direction>
+          <ale:codec>h264</ale:codec>
+          <ale:resolution>1920x1080@30</ale:resolution>
+          <ale:bitrate>6Mbps</ale:bitrate>
+          <ale:bandwidth-min>5Mbps</ale:bandwidth-min>
+          <ale:bandwidth-max>10Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- 5G camera flight controller endpoint (receives control via onboard bridge to serial MAVLink) -->
+    <node>
+      <node-id>fc-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>cam5g-lte-if</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>fiveg-transport</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>Flight Controller</al:app-name>
+        <al:app-protocol>mavlink</al:app-protocol>
+  <ale:app-role>flight-controller</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>fc-tp</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>mavlink</al:protocol>
+          <al:transport>serial</al:transport>
+          <ale:loop-type>closed</ale:loop-type>
+          <ale:sampling-hz>unspecified</ale:sampling-hz>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- AR headset WebRTC client (downlink video + data channel for control) -->
+    <node>
+      <node-id>webrtc-client</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>arh-wifi-if</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>fiveg-transport</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>WebRTC Client</al:app-name>
+        <al:app-protocol>webrtc</al:app-protocol>
+  <ale:app-role>webrtc-client</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>webrtc-video-down</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>video</ale:modality>
+          <ale:stream-direction>downlink</ale:stream-direction>
+          <ale:codec>h264</ale:codec>
+          <ale:resolution>1920x1080@30</ale:resolution>
+          <ale:bitrate>6Mbps</ale:bitrate>
+          <ale:bandwidth-min>5Mbps</ale:bandwidth-min>
+          <ale:bandwidth-max>10Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>webrtc-data</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>data</ale:modality>
+          <ale:stream-direction>uplink</ale:stream-direction>
+          <ale:topic>control-commands</ale:topic>
+          <ale:bandwidth-min>100Kbps</ale:bandwidth-min>
+          <ale:bandwidth-max>1Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>100</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>20</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- AR headset OpenXR runtime (local gestures/control intents) -->
+    <node>
+      <node-id>openxr-runtime</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>arh-wifi-if</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>OpenXR Runtime</al:app-name>
+        <al:app-protocol>openxr</al:app-protocol>
+  <ale:app-role>xr-runtime</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>openxr-local</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>openxr</al:protocol>
+          <al:transport>local</al:transport>
+          <ale:loop-type>closed</ale:loop-type>
+          <ale:sampling-hz>60</ale:sampling-hz>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+  </network>
+<!-- Removed duplicated trailing application layer and leftover partial link fragments -->
+</networks>

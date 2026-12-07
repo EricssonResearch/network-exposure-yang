@@ -1,0 +1,99 @@
+module ros {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:ros";
+  prefix ros;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import application-layer {
+    prefix al;
+  }
+
+  organization
+    "HSN-Lab & Ericsson Research Hungary";
+  contact
+    "Editor:    Attila Vidacs
+     <mailto:vidacs.attila@vik.bme.hu>
+
+     Editor:    Marcell Balogh
+     <mailto:balogh.marcell@edu.bme.hu>";
+  description
+    "This module defines a model for ROS attributes.";
+
+  revision 2025-02-06 {
+    description
+      "Initial revision";
+    reference
+      "A YANG Data Model augmentation for ROS attributes";
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/al:application-layer-termination-point-attributes" {
+    when "/nw:networks/nw:network/nw:network-types/al:application-layer-topology and
+     (al:reference-interface-type = 'ros-topic-subscriber' or
+      al:reference-interface-type = 'ros-topic-publisher')";
+    description
+      "Augmentation parameters apply only for networks with
+       application-layer topology and ROS interfaces";
+    leaf topic {
+      type string;
+    }
+    leaf message-type {
+      type string;
+    }
+    leaf hz {
+      type uint16;
+      units "Hz";
+      description
+        "The frequency at which messages are published or subscribed to a topic, measured in hertz (Hz)";
+    }
+    leaf qos_profile {
+      type string;
+      description
+        "Quality of Service profile for the ROS interface";
+    }
+    leaf qos_history {
+      type string;
+      description
+        "Quality of Service history for the ROS interface";
+    }
+    leaf queue_size {
+      type uint16;
+      description
+        "The size of the message queue for the ROS interface";
+    }
+    leaf qos_reliability {
+      type string;
+      description
+        "Quality of Service reliability for the ROS interface";
+    }
+    leaf qos_durability {
+      type string;
+      description
+        "Quality of Service durability for the ROS interface";
+    }
+    leaf qos_deadline {
+      type string;
+      description
+        "Quality of Service deadline for the ROS interface";
+    }
+    leaf qos_lifespan {
+      type string;
+      description
+        "Quality of Service lifespan for the ROS interface";
+    }
+    leaf qos_liveliness {
+      type string;
+      description
+        "Quality of Service liveliness for the ROS interface";
+    }
+    leaf qos_lease_duration {
+      type string;
+      description
+        "Quality of Service lease duration for the ROS interface";
+    }
+  }
+}

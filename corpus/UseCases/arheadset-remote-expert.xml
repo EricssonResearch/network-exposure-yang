@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- AR headset Use Case: Remote expert assistance over WebRTC + local OpenXR rendering
+     Layers: device-layer (AR headset sensors), network-layer (Wi‑Fi / optional Ethernet), application-layer (WebRTC client, OpenXR runtime, Remote Expert service)
+     Control loops:
+       - Feedback: RGB camera -> WebRTC (uplink video)
+       - Feedback: Eye tracking (60 Hz) -> OpenXR runtime (local feedback for foveated/interaction)
+       - Controller: Remote Expert service -> OpenXR runtime (annotations/commands rendered to user)
+     Evidence: AR headset Detailed Spec Sheet (local PDF) — WebRTC (voice/RGB/data), OpenXR-compatible remote rendering, eye tracking 60 Hz
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:ale="urn:hsnlab:params:xml:ns:yang:application-layer-ext">
+
+  <!-- Control loops across AR headset sensors, WebRTC, and OpenXR -->
+  <ncl:network-control-loops>
+    <ncl:id>arh-remote-expert-1</ncl:id>
+
+    <!-- RGB camera frames to WebRTC client (uplink video) -->
+    <ncl:feedback>
+      <ncl:link-id>fb-video-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>fb-video-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>arheadset-1</ncl:source-node>
+          <ncl:source-tp>rgb-camera</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>webrtc-client</ncl:dest-node>
+          <ncl:dest-tp>webrtc-video-up</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+
+    <!-- Eye tracking (60 Hz) to OpenXR runtime for local interaction/foveation -->
+    <ncl:feedback>
+      <ncl:link-id>fb-eye-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>fb-eye-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>arheadset-1</ncl:source-node>
+          <ncl:source-tp>eye-cameras</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>openxr-runtime</ncl:dest-node>
+          <ncl:dest-tp>openxr-local</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+
+    <!-- Remote expert guidance downlink (human-in-the-loop controller) -->
+    <ncl:controller>
+      <ncl:link-id>ctrl-annot-1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>ctrl-annot-1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>remote-expert-service</ncl:source-node>
+          <ncl:source-tp>rex-annot-out</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>openxr-runtime</ncl:dest-node>
+          <ncl:dest-tp>openxr-local</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer: minimal taps used in the loop -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology/>
+    </network-types>
+
+    <node>
+      <node-id>arheadset-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>rgb-camera</nt:tp-id>
+      </nt:termination-point>
+      <nt:termination-point>
+        <nt:tp-id>eye-cameras</nt:tp-id>
+      </nt:termination-point>
+    </node>
+  </network>
+
+  <!-- Network Layer: logical interfaces supporting app connectivity -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>wifi-if</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>arheadset-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>wifi-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>eth-if</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>arheadset-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>eth-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+  </network>
+
+  <!-- Application Layer: WebRTC client on device, OpenXR runtime, Remote expert service (remote) -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <!-- WebRTC client (device-side) -->
+    <node>
+      <node-id>webrtc-client</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>wifi-if</node-ref>
+      </supporting-node>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>eth-if</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>WebRTC Client</al:app-name>
+        <al:app-protocol>webrtc</al:app-protocol>
+        <ale:app-role>webrtc-client</ale:app-role>
+      </al:application-layer-node-attributes>
+      <!-- Uplink video -->
+      <nt:termination-point>
+        <nt:tp-id>webrtc-video-up</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>video</ale:modality>
+          <ale:stream-direction>uplink</ale:stream-direction>
+          <ale:codec>h264</ale:codec>
+          <ale:resolution>1920x1080@30</ale:resolution>
+          <ale:bitrate>6Mbps</ale:bitrate>
+          <ale:bandwidth-min>5Mbps</ale:bandwidth-min>
+          <ale:bandwidth-max>10Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+      <!-- Downlink video (for remote annotations/overlay feed) -->
+      <nt:termination-point>
+        <nt:tp-id>webrtc-video-down</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>video</ale:modality>
+          <ale:stream-direction>downlink</ale:stream-direction>
+          <ale:codec>h264</ale:codec>
+          <ale:resolution>1920x1080@30</ale:resolution>
+          <ale:bitrate>6Mbps</ale:bitrate>
+          <ale:bandwidth-min>5Mbps</ale:bandwidth-min>
+          <ale:bandwidth-max>10Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+      <!-- Uplink audio (voice) -->
+      <nt:termination-point>
+        <nt:tp-id>webrtc-audio-up</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>audio</ale:modality>
+          <ale:stream-direction>uplink</ale:stream-direction>
+          <ale:codec>opus</ale:codec>
+          <ale:bandwidth-min>64Kbps</ale:bandwidth-min>
+          <ale:bandwidth-max>256Kbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+      <!-- Downlink audio (voice) -->
+      <nt:termination-point>
+        <nt:tp-id>webrtc-audio-down</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>audio</ale:modality>
+          <ale:stream-direction>downlink</ale:stream-direction>
+          <ale:codec>opus</ale:codec>
+          <ale:bandwidth-min>64Kbps</ale:bandwidth-min>
+          <ale:bandwidth-max>256Kbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>150</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>30</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+      <!-- Data channel for annotations/telemetry -->
+      <nt:termination-point>
+        <nt:tp-id>webrtc-data</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>data</ale:modality>
+          <ale:stream-direction>mixed</ale:stream-direction>
+          <ale:topic>annotations</ale:topic>
+          <ale:bandwidth-min>100Kbps</ale:bandwidth-min>
+          <ale:bandwidth-max>1Mbps</ale:bandwidth-max>
+          <ale:latency-budget-ms>100</ale:latency-budget-ms>
+          <ale:jitter-budget-ms>20</ale:jitter-budget-ms>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- OpenXR runtime (local on device) -->
+    <node>
+      <node-id>openxr-runtime</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>wifi-if</node-ref>
+      </supporting-node>
+      <al:application-layer-node-attributes>
+        <al:app-name>OpenXR Runtime</al:app-name>
+        <al:app-protocol>openxr</al:app-protocol>
+        <ale:app-role>xr-runtime</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>openxr-local</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>openxr</al:protocol>
+          <al:transport>local</al:transport>
+          <ale:loop-type>closed</ale:loop-type>
+          <ale:sampling-hz>60</ale:sampling-hz>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+
+    <!-- Remote Expert service (remote endpoint) -->
+    <node>
+      <node-id>remote-expert-service</node-id>
+      <al:application-layer-node-attributes>
+        <al:app-name>Remote Expert</al:app-name>
+        <al:app-protocol>webrtc</al:app-protocol>
+        <ale:app-role>remote-expert-service</ale:app-role>
+      </al:application-layer-node-attributes>
+      <nt:termination-point>
+        <nt:tp-id>rex-annot-out</nt:tp-id>
+        <al:application-layer-termination-point-attributes>
+          <al:protocol>webrtc</al:protocol>
+          <al:transport>network</al:transport>
+          <ale:modality>data</ale:modality>
+          <ale:stream-direction>downlink</ale:stream-direction>
+          <ale:topic>annotations</ale:topic>
+          <ale:loop-type>open</ale:loop-type>
+        </al:application-layer-termination-point-attributes>
+      </nt:termination-point>
+    </node>
+  </network>
+</networks>

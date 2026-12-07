@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id><ncl:controller><ncl:link-id>c-app-lms</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c-app-lms</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>lms-app</ncl:source-node>
+          <ncl:source-tp>lms-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>api-gateway</ncl:dest-node>
+          <ncl:dest-tp>api-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:controller><ncl:link-id>c-app-compute</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c-app-compute</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>compute-portal-app</ncl:source-node>
+          <ncl:source-tp>compute-portal-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>api-gateway</ncl:dest-node>
+          <ncl:dest-tp>api-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:controller><ncl:link-id>c-app-storage</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c-app-storage</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>storage-app</ncl:source-node>
+          <ncl:source-tp>storage-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>api-gateway</ncl:dest-node>
+          <ncl:dest-tp>api-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:feedback><ncl:link-id>f-apigw-lms</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f-apigw-lms</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>api-gateway</ncl:source-node>
+          <ncl:source-tp>api-gw-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>lms-app</ncl:dest-node>
+          <ncl:dest-tp>lms-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback></ncl:network-control-loops><network><network-id>device-layer</network-id><network-types><dl:device-layer-topology/></network-types><node>
+      <node-id>edge-box-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>edge-box-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    
+    </network><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology/></network-types><supporting-network><network-ref>device-layer</network-ref></supporting-network><node>
+      <node-id>api-gateway</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>edge-box-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>api-gw-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>application-layer</network-id><network-types><al:application-layer-topology/></network-types><supporting-network><network-ref>network-layer</network-ref></supporting-network><node>
+      <node-id>lms-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>api-gateway</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>lms-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>compute-portal-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>api-gateway</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>compute-portal-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>storage-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>api-gateway</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>storage-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network></networks>

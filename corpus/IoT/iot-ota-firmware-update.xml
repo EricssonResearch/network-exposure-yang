@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- IoT OTA Firmware Update orchestration (canonical example)
+     Layers: device-layer (device), network-layer (OTA orchestrator, DM server), application-layer (ops portal)
+     Control loop: ops portal → DM server → OTA orchestrator → device; feedback: update status back to ops portal.
+--><networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop">
+
+  <ncl:network-control-loops>
+    <ncl:id>cl-1</ncl:id>
+    <!-- Control: Ops schedules update via DM server -->
+    <ncl:controller>
+      <ncl:link-id>c1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>ops-portal</ncl:source-node>
+          <ncl:source-tp>ops-portal-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>device-mgmt-server</ncl:dest-node>
+          <ncl:dest-tp>dm-server-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <!-- Procedure: DM server triggers OTA orchestrator -->
+    <ncl:controller>
+      <ncl:link-id>c2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>device-mgmt-server</ncl:source-node>
+          <ncl:source-tp>dm-server-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>ota-orchestrator</ncl:dest-node>
+          <ncl:dest-tp>ota-orchestrator-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <!-- Procedure: Orchestrator delivers update to device -->
+    <ncl:controller>
+      <ncl:link-id>c3</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c3</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>ota-orchestrator</ncl:source-node>
+          <ncl:source-tp>ota-orchestrator-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>field-device-1</ncl:dest-node>
+          <ncl:dest-tp>field-device-1-radio</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller>
+    <!-- Feedback: Device reports status back to ops portal via DM server -->
+    <ncl:feedback>
+      <ncl:link-id>f1</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f1</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>field-device-1</ncl:source-node>
+          <ncl:source-tp>field-device-1-radio</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>device-mgmt-server</ncl:dest-node>
+          <ncl:dest-tp>dm-server-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+    <ncl:feedback>
+      <ncl:link-id>f2</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f2</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>device-mgmt-server</ncl:source-node>
+          <ncl:source-tp>dm-server-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>ops-portal</ncl:dest-node>
+          <ncl:dest-tp>ops-portal-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback>
+  </ncl:network-control-loops>
+
+  <!-- Device Layer -->
+  <network>
+    <network-id>device-layer</network-id>
+    <network-types>
+      <dl:device-layer-topology xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer"/>
+    </network-types>
+    <node>
+      <node-id>field-device-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>field-device-1-radio</nt:tp-id>
+      </nt:termination-point>
+    </node>
+  </network>
+
+  <!-- Network Layer -->
+  <network>
+    <network-id>network-layer</network-id>
+    <network-types>
+      <nl:network-layer-topology xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>device-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>device-mgmt-server</node-id>
+      <nt:termination-point>
+        <nt:tp-id>dm-server-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>ota-orchestrator</node-id>
+      <nt:termination-point>
+        <nt:tp-id>ota-orchestrator-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <nt:link>
+      <nt:link-id>dm-to-ota</nt:link-id>
+      <nt:source>
+        <nt:source-node>device-mgmt-server</nt:source-node>
+        <nt:source-tp>dm-server-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>ota-orchestrator</nt:dest-node>
+        <nt:dest-tp>ota-orchestrator-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+
+    <nt:link>
+      <nt:link-id>ota-to-device</nt:link-id>
+      <nt:source>
+        <nt:source-node>ota-orchestrator</nt:source-node>
+        <nt:source-tp>ota-orchestrator-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>field-device-1</nt:dest-node>
+        <nt:dest-tp>field-device-1-radio</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+
+  <!-- Application Layer -->
+  <network>
+    <network-id>application-layer</network-id>
+    <network-types>
+      <al:application-layer-topology xmlns:al="urn:ietf:params:xml:ns:yang:application-layer"/>
+    </network-types>
+    <supporting-network>
+      <network-ref>network-layer</network-ref>
+    </supporting-network>
+
+    <node>
+      <node-id>ops-portal</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>device-mgmt-server</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>ops-portal-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <nt:link>
+      <nt:link-id>ops-to-dm</nt:link-id>
+      <nt:source>
+        <nt:source-node>ops-portal</nt:source-node>
+        <nt:source-tp>ops-portal-interface</nt:source-tp>
+      </nt:source>
+      <nt:destination>
+        <nt:dest-node>device-mgmt-server</nt:dest-node>
+        <nt:dest-tp>dm-server-interface</nt:dest-tp>
+      </nt:destination>
+    </nt:link>
+  </network>
+</networks>

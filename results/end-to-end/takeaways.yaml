@@ -1,0 +1,25 @@
+# Takeaway sentences of artifacts/e2e/RESULTS.md, written from the generated table (make_e2e_results.py replaces the keys).
+TAKEAWAY_TABLE_1: >
+  Takeaway: the chain runs end to end for every recommendation — all completed models pass the realisation check — and no
+  recommendation fails in silence. Where the chosen asset carries the intent the loop has nothing to do: all choices of the Lookup
+  rule, all of the Exact solver with calibrated capacities (once after a re-allocation in one of three device drops) and those of
+  the RL agent except two. Where it does not, the loop either re-allocates until every stream is within the dead band (140 Mbit/s
+  of video on n78 with 60 kHz: 93 % of the required rate after 12 periods; for the running example, an out-of-range query for the
+  agent, in 8 of 10 drops) or it raises an alarm: the Wi-Fi access point, the cheapest compatible asset and the choice of the Rule
+  table and of the solver with catalogue capacities for five of seven intents, carries the 10 Mbit/s intent and delivers less than
+  1 % of the four larger ones without a procedure to act with, and n41 with 100 Mbit/s of mobile video ends at 67 % with the
+  capacity alarm.
+TAKEAWAY_FIG_1: >
+  Takeaway: the 200 MHz cell carries the running example from the first period; on the n78 cell with 60 kHz the loop restores the
+  two guaranteed streams within three periods and then raises the camera streams until every stream is at 92–93 % of its required
+  rate (130 instead of 124 of 140 Mbit/s); over the Wi-Fi access point nothing arrives and the loop can only raise its alarm.
+TAKEAWAY_TABLE_2: >
+  Takeaway: with the outer loop every method ends with every intent met, and the methods differ in how many deployments that
+  takes and in what is deployed at the end. The Lookup rule and the Exact solver with calibrated capacities need one deployment
+  for every intent; the RL agent one, except for the running example in two of ten device drops (1.03 on average); the Rule table
+  and the solver with catalogue capacities, which start from the cheapest asset, need 2.7 deployments and 26 loop periods on
+  average and up to five deployments. These two end on the cheapest assets (mean cost 5.6), because the loop repairs an asset that
+  does not carry the intent in full to within the dead band — 93 % of the required rate on n78 with 60 kHz for the two 140 Mbit/s
+  intents; the calibrated solver ends at 6.4, the agent at 7.1 and the Lookup rule, which takes the most expensive asset when no
+  training class covers the intent, at 7.3.
+

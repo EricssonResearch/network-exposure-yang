@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id></ncl:network-control-loops><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology /></network-types><node>
+      <node-id>pcf</node-id>
+      <nt:termination-point>
+        <nt:tp-id>pcf-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network></networks>

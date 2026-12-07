@@ -1,0 +1,375 @@
+# Catalogue of real protocols and of gateway / relay / tunnel-endpoint product classes for the heterogeneity pilot.
+#
+# layer: 1 link/radio (PHY+MAC), 2 network, 3 transport, 4 messaging/session, 5 application, T tunnel/encapsulation.
+# over:  protocols this protocol can run DIRECTLY over (always in a lower layer; a tunnel protocol may run over 2 or 3).
+# carries (tunnel protocols only): protocols that can be the payload of the tunnel (they "run over" the tunnel protocol).
+# only_with: the stack below the protocol must contain one of the listed protocols (pairwise "over" cannot express it).
+# exclude: true  -> not used in any run (reason given). All other entries are protocols / product classes the author of
+#                  this file is confident exist; "std" names the defining document. "abstraction" marks a modelling shortcut.
+# The relation "over" means "can technically be stacked according to the defining documents"; it does not claim that a
+# combination is common in deployments (e.g. Modbus TCP over IPv6).
+#
+# Numbers of the asset classes (cost in units of one unmanaged Ethernet switch = 2, capacity in kbit/s, delay in ms per
+# traversal) are order-of-magnitude assumptions of this pilot, not vendor data.  Which link types and IP versions a class
+# offers on each side is the typical configuration of the product class, not a statement about every product.
+
+protocols:
+  # ---------------- layer 1: link / radio ----------------
+  Ethernet:      {layer: 1, std: "IEEE 802.3 (incl. 802.1 bridging/TSN)"}
+  WiFi:          {layer: 1, std: "IEEE 802.11"}
+  NR5G:          {layer: 1, std: "3GPP 5G NR (TS 38 series)"}
+  LTE:           {layer: 1, std: "3GPP LTE (TS 36 series)"}
+  LTEM:          {layer: 1, std: "3GPP LTE-M (Cat-M1)"}
+  NBIoT:         {layer: 1, std: "3GPP NB-IoT"}
+  IEEE802154:    {layer: 1, std: "IEEE 802.15.4"}
+  BLE:           {layer: 1, std: "Bluetooth Low Energy (Bluetooth Core Spec)"}
+  LoRaWAN:       {layer: 1, std: "LoRa PHY + LoRaWAN MAC (LoRa Alliance TS001)"}
+  ZWave:         {layer: 1, std: "ITU-T G.9959"}
+  EnOcean:       {layer: 1, std: "ISO/IEC 14543-3-10"}
+  RS485:         {layer: 1, std: "TIA-485 serial line"}
+  RS232:         {layer: 1, std: "TIA-232 serial line"}
+  CAN:           {layer: 1, std: "ISO 11898"}
+  IOLink:        {layer: 1, std: "IEC 61131-9 SDCI physical and data link layer"}
+  ASi:           {layer: 1, std: "AS-Interface, IEC 62026-2"}
+  HART_FSK:      {layer: 1, std: "HART FSK physical/data link on 4-20 mA, IEC 61158 type 20"}
+  WirelessHART:  {layer: 1, std: "IEC 62591 (TDMA MAC on IEEE 802.15.4 radios)"}
+  ISA100:        {layer: 1, std: "ISA100.11a / IEC 62734", abstraction: "the ISA100.11a stack is modelled as link + application only"}
+  PROFIBUS_FDL:  {layer: 1, std: "PROFIBUS FDL on RS-485, IEC 61158 type 3"}
+  KNX_TP:        {layer: 1, std: "KNX twisted pair TP1, ISO/IEC 14543-3"}
+  DALI:          {layer: 1, std: "IEC 62386 (physical / data link)"}
+  MBus:          {layer: 1, std: "EN 13757-2 wired M-Bus"}
+  wMBus:         {layer: 1, std: "EN 13757-4 wireless M-Bus"}
+  LonTP:         {layer: 1, std: "ISO/IEC 14908-2 (TP/FT-10 channel)"}
+  MSTP:          {layer: 1, std: "BACnet MS/TP data link, ASHRAE 135 clause 9"}
+  ControlNet:    {layer: 1, std: "ControlNet, IEC 61158 type 2"}
+  Sigfox:        {layer: 1, std: "Sigfox LPWAN", exclude: true, reason: "operator network; no addable gateway class modelled"}
+
+  # ---------------- layer 2: network ----------------
+  IPv4:          {layer: 2, over: [Ethernet, WiFi, NR5G, LTE, LTEM, NBIoT], std: "RFC 791"}
+  IPv6:          {layer: 2, over: [Ethernet, WiFi, NR5G, LTE, LTEM, NBIoT], std: "RFC 8200"}
+  6LoWPAN:       {layer: 2, over: [IEEE802154], std: "RFC 4944 / RFC 6282 (IPv6 over IEEE 802.15.4)"}
+  Thread:        {layer: 2, over: [IEEE802154], std: "Thread (6LoWPAN-based IPv6 mesh), Thread Group"}
+  ZigbeeNWK:     {layer: 2, over: [IEEE802154], std: "Zigbee network layer, CSA Zigbee specification"}
+  DeviceNet:     {layer: 2, over: [CAN], std: "DeviceNet (CIP on CAN), IEC 62026-3", abstraction: "DeviceNet data link/transport treated as one network-layer entry"}
+  LonTalk:       {layer: 2, over: [LonTP], std: "ISO/IEC 14908-1"}
+  SCHC:          {layer: 2, over: [LoRaWAN], std: "RFC 8724 / RFC 9011", exclude: true, reason: "unsure that gateways are available as a product class"}
+
+  # ---------------- layer 3: transport ----------------
+  TCP:           {layer: 3, over: [IPv4, IPv6], std: "RFC 9293"}
+  UDP:           {layer: 3, over: [IPv4, IPv6, 6LoWPAN, Thread], std: "RFC 768"}
+  QUIC:          {layer: 3, over: [IPv4, IPv6], std: "RFC 9000", abstraction: "UDP below QUIC not modelled"}
+  SCTP:          {layer: 3, over: [IPv4, IPv6], std: "RFC 9260"}
+  ZigbeeAPS:     {layer: 3, over: [ZigbeeNWK], std: "Zigbee application support sub-layer"}
+
+  # ---------------- layer 4: messaging / session ----------------
+  MQTT:          {layer: 4, over: [TCP], std: "OASIS MQTT 3.1.1 / 5.0"}
+  CoAP:          {layer: 4, over: [UDP, TCP], std: "RFC 7252 / RFC 8323"}
+  AMQP:          {layer: 4, over: [TCP], std: "OASIS AMQP 1.0 / ISO/IEC 19464"}
+  RTPS:          {layer: 4, over: [UDP], std: "OMG DDSI-RTPS"}
+  HTTP1:         {layer: 4, over: [TCP], std: "RFC 9112"}
+  HTTP2:         {layer: 4, over: [TCP], std: "RFC 9113"}
+  HTTP3:         {layer: 4, over: [QUIC], std: "RFC 9114"}
+  WebSocket:     {layer: 4, over: [TCP], std: "RFC 6455"}
+  UACP:          {layer: 4, over: [TCP], std: "OPC UA Connection Protocol (opc.tcp), IEC 62541-6"}
+  UADP:          {layer: 4, over: [UDP, Ethernet], std: "OPC UA PubSub datagram mapping, IEC 62541-14"}
+  ENIP:          {layer: 4, over: [TCP, UDP], std: "EtherNet/IP encapsulation, IEC 61158 type 2 / ODVA"}
+  ISOonTCP:      {layer: 4, over: [TCP], std: "RFC 1006 (TPKT + ISO 8073 COTP)"}
+  KNXnetIP:      {layer: 4, over: [UDP], std: "KNXnet/IP, ISO/IEC 14543-3 / EN 13321-2"}
+  BVLL:          {layer: 4, over: [UDP], std: "BACnet/IP virtual link layer, ASHRAE 135 annex J"}
+  HARTIP:        {layer: 4, over: [TCP, UDP], std: "HART-IP (FieldComm Group)"}
+  ZIP:           {layer: 4, over: [UDP], std: "Z-Wave over IP (Z/IP)"}
+  ATT:           {layer: 4, over: [BLE], std: "Bluetooth Attribute Protocol"}
+  MQTTSN:        {layer: 4, over: [UDP], std: "MQTT-SN 1.2"}
+
+  # ---------------- layer 5: application ----------------
+  PROFINET:      {layer: 5, over: [Ethernet, WiFi], std: "PROFINET IO RT, IEC 61158 type 10 (EtherType 0x8892)"}
+  EtherCAT:      {layer: 5, over: [Ethernet], std: "IEC 61158 type 12 (EtherType 0x88A4)"}
+  POWERLINK:     {layer: 5, over: [Ethernet], std: "Ethernet POWERLINK, IEC 61158 type 13 (EtherType 0x88AB)"}
+  SERCOS3:       {layer: 5, over: [Ethernet], std: "sercos III, IEC 61158 type 19 (EtherType 0x88CD)"}
+  GOOSE:         {layer: 5, over: [Ethernet], std: "IEC 61850-8-1 GOOSE (EtherType 0x88B8)"}
+  CIP:           {layer: 5, over: [ENIP, DeviceNet, ControlNet], std: "Common Industrial Protocol (ODVA); EtherNet/IP, DeviceNet, ControlNet"}
+  ModbusRTU:     {layer: 5, over: [RS485, RS232], std: "Modbus over serial line"}
+  ModbusTCP:     {layer: 5, over: [TCP], std: "Modbus messaging on TCP/IP (MBAP)"}
+  CANopen:       {layer: 5, over: [CAN], std: "CiA 301 / EN 50325-4"}
+  J1939:         {layer: 5, over: [CAN], std: "SAE J1939"}
+  IOLinkAL:      {layer: 5, over: [IOLink], std: "IEC 61131-9 application layer (process data, ISDU)"}
+  ASiAL:         {layer: 5, over: [ASi], std: "AS-Interface cyclic I/O data"}
+  HART:          {layer: 5, over: [HART_FSK, WirelessHART, HARTIP], std: "HART application layer (universal / common practice commands)"}
+  PROFIBUS_DP:   {layer: 5, over: [PROFIBUS_FDL], std: "PROFIBUS DP, IEC 61158 type 3"}
+  OPCUA_CS:      {layer: 5, over: [UACP, HTTP1, WebSocket], std: "OPC UA client/server services, IEC 62541-4/-6"}
+  OPCUA_PubSub:  {layer: 5, over: [UADP, MQTT, AMQP], std: "OPC UA PubSub, IEC 62541-14"}
+  SparkplugB:    {layer: 5, over: [MQTT], std: "Eclipse Sparkplug 3.0 / ISO/IEC 20237"}
+  LwM2M:         {layer: 5, over: [CoAP], std: "OMA Lightweight M2M"}
+  Matter:        {layer: 5, over: [UDP, TCP], only_with: [IPv6, Thread], std: "Matter (CSA)"}
+  ZCL:           {layer: 5, over: [ZigbeeAPS], std: "Zigbee Cluster Library"}
+  ZWaveCC:       {layer: 5, over: [ZWave, ZIP], std: "Z-Wave command classes"}
+  BACnet:        {layer: 5, over: [MSTP, BVLL, Ethernet], std: "BACnet, ISO 16484-5 / ASHRAE 135", abstraction: "BACnet network layer not modelled separately"}
+  KNX:           {layer: 5, over: [KNX_TP, KNXnetIP], std: "KNX application layer, ISO/IEC 14543-3"}
+  DALIcmd:       {layer: 5, over: [DALI], std: "IEC 62386 command set"}
+  MBusAL:        {layer: 5, over: [MBus, wMBus], std: "EN 13757-3 M-Bus application layer"}
+  DLMS:          {layer: 5, over: [TCP, UDP, RS485], std: "DLMS/COSEM, IEC 62056 (HDLC and TCP-UDP/IP profiles)"}
+  LoRaWAN_App:   {layer: 5, over: [LoRaWAN, MQTT, HTTP1], std: "LoRaWAN application payload (FRMPayload)", abstraction: "payload forwarded by the network server in a JSON envelope over MQTT or HTTP is treated as the same application protocol"}
+  GATT:          {layer: 5, over: [ATT, MQTT, HTTP1], std: "Bluetooth Generic Attribute Profile", abstraction: "GATT data forwarded by a BLE gateway in a JSON envelope over MQTT or HTTP is treated as the same application protocol"}
+  EEP:           {layer: 5, over: [EnOcean], std: "EnOcean Equipment Profiles"}
+  LonApp:        {layer: 5, over: [LonTalk], std: "LonWorks network variables (SNVT), ISO/IEC 14908-1"}
+  DNP3:          {layer: 5, over: [RS485, RS232, TCP, UDP], std: "IEEE 1815"}
+  IEC101:        {layer: 5, over: [RS232, RS485], std: "IEC 60870-5-101"}
+  IEC104:        {layer: 5, over: [TCP], std: "IEC 60870-5-104"}
+  MMS:           {layer: 5, over: [ISOonTCP], std: "IEC 61850-8-1 MMS (ISO 9506)"}
+  S7comm:        {layer: 5, over: [ISOonTCP], std: "Siemens S7 communication (proprietary, on RFC 1006)"}
+  MTConnect:     {layer: 5, over: [HTTP1], std: "ANSI/MTC1.4 MTConnect"}
+  OCPP:          {layer: 5, over: [WebSocket], std: "OCPP 1.6-J / 2.0.1 (Open Charge Alliance)"}
+  oneM2M:        {layer: 5, over: [HTTP1, CoAP, MQTT, WebSocket], std: "oneM2M TS-0008/-0009/-0010/-0020 bindings"}
+  SensorThings:  {layer: 5, over: [HTTP1, MQTT], std: "OGC SensorThings API"}
+  DDS:           {layer: 5, over: [RTPS], std: "OMG DDS (data-centric publish-subscribe)"}
+  gRPC:          {layer: 5, over: [HTTP2], std: "gRPC over HTTP/2"}
+  ISA100App:     {layer: 5, over: [ISA100], std: "ISA100.11a application sub-layer"}
+
+  # ---------------- tunnel / encapsulation protocols (used only when encapsulation is enabled) ----------------
+  VXLAN:         {layer: T, over: [UDP], carries: [Ethernet], std: "RFC 7348"}
+  L2TPv3:        {layer: T, over: [IPv4, IPv6], carries: [Ethernet], std: "RFC 3931 (IP protocol 115), Ethernet pseudowire RFC 4719"}
+  GRE:           {layer: T, over: [IPv4, IPv6], carries: [IPv4, IPv6], std: "RFC 2784 (IP protocol 47)"}
+  ESP:           {layer: T, over: [IPv4, IPv6], carries: [IPv4, IPv6], std: "IPsec ESP tunnel mode, RFC 4303 (IP protocol 50)"}
+  IPIP:          {layer: T, over: [IPv4, IPv6], carries: [IPv4, IPv6], std: "IP-in-IP: RFC 2003, RFC 2473, RFC 4213 (IP protocols 4 and 41)"}
+  WireGuard:     {layer: T, over: [UDP], carries: [IPv4, IPv6], std: "WireGuard (Donenfeld, NDSS 2017)"}
+  OpenVPN:       {layer: T, over: [UDP, TCP], carries: [IPv4, IPv6, Ethernet], std: "OpenVPN protocol (TUN and TAP modes)"}
+  RFC2217:       {layer: T, over: [TCP], carries: [RS485, RS232], std: "RFC 2217 Telnet COM port control (serial line over TCP)"}
+
+# Asset classes.  A rule  a <-> b  rewrites the bottom of a stack: a stack  a + w  becomes  b + w  (and vice versa) for every
+# upper part w that is valid over both.  "X|Y" lists alternatives, "$v" is a variable bound to the same value on both sides.
+assets:
+  # ---------------- protocol-agnostic relays ----------------
+  eth_switch:      {name: "Ethernet switch", kind: relay, cost: 2, cap_kbps: 1000000, delay_ms: 1,
+                    rules: [{a: [Ethernet], b: [Ethernet]}]}
+  wifi_ap:         {name: "Wi-Fi access point (bridge)", kind: relay, cost: 3, cap_kbps: 300000, delay_ms: 3,
+                    rules: [{a: [WiFi], b: [Ethernet]}]}
+  wifi_repeater:   {name: "Wi-Fi repeater / mesh node", kind: relay, cost: 3, cap_kbps: 150000, delay_ms: 5,
+                    rules: [{a: [WiFi], b: [WiFi]}]}
+  rs485_repeater:  {name: "RS-485 repeater", kind: relay, cost: 2, cap_kbps: 115, delay_ms: 1,
+                    rules: [{a: [RS485], b: [RS485]}]}
+  rs232_485_conv:  {name: "RS-232/RS-485 converter", kind: relay, cost: 1, cap_kbps: 115, delay_ms: 1,
+                    rules: [{a: [RS232], b: [RS485]}]}
+  can_bridge:      {name: "CAN repeater / bridge", kind: relay, cost: 4, cap_kbps: 1000, delay_ms: 1,
+                    rules: [{a: [CAN], b: [CAN]}]}
+  pb_repeater:     {name: "PROFIBUS repeater", kind: relay, cost: 4, cap_kbps: 12000, delay_ms: 1,
+                    rules: [{a: [PROFIBUS_FDL], b: [PROFIBUS_FDL]}]}
+  # ---------------- network-layer devices ----------------
+  ip_router:       {name: "IP router (Ethernet)", kind: router, cost: 4, cap_kbps: 1000000, delay_ms: 1,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $ip], b: [Ethernet, $ip]}]}
+  lte_router:      {name: "LTE cellular router", kind: router, cost: 8, cap_kbps: 50000, delay_ms: 30,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [LTE, $ip], b: [Ethernet|WiFi, $ip]}]}
+  nr_router:       {name: "5G cellular router", kind: router, cost: 12, cap_kbps: 300000, delay_ms: 10,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [NR5G, $ip], b: [Ethernet|WiFi, $ip]}]}
+  private_lte:     {name: "private LTE network (eNB + core)", kind: router, cost: 40, cap_kbps: 150000, delay_ms: 25,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [LTE, $ip], b: [Ethernet, $ip]}]}
+  private_5g:      {name: "private 5G network (gNB + core)", kind: router, cost: 60, cap_kbps: 1000000, delay_ms: 8,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [NR5G, $ip], b: [Ethernet, $ip]}]}
+  ltem_cell:       {name: "private cellular IoT network, LTE-M", kind: router, cost: 40, cap_kbps: 1000, delay_ms: 100,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [LTEM, $ip], b: [Ethernet, $ip]}]}
+  nbiot_cell:      {name: "private cellular IoT network, NB-IoT", kind: router, cost: 40, cap_kbps: 100, delay_ms: 1000,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [NBIoT, $ip], b: [Ethernet, $ip]}]}
+  nat64:           {name: "NAT64 / protocol translator (RFC 6146)", kind: router, cost: 6, cap_kbps: 1000000, delay_ms: 1,
+                    vars: {t: [TCP, UDP]},
+                    rules: [{a: [Ethernet, IPv4, $t], b: [Ethernet, IPv6, $t]}]}
+  lowpan_br:       {name: "6LoWPAN border router", kind: router, cost: 5, cap_kbps: 250, delay_ms: 20,
+                    rules: [{a: [IEEE802154, 6LoWPAN], b: [Ethernet|WiFi, IPv6]}]}
+  thread_br:       {name: "Thread border router", kind: router, cost: 5, cap_kbps: 250, delay_ms: 20,
+                    rules: [{a: [IEEE802154, Thread], b: [Ethernet|WiFi, IPv6]}]}
+  # ---------------- serial / fieldbus gateways ----------------
+  modbus_gw:       {name: "Modbus RTU-TCP gateway", kind: gateway, cost: 5, cap_kbps: 115, delay_ms: 10,
+                    rules: [{a: [RS485|RS232, ModbusRTU], b: [Ethernet|WiFi, IPv4, TCP, ModbusTCP]}]}
+  pn_ecat_coupler: {name: "PROFINET-EtherCAT coupler", kind: gateway, cost: 9, cap_kbps: 100000, delay_ms: 2,
+                    rules: [{a: [Ethernet, PROFINET], b: [Ethernet, EtherCAT]}]}
+  pn_pb_link:      {name: "PROFINET-PROFIBUS DP link", kind: gateway, cost: 9, cap_kbps: 12000, delay_ms: 5,
+                    rules: [{a: [Ethernet, PROFINET], b: [PROFIBUS_FDL, PROFIBUS_DP]}]}
+  pn_enip_gw:      {name: "PROFINET-EtherNet/IP gateway", kind: gateway, cost: 10, cap_kbps: 100000, delay_ms: 5,
+                    rules: [{a: [Ethernet, PROFINET], b: [Ethernet, IPv4, TCP|UDP, ENIP, CIP]}]}
+  pn_mbtcp_gw:     {name: "PROFINET-Modbus TCP gateway", kind: gateway, cost: 8, cap_kbps: 100000, delay_ms: 5,
+                    rules: [{a: [Ethernet, PROFINET], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  pn_canopen_gw:   {name: "PROFINET-CANopen gateway", kind: gateway, cost: 9, cap_kbps: 1000, delay_ms: 5,
+                    rules: [{a: [Ethernet, PROFINET], b: [CAN, CANopen]}]}
+  pn_mbrtu_gw:     {name: "PROFINET-Modbus RTU gateway", kind: gateway, cost: 8, cap_kbps: 115, delay_ms: 10,
+                    rules: [{a: [Ethernet, PROFINET], b: [RS485, ModbusRTU]}]}
+  enip_mbtcp_gw:   {name: "EtherNet/IP-Modbus TCP gateway", kind: gateway, cost: 8, cap_kbps: 100000, delay_ms: 5,
+                    rules: [{a: [Ethernet, IPv4, TCP|UDP, ENIP, CIP], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  enip_mbrtu_gw:   {name: "EtherNet/IP-Modbus RTU gateway", kind: gateway, cost: 8, cap_kbps: 115, delay_ms: 10,
+                    rules: [{a: [Ethernet, IPv4, TCP|UDP, ENIP, CIP], b: [RS485, ModbusRTU]}]}
+  enip_dnet_link:  {name: "EtherNet/IP-DeviceNet linking device (CIP router)", kind: gateway, cost: 9, cap_kbps: 500, delay_ms: 5,
+                    rules: [{a: [Ethernet, IPv4, TCP|UDP, ENIP], b: [CAN, DeviceNet]}]}
+  enip_cnet_link:  {name: "EtherNet/IP-ControlNet linking device (CIP router)", kind: gateway, cost: 11, cap_kbps: 5000, delay_ms: 5,
+                    rules: [{a: [Ethernet, IPv4, TCP|UDP, ENIP], b: [ControlNet]}]}
+  enip_ecat_gw:    {name: "EtherNet/IP-EtherCAT gateway", kind: gateway, cost: 10, cap_kbps: 100000, delay_ms: 5,
+                    rules: [{a: [Ethernet, IPv4, TCP|UDP, ENIP, CIP], b: [Ethernet, EtherCAT]}]}
+  ecat_canopen:    {name: "EtherCAT-CANopen master terminal", kind: gateway, cost: 7, cap_kbps: 1000, delay_ms: 2,
+                    rules: [{a: [Ethernet, EtherCAT], b: [CAN, CANopen]}]}
+  ecat_pb:         {name: "EtherCAT-PROFIBUS DP master terminal", kind: gateway, cost: 8, cap_kbps: 12000, delay_ms: 2,
+                    rules: [{a: [Ethernet, EtherCAT], b: [PROFIBUS_FDL, PROFIBUS_DP]}]}
+  canopen_mbtcp:   {name: "CANopen-Modbus TCP gateway", kind: gateway, cost: 7, cap_kbps: 1000, delay_ms: 5,
+                    rules: [{a: [CAN, CANopen], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  j1939_mbtcp:     {name: "J1939-Modbus TCP gateway", kind: gateway, cost: 8, cap_kbps: 250, delay_ms: 5,
+                    rules: [{a: [CAN, J1939], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  j1939_enip:      {name: "J1939-EtherNet/IP gateway", kind: gateway, cost: 9, cap_kbps: 250, delay_ms: 5,
+                    rules: [{a: [CAN, J1939], b: [Ethernet, IPv4, TCP|UDP, ENIP, CIP]}]}
+  iol_master_pn:   {name: "IO-Link master, PROFINET", kind: gateway, cost: 6, cap_kbps: 230, delay_ms: 3,
+                    rules: [{a: [IOLink, IOLinkAL], b: [Ethernet, PROFINET]}]}
+  iol_master_enip: {name: "IO-Link master, EtherNet/IP", kind: gateway, cost: 6, cap_kbps: 230, delay_ms: 3,
+                    rules: [{a: [IOLink, IOLinkAL], b: [Ethernet, IPv4, TCP|UDP, ENIP, CIP]}]}
+  iol_master_ecat: {name: "IO-Link master, EtherCAT", kind: gateway, cost: 6, cap_kbps: 230, delay_ms: 3,
+                    rules: [{a: [IOLink, IOLinkAL], b: [Ethernet, EtherCAT]}]}
+  iol_master_mb:   {name: "IO-Link master, Modbus TCP", kind: gateway, cost: 6, cap_kbps: 230, delay_ms: 3,
+                    rules: [{a: [IOLink, IOLinkAL], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  iol_master_iot:  {name: "IO-Link master with OPC UA / MQTT interface", kind: gateway, cost: 8, cap_kbps: 230, delay_ms: 5,
+                    rules: [{a: [IOLink, IOLinkAL], b: [Ethernet, IPv4, TCP, UACP, OPCUA_CS]},
+                            {a: [IOLink, IOLinkAL], b: [Ethernet, IPv4, TCP, MQTT, SparkplugB]}]}
+  asi_gw_pn:       {name: "AS-Interface gateway, PROFINET", kind: gateway, cost: 7, cap_kbps: 167, delay_ms: 5,
+                    rules: [{a: [ASi, ASiAL], b: [Ethernet, PROFINET]}]}
+  asi_gw_pb:       {name: "AS-Interface gateway, PROFIBUS DP", kind: gateway, cost: 7, cap_kbps: 167, delay_ms: 5,
+                    rules: [{a: [ASi, ASiAL], b: [PROFIBUS_FDL, PROFIBUS_DP]}]}
+  asi_gw_enip:     {name: "AS-Interface gateway, EtherNet/IP", kind: gateway, cost: 7, cap_kbps: 167, delay_ms: 5,
+                    rules: [{a: [ASi, ASiAL], b: [Ethernet, IPv4, TCP|UDP, ENIP, CIP]}]}
+  asi_gw_mbtcp:    {name: "AS-Interface gateway, Modbus TCP", kind: gateway, cost: 7, cap_kbps: 167, delay_ms: 5,
+                    rules: [{a: [ASi, ASiAL], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  # ---------------- process automation ----------------
+  hart_ip_gw:      {name: "HART multiplexer / HART-IP gateway", kind: gateway, cost: 9, cap_kbps: 1, delay_ms: 500,
+                    rules: [{a: [HART_FSK], b: [Ethernet, IPv4, TCP|UDP, HARTIP]}]}
+  hart_mb_gw:      {name: "HART-Modbus gateway", kind: gateway, cost: 8, cap_kbps: 1, delay_ms: 500,
+                    rules: [{a: [HART_FSK, HART], b: [RS485, ModbusRTU]},
+                            {a: [HART_FSK, HART], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  whart_gw:        {name: "WirelessHART gateway", kind: gateway, cost: 16, cap_kbps: 250, delay_ms: 500,
+                    rules: [{a: [WirelessHART], b: [Ethernet, IPv4, TCP|UDP, HARTIP]},
+                            {a: [WirelessHART, HART], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [WirelessHART, HART], b: [RS485, ModbusRTU]}]}
+  isa100_gw:       {name: "ISA100.11a gateway", kind: gateway, cost: 16, cap_kbps: 250, delay_ms: 500,
+                    rules: [{a: [ISA100, ISA100App], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  # ---------------- building automation / metering ----------------
+  bacnet_router:   {name: "BACnet router (MS/TP, Ethernet, BACnet/IP)", kind: gateway, cost: 5, cap_kbps: 76, delay_ms: 10,
+                    rules: [{a: [MSTP], b: [Ethernet, IPv4, UDP, BVLL]},
+                            {a: [MSTP, BACnet], b: [Ethernet, BACnet]}]}
+  bacnet_mb_gw:    {name: "BACnet-Modbus gateway", kind: gateway, cost: 7, cap_kbps: 76, delay_ms: 10,
+                    rules: [{a: [Ethernet, IPv4, UDP, BVLL, BACnet], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [Ethernet, IPv4, UDP, BVLL, BACnet], b: [RS485, ModbusRTU]},
+                            {a: [MSTP, BACnet], b: [RS485, ModbusRTU]},
+                            {a: [MSTP, BACnet], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  knx_ip_router:   {name: "KNX IP router / interface", kind: gateway, cost: 5, cap_kbps: 9, delay_ms: 20,
+                    rules: [{a: [KNX_TP], b: [Ethernet, IPv4, UDP, KNXnetIP]}]}
+  knx_bacnet_gw:   {name: "KNX-BACnet gateway", kind: gateway, cost: 8, cap_kbps: 9, delay_ms: 20,
+                    rules: [{a: [KNX_TP, KNX], b: [Ethernet, IPv4, UDP, BVLL, BACnet]}]}
+  knx_mb_gw:       {name: "KNX-Modbus gateway", kind: gateway, cost: 7, cap_kbps: 9, delay_ms: 20,
+                    rules: [{a: [KNX_TP, KNX], b: [RS485, ModbusRTU]},
+                            {a: [KNX_TP, KNX], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  dali_knx_gw:     {name: "DALI-KNX gateway", kind: gateway, cost: 6, cap_kbps: 1, delay_ms: 30,
+                    rules: [{a: [DALI, DALIcmd], b: [KNX_TP, KNX]}]}
+  dali_bacnet_gw:  {name: "DALI-BACnet gateway", kind: gateway, cost: 7, cap_kbps: 1, delay_ms: 30,
+                    rules: [{a: [DALI, DALIcmd], b: [Ethernet, IPv4, UDP, BVLL, BACnet]}]}
+  mbus_mb_gw:      {name: "M-Bus-Modbus gateway", kind: gateway, cost: 6, cap_kbps: 9, delay_ms: 100,
+                    rules: [{a: [MBus, MBusAL], b: [RS485, ModbusRTU]},
+                            {a: [MBus, MBusAL], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  wmbus_mbus_gw:   {name: "wireless M-Bus to M-Bus converter", kind: gateway, cost: 6, cap_kbps: 9, delay_ms: 100,
+                    rules: [{a: [wMBus], b: [MBus]}]}
+  wmbus_mb_gw:     {name: "wireless M-Bus-Modbus gateway", kind: gateway, cost: 7, cap_kbps: 9, delay_ms: 100,
+                    rules: [{a: [wMBus, MBusAL], b: [RS485, ModbusRTU]},
+                            {a: [wMBus, MBusAL], b: [Ethernet, IPv4, TCP, ModbusTCP]}]}
+  lon_bacnet_gw:   {name: "LonWorks-BACnet gateway", kind: gateway, cost: 9, cap_kbps: 78, delay_ms: 20,
+                    rules: [{a: [LonTP, LonTalk, LonApp], b: [Ethernet, IPv4, UDP, BVLL, BACnet]}]}
+  enocean_knx_gw:  {name: "EnOcean-KNX gateway", kind: gateway, cost: 7, cap_kbps: 9, delay_ms: 30,
+                    rules: [{a: [EnOcean, EEP], b: [KNX_TP, KNX]}]}
+  # ---------------- telecontrol / energy ----------------
+  dnp3_mb_gw:      {name: "DNP3-Modbus gateway", kind: gateway, cost: 8, cap_kbps: 115, delay_ms: 10,
+                    rules: [{a: [RS485|RS232, DNP3], b: [RS485, ModbusRTU]},
+                            {a: [RS485|RS232, DNP3], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [Ethernet, IPv4, TCP, DNP3], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [Ethernet, IPv4, TCP, DNP3], b: [RS485, ModbusRTU]}]}
+  iec101_104_gw:   {name: "IEC 60870-5-101/104 gateway (incl. Modbus)", kind: gateway, cost: 8, cap_kbps: 115, delay_ms: 10,
+                    rules: [{a: [RS232|RS485, IEC101], b: [Ethernet, IPv4, TCP, IEC104]},
+                            {a: [Ethernet, IPv4, TCP, IEC104], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [Ethernet, IPv4, TCP, IEC104], b: [RS485, ModbusRTU]},
+                            {a: [RS232|RS485, IEC101], b: [RS485, ModbusRTU]}]}
+  iec61850_gw:     {name: "IEC 61850 MMS gateway (Modbus, DNP3, IEC 104)", kind: gateway, cost: 12, cap_kbps: 10000, delay_ms: 10,
+                    rules: [{a: [Ethernet, IPv4, TCP, ISOonTCP, MMS], b: [Ethernet, IPv4, TCP, ModbusTCP]},
+                            {a: [Ethernet, IPv4, TCP, ISOonTCP, MMS], b: [Ethernet, IPv4, TCP, IEC104]},
+                            {a: [Ethernet, IPv4, TCP, ISOonTCP, MMS], b: [Ethernet, IPv4, TCP, DNP3]},
+                            {a: [Ethernet, IPv4, TCP, ISOonTCP, MMS], b: [RS485, ModbusRTU]}]}
+  # ---------------- IT / IoT integration ----------------
+  opcua_mqtt_gw:   {name: "OPC UA-MQTT bridge (IoT gateway)", kind: gateway, cost: 10, cap_kbps: 10000, delay_ms: 20,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, IPv4, TCP, UACP, OPCUA_CS], b: [Ethernet|WiFi|LTE, $ip, TCP, MQTT, SparkplugB|OPCUA_PubSub]}]}
+  s7_opcua_gw:     {name: "S7-OPC UA gateway", kind: gateway, cost: 10, cap_kbps: 10000, delay_ms: 20,
+                    rules: [{a: [Ethernet, IPv4, TCP, ISOonTCP, S7comm], b: [Ethernet, IPv4, TCP, UACP, OPCUA_CS]}]}
+  mb_opcua_gw:     {name: "Modbus-OPC UA gateway", kind: gateway, cost: 9, cap_kbps: 10000, delay_ms: 20,
+                    rules: [{a: [Ethernet, IPv4, TCP, ModbusTCP], b: [Ethernet, IPv4, TCP, UACP, OPCUA_CS]},
+                            {a: [RS485, ModbusRTU], b: [Ethernet, IPv4, TCP, UACP, OPCUA_CS]}]}
+  mb_mqtt_gw:      {name: "Modbus-MQTT IoT gateway (Sparkplug edge node)", kind: gateway, cost: 9, cap_kbps: 1000, delay_ms: 20,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, IPv4, TCP, ModbusTCP], b: [Ethernet|WiFi|LTE, $ip, TCP, MQTT, SparkplugB]},
+                            {a: [RS485, ModbusRTU], b: [Ethernet|WiFi|LTE, $ip, TCP, MQTT, SparkplugB]}]}
+  msg_broker:      {name: "multi-protocol message broker (MQTT / AMQP)", kind: gateway, cost: 6, cap_kbps: 100000, delay_ms: 5,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $ip, TCP, MQTT, OPCUA_PubSub], b: [Ethernet, $ip, TCP, AMQP, OPCUA_PubSub]}]}
+  coap_http_proxy: {name: "CoAP-HTTP cross proxy (RFC 8075)", kind: gateway, cost: 5, cap_kbps: 10000, delay_ms: 5,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $ip, UDP, CoAP], b: [Ethernet, $ip, TCP, HTTP1]}]}
+  onem2m_cse:      {name: "oneM2M middle-node CSE (binding interworking)", kind: gateway, cost: 8, cap_kbps: 10000, delay_ms: 10,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $ip, TCP, HTTP1, oneM2M], b: [Ethernet, $ip, TCP, MQTT, oneM2M]},
+                            {a: [Ethernet, $ip, TCP, HTTP1, oneM2M], b: [Ethernet, $ip, TCP, WebSocket, oneM2M]},
+                            {a: [Ethernet, $ip, TCP, MQTT, oneM2M], b: [Ethernet, $ip, TCP, WebSocket, oneM2M]},
+                            {a: [Ethernet, $ip, UDP, CoAP, oneM2M], b: [Ethernet, $ip, TCP, MQTT, oneM2M]}]}
+  lorawan_gw:      {name: "LoRaWAN gateway with network server", kind: gateway, cost: 9, cap_kbps: 40, delay_ms: 1000,
+                    rules: [{a: [LoRaWAN], b: [Ethernet|WiFi|LTE, IPv4, TCP, MQTT|HTTP1]}]}
+  ble_gw:          {name: "BLE gateway (MQTT / HTTP uplink)", kind: gateway, cost: 6, cap_kbps: 1000, delay_ms: 50,
+                    rules: [{a: [BLE, ATT], b: [Ethernet|WiFi|LTE, IPv4, TCP, MQTT|HTTP1]}]}
+  zigbee_matter:   {name: "Zigbee hub with Matter bridge", kind: gateway, cost: 6, cap_kbps: 250, delay_ms: 30,
+                    rules: [{a: [IEEE802154, ZigbeeNWK, ZigbeeAPS, ZCL], b: [Ethernet|WiFi, IPv6, UDP, Matter]}]}
+  zip_gw:          {name: "Z-Wave Z/IP gateway", kind: gateway, cost: 6, cap_kbps: 100, delay_ms: 30,
+                    vars: {ip: [IPv4, IPv6]},
+                    rules: [{a: [ZWave], b: [Ethernet|WiFi, $ip, UDP, ZIP]}]}
+  # ---------------- tunnel / encapsulation endpoints (active only when encapsulation is enabled) ----------------
+  ipsec_gw:        {name: "IPsec VPN gateway", kind: tunnel, cost: 6, cap_kbps: 200000, delay_ms: 2,
+                    vars: {in: [IPv4, IPv6], out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $in], b: [Ethernet|WiFi|LTE|NR5G, $out, ESP, $in]}]}
+  wireguard_gw:    {name: "WireGuard VPN endpoint", kind: tunnel, cost: 5, cap_kbps: 500000, delay_ms: 1,
+                    vars: {in: [IPv4, IPv6], out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $in], b: [Ethernet|WiFi|LTE|NR5G, $out, UDP, WireGuard, $in]}]}
+  openvpn_gw:      {name: "OpenVPN endpoint (TUN and TAP)", kind: tunnel, cost: 5, cap_kbps: 100000, delay_ms: 3,
+                    vars: {in: [IPv4, IPv6], out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $in], b: [Ethernet|WiFi|LTE|NR5G, $out, UDP|TCP, OpenVPN, $in]},
+                            {a: [Ethernet], b: [Ethernet|WiFi|LTE|NR5G, $out, UDP|TCP, OpenVPN, Ethernet]}]}
+  vxlan_vtep:      {name: "VXLAN tunnel endpoint", kind: tunnel, cost: 7, cap_kbps: 1000000, delay_ms: 1,
+                    vars: {out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet], b: [Ethernet, $out, UDP, VXLAN, Ethernet]}]}
+  l2tpv3_router:   {name: "L2TPv3 pseudowire router", kind: tunnel, cost: 7, cap_kbps: 500000, delay_ms: 1,
+                    vars: {out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet], b: [Ethernet, $out, L2TPv3, Ethernet]}]}
+  gre_router:      {name: "GRE tunnel router", kind: tunnel, cost: 5, cap_kbps: 1000000, delay_ms: 1,
+                    vars: {in: [IPv4, IPv6], out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $in], b: [Ethernet|WiFi|LTE|NR5G, $out, GRE, $in]}]}
+  ipip_router:     {name: "IP-in-IP tunnel router (6in4, 4in6, DS-Lite)", kind: tunnel, cost: 5, cap_kbps: 1000000, delay_ms: 1,
+                    vars: {in: [IPv4, IPv6], out: [IPv4, IPv6]},
+                    rules: [{a: [Ethernet, $in], b: [Ethernet|WiFi|LTE|NR5G, $out, IPIP, $in]}]}
+  serial_server:   {name: "serial device server (RFC 2217 / raw TCP)", kind: tunnel, cost: 4, cap_kbps: 115, delay_ms: 5,
+                    vars: {ser: [RS485, RS232]},
+                    rules: [{a: [$ser], b: [Ethernet|WiFi, IPv4, TCP, RFC2217, $ser]}]}
+
+# Product classes considered but NOT used in any run because their existence as a product class (or their typical
+# interfaces) could not be stated with confidence.
+excluded_assets:
+  - {name: "6LoWPAN-over-BLE border router (RFC 7668)", reason: "few products"}
+  - {name: "Z-Wave to Matter bridge", reason: "unsure"}
+  - {name: "DDS-OPC UA gateway", reason: "an OMG specification exists; product availability unsure"}
+  - {name: "PROFINET-OPC UA gateway", reason: "typical interfaces unsure"}
+  - {name: "EtherNet/IP-OPC UA gateway (hardware)", reason: "typical interfaces unsure"}
+  - {name: "DLMS/COSEM-Modbus converter", reason: "unsure"}
+  - {name: "POWERLINK / sercos III / CC-Link IE gateways", reason: "pairs unsure"}
+  - {name: "5G LAN-type service (Ethernet PDU session) bridge", reason: "availability in products unsure"}
+  - {name: "CAN-over-IP tunnelling gateway", reason: "no standard tunnel protocol identified"}
+  - {name: "Zigbee-Modbus gateway", reason: "unsure"}
+  - {name: "MTConnect-OPC UA gateway", reason: "a companion specification exists; products unsure"}
+  - {name: "SCHC compressor/decompressor (RFC 8724)", reason: "product availability unsure"}
+  - {name: "Sigfox base station", reason: "operator-owned"}

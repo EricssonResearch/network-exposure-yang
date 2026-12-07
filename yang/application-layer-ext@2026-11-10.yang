@@ -1,0 +1,120 @@
+module application-layer-ext {
+  yang-version 1.1;
+  namespace "urn:hsnlab:params:xml:ns:yang:application-layer-ext";
+  prefix ale;
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import application-layer {
+    prefix al;
+  }
+  import device-layer {
+    prefix dl;
+  }
+  import network-layer {
+    prefix nl;
+  }
+
+  organization "HSNLab";
+  contact "hsnlab@example.com";
+  description
+    "Vendor-neutral extension leaves for application-layer nodes and termination points.
+     All leaves are string-typed for flexibility and evidence-first modeling.
+     Use to annotate application roles, endpoints, streaming profiles, and control-loop hints.";
+
+  revision 2026-11-10 {
+    description
+      "The groupings are now applied as augments (the 2025-10-22 revision only defined them): application-layer node/termination-point attributes, plus placement/isolation leaves (tenant, slice, zone, trust-domain) on application, device and network nodes and ports, tunnel/overlay leaves (overlay-type, tunnel-binding, tunnel-capable, failover-tier, priority) on device and network ports, and flow-semantics leaves (accepted-input-protocol, emitted-output-protocol, flow-type, deterministic, cycle-time-ms, priority, redundancy-role, path-policy, required-intermediary-role, schema-/semantic-transform-tag) on application ports, as used by the UseCases and Assets-LLM instances. All string-typed and optional.";
+    reference
+      "AI-Driven Orchestration of Industrial 5G/6G Networks with
+       Closed-loop Control Modeling of Network Exposure, revised version";
+  }
+  revision "2025-10-22" {
+    description "Initial version.";
+  }
+
+  grouping application-layer-node-ext {
+    description "Extension leaves for application-layer node attributes.";
+    leaf app-role { type string; description "High-level role (e.g., flight-controller, ai-mission, video-streamer)."; }
+    leaf framework { type string; description "Runtime/framework if relevant (e.g., px4, ardupilot, onnx, tensorrt)."; }
+    leaf model-type { type string; description "AI model family (e.g., object-detection, segmentation)."; }
+    leaf endpoint-uri { type string; description "Application endpoint or service URI if any (e.g., ws://, http://)."; }
+    leaf qos-profile { type string; description "QoS class/profile if applicable."; }
+  }
+
+  grouping application-layer-tp-ext {
+    description "Extension leaves for application-layer termination-point attributes.";
+    leaf modality { type string; description "Media modality carried: video | audio | data | mixed."; }
+    leaf stream-direction { type string; description "uplink | downlink | local."; }
+    leaf codec { type string; description "Video/audio codec(s) (e.g., h264, h265)."; }
+    leaf resolution { type string; description "Nominal resolution (e.g., 1920x1080@60)."; }
+    leaf bitrate { type string; description "Target bitrate (e.g., 8Mbps)."; }
+    leaf bandwidth-min { type string; description "Minimum required bandwidth/throughput (e.g., 5Mbps)."; }
+    leaf bandwidth-max { type string; description "Peak/maximum expected bandwidth (e.g., 25Mbps)."; }
+    leaf-list topic { type string; description "Topic/channel name(s) if message-oriented (leaf-list since 2026-11-10)."; }
+    leaf loop-type { type string; description "closed | open (control loop hint)."; }
+    leaf sampling-hz { type string; description "Sampling or control frequency in Hz (string for flexibility)."; }
+    leaf latency-budget-ms { type string; description "Latency budget for the flow in milliseconds."; }
+    leaf jitter-budget-ms { type string; description "Jitter budget for the flow in milliseconds."; }
+  }
+
+  grouping placement-ext {
+    leaf tenant { type string; description "Tenant the element belongs to."; }
+    leaf slice { type string; description "Network slice the element is assigned to."; }
+    leaf zone { type string; description "Deployment zone (plant-floor, cell-1, regional-edge, ...)."; }
+    leaf trust-domain { type string; description "Security trust domain."; }
+  }
+  grouping tunnel-ext {
+    leaf overlay-type { type string; description "Overlay/isolation technology (vrf, ipsec, gre)."; }
+    leaf tunnel-binding { type string; description "ingress | egress | bidirectional."; }
+    leaf tunnel-capable { type boolean; description "Port can terminate an overlay tunnel."; }
+    leaf failover-tier { type uint8; description "Failover order (1 = primary)."; }
+    leaf priority { type uint16; description "Path/port priority (lower is preferred)."; }
+  }
+  grouping flow-semantics-ext {
+    leaf-list accepted-input-protocol { type string; description "Protocols accepted on ingress (http, mqtt, opcua, video)."; }
+    leaf-list emitted-output-protocol { type string; description "Protocols emitted on egress."; }
+    leaf flow-type { type string; description "control_loop | pubsub | request-response."; }
+    leaf deterministic { type boolean; description "Flow needs deterministic (TSN-like) delivery."; }
+    leaf cycle-time-ms { type decimal64 { fraction-digits 3; } units "ms"; description "Cycle time of a cyclic flow."; }
+    leaf priority { type string; description "critical | high | normal."; }
+    leaf redundancy-role { type string; description "primary | secondary."; }
+    leaf path-policy { type string; description "Path policy hint (via_broker, ...)."; }
+    leaf required-intermediary-role { type string; description "Role an intermediary must have (broker, gateway)."; }
+    leaf-list schema-transform-tag { type string; description "Schema transformation(s) applied (binary-to-json)."; }
+    leaf-list semantic-transform-tag { type string; description "Semantic transformation(s) applied (opcua-to-rest)."; }
+    leaf app-role { type string; description "Role of the interface endpoint (broker, ...)."; }
+  }
+  augment "/nw:networks/nw:network/nw:node/al:application-layer-node-attributes" {
+    description "Application node extension (added 2026-11-10).";
+    uses application-layer-node-ext;
+    uses placement-ext;
+  }
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/al:application-layer-termination-point-attributes" {
+    description "Application interface extension (added 2026-11-10).";
+    uses application-layer-tp-ext;
+    uses flow-semantics-ext;
+    uses placement-ext;
+  }
+  augment "/nw:networks/nw:network/nw:node/dl:device-layer-node-attributes" {
+    description "Placement of a physical device (added 2026-11-10).";
+    leaf device-class { type string; description "Functional class (controller, coupler, field-device)."; }
+    uses placement-ext;
+  }
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    description "Overlay/failover attributes of a physical port (added 2026-11-10).";
+    uses tunnel-ext;
+  }
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/nl:network-layer-termination-point-attributes" {
+    description "Overlay/failover/placement attributes of a logical interface (added 2026-11-10).";
+    uses tunnel-ext;
+    uses placement-ext;
+  }
+  augment "/nw:networks/nw:network/nw:node" {
+    description "Placement attributes directly on a node (added 2026-11-10).";
+    uses placement-ext;
+  }
+}

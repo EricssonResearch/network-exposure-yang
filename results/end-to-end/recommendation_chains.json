@@ -1,0 +1,3115 @@
+{
+ "generated": "2026-11-14",
+ "geometry": "sector",
+ "sim_time_s": 20,
+ "rule": "r1 = recommendation with the full catalogue; r(k+1) = recommendation with r1..rk removed from the offered catalogue; the chain ends when no compatible variant is left",
+ "methods": {
+  "rule_table": "cheapest compatible variant among those offered; no capacity model",
+  "exact_solver_catalogue": "Exact solver on the offered catalogue with the catalogue capacity values; if no offered variant carries the intent under these values: the offered variant with the largest value (ties: cheaper), feasible_by_method = false",
+  "exact_solver_calibrated": "the same with the calibrated capacity values",
+  "lookup_rule_training_simulations": "non-learning rule given the 134 training simulations of the agent: cheapest offered variant that satisfied the closest dominating training class (at least as many sources, source by source at least the same rate, mobile if the intent is mobile; closest by sum rate); if no offered variant satisfied a dominating class: the most expensive offered variant; no capacity model",
+  "rl_agent_sim": "RL agent trained with the simulator in the loop from the catalogue values (catalogue dropout, 450 k steps), one chain per training seed; removed variants are masked as in its training"
+ },
+ "intents": [
+  {
+   "id": "scenario3",
+   "rates_mbps": [
+    30,
+    30,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "mobility": "static",
+   "sum_mbps": 140.0,
+   "in_agent_class_range": false,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120",
+    "wifi-ap"
+   ]
+  },
+  {
+   "id": "ho-n2-r5-sta",
+   "rates_mbps": [
+    5,
+    5
+   ],
+   "mobility": "static",
+   "sum_mbps": 10.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120",
+    "wifi-ap"
+   ]
+  },
+  {
+   "id": "ho-n2-r30-mob",
+   "rates_mbps": [
+    30,
+    30
+   ],
+   "mobility": "cv10",
+   "sum_mbps": 60.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120"
+   ]
+  },
+  {
+   "id": "ho-n4-r15-sta",
+   "rates_mbps": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "mobility": "static",
+   "sum_mbps": 60.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120",
+    "wifi-ap"
+   ]
+  },
+  {
+   "id": "ho-n5-r20-mob",
+   "rates_mbps": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "mobility": "cv10",
+   "sum_mbps": 100.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120"
+   ]
+  },
+  {
+   "id": "ho-n7-r20-sta",
+   "rates_mbps": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "mobility": "static",
+   "sum_mbps": 140.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120",
+    "wifi-ap"
+   ]
+  },
+  {
+   "id": "ho-n5-r30-sta",
+   "rates_mbps": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "mobility": "static",
+   "sum_mbps": 150.0,
+   "in_agent_class_range": true,
+   "compatible_variants": [
+    "n41-50-30",
+    "n78-100-30",
+    "n78-100-60",
+    "n257-200-120",
+    "wifi-ap"
+   ]
+  }
+ ],
+ "chains": [
+  {
+   "intent": "scenario3",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "scenario3",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 300.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "scenario3",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 15.0,
+     "feasible_by_method": false
+    }
+   ]
+  },
+  {
+   "intent": "scenario3",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 0,
+   "note": "no training class dominates this intent (more sources than any training class): the rule falls back to the most expensive offered variant at every step"
+  },
+  {
+   "intent": "scenario3",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": "out-of-range query (ten sources; the agent was trained on 3, 6 or 8)"
+  },
+  {
+   "intent": "scenario3",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": "out-of-range query (ten sources; the agent was trained on 3, 6 or 8)"
+  },
+  {
+   "intent": "scenario3",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": "out-of-range query (ten sources; the agent was trained on 3, 6 or 8)"
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 300.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 15.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r5-mob",
+     "fallback": false
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r5-mob",
+     "fallback": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r5-mob",
+     "fallback": false
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r5-mob",
+     "fallback": false
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r5-sta",
+     "fallback": false
+    }
+   ],
+   "dominating_training_classes": 29,
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 5,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 5,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r5-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r30-mob",
+     "fallback": false
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n3-r30-mob",
+     "fallback": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 1,
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 1
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 1
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n2-r30-mob",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 1
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 300.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 15.0,
+     "feasible_by_method": false
+    }
+   ]
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n6-r15-mob",
+     "fallback": false
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n6-r15-mob",
+     "fallback": false
+    },
+    {
+     "step": 3,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n6-r15-mob",
+     "fallback": false
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 7,
+   "note": null
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 5,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 5,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n4-r15-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 5,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": false
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n6-r20-mob",
+     "fallback": false
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "dominating_training_class": "tr-n6-r20-mob",
+     "fallback": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 2,
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r20-mob",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 2
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 1
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 300.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 15.0,
+     "feasible_by_method": false
+    }
+   ]
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 0,
+   "note": "no training class dominates this intent (more sources than any training class): the rule falls back to the most expensive offered variant at every step"
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n7-r20-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rule_table",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "exact_solver_catalogue",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 300.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 4,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 5,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 150.0,
+     "feasible_by_method": true
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "exact_solver_calibrated",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": 180.0,
+     "feasible_by_method": true
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": 120.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": 90.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": 60.0,
+     "feasible_by_method": false
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": 15.0,
+     "feasible_by_method": false
+    }
+   ]
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "lookup_rule_training_simulations",
+   "seed": null,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 4,
+     "variant": "n41-50-30",
+     "assets": [
+      "gnb_n41_50_30",
+      "core_small"
+     ],
+     "cost": 5.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    },
+    {
+     "step": 5,
+     "variant": "wifi-ap",
+     "assets": [
+      "wifi5_ap"
+     ],
+     "cost": 1.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": null,
+     "dominating_training_class": null,
+     "fallback": true,
+     "note": "no dominating training class satisfied by an offered variant: most expensive offered variant"
+    }
+   ],
+   "dominating_training_classes": 0,
+   "note": "no training class dominates this intent (more sources than any training class): the rule falls back to the most expensive offered variant at every step"
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rl_agent_sim",
+   "seed": 0,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rl_agent_sim",
+   "seed": 1,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "intent": "ho-n5-r30-sta",
+   "method": "rl_agent_sim",
+   "seed": 2,
+   "chain": [
+    {
+     "step": 1,
+     "variant": "n257-200-120",
+     "assets": [
+      "gnb_n257_200_120",
+      "core_small"
+     ],
+     "cost": 9.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 5
+    },
+    {
+     "step": 2,
+     "variant": "n78-100-60",
+     "assets": [
+      "gnb_n78_100_60",
+      "core_small"
+     ],
+     "cost": 6.5,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 4
+    },
+    {
+     "step": 3,
+     "variant": "n78-100-30",
+     "assets": [
+      "gnb_n78_100_30",
+      "core_small"
+     ],
+     "cost": 6.0,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": true,
+     "capacity_in_observation_mbps": 150.0,
+     "offered_variants": 3
+    },
+    {
+     "step": 4,
+     "variant": null,
+     "assets": [],
+     "cost": null,
+     "capacity_assumed_mbps": null,
+     "feasible_by_method": false,
+     "note": "the agent's topology is not a single offered access asset; chain ends"
+    }
+   ],
+   "note": null
+  }
+ ]
+}

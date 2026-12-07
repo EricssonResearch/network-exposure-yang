@@ -1,0 +1,150 @@
+{
+ "schema": 2,
+ "key": "97bba780159b90ec3c2bb13cb0182657e8c06bed",
+ "spec": {
+  "access": "5g",
+  "sim_time": 20.0,
+  "band_hz": 2600000000.0,
+  "numerology": 1,
+  "geometry": "sector",
+  "sector_deg": 120.0,
+  "observer_mobility": "static",
+  "scheduler": "TdmaPF",
+  "bandwidth_hz": 50000000.0,
+  "ues": [
+   {
+    "rate_mbps": 0.5,
+    "kind": "xr-video",
+    "mobility": "static"
+   },
+   {
+    "rate_mbps": 0.5,
+    "kind": "xr-video",
+    "mobility": "static"
+   },
+   {
+    "rate_mbps": 0.5,
+    "kind": "xr-video",
+    "mobility": "static"
+   },
+   {
+    "rate_mbps": 0.5,
+    "kind": "xr-video",
+    "mobility": "static"
+   },
+   {
+    "rate_mbps": 0.5,
+    "kind": "xr-video",
+    "mobility": "static"
+   }
+  ]
+ },
+ "seed": 0,
+ "flows": [
+  {
+   "ue": 0,
+   "node": 2,
+   "kind": "xr-video",
+   "mobility": "static",
+   "rate_mbps": 0.5,
+   "goodput_mbps": 0.4983,
+   "thr_mbps": 0.5122,
+   "delay_ms": 8.9413,
+   "jitter_ms": 0.2157,
+   "frame_loss": 0.00098,
+   "tx_frames": 1018,
+   "rx_frames": 1017,
+   "fragments_per_frame": 1,
+   "deficit": 0.00347,
+   "deficit_thr": 0.0,
+   "found": true
+  },
+  {
+   "ue": 1,
+   "node": 3,
+   "kind": "xr-video",
+   "mobility": "static",
+   "rate_mbps": 0.5,
+   "goodput_mbps": 0.4998,
+   "thr_mbps": 0.5137,
+   "delay_ms": 8.9605,
+   "jitter_ms": 0.2222,
+   "frame_loss": 0.00098,
+   "tx_frames": 1021,
+   "rx_frames": 1020,
+   "fragments_per_frame": 1,
+   "deficit": 0.00039,
+   "deficit_thr": 0.0,
+   "found": true
+  },
+  {
+   "ue": 2,
+   "node": 4,
+   "kind": "xr-video",
+   "mobility": "static",
+   "rate_mbps": 0.5,
+   "goodput_mbps": 0.4999,
+   "thr_mbps": 0.5139,
+   "delay_ms": 8.983,
+   "jitter_ms": 0.2023,
+   "frame_loss": 0.00098,
+   "tx_frames": 1021,
+   "rx_frames": 1020,
+   "fragments_per_frame": 1,
+   "deficit": 0.0001,
+   "deficit_thr": 0.0,
+   "found": true
+  },
+  {
+   "ue": 3,
+   "node": 5,
+   "kind": "xr-video",
+   "mobility": "static",
+   "rate_mbps": 0.5,
+   "goodput_mbps": 0.5008,
+   "thr_mbps": 0.5147,
+   "delay_ms": 8.9806,
+   "jitter_ms": 0.1867,
+   "frame_loss": 0.00098,
+   "tx_frames": 1023,
+   "rx_frames": 1022,
+   "fragments_per_frame": 1,
+   "deficit": 0.0,
+   "deficit_thr": 0.0,
+   "found": true
+  },
+  {
+   "ue": 4,
+   "node": 6,
+   "kind": "xr-video",
+   "mobility": "static",
+   "rate_mbps": 0.5,
+   "goodput_mbps": 0.501,
+   "thr_mbps": 0.5146,
+   "delay_ms": 8.99,
+   "jitter_ms": 0.1981,
+   "frame_loss": 0.0,
+   "tx_frames": 1023,
+   "rx_frames": 1023,
+   "fragments_per_frame": 1,
+   "deficit": 0.0,
+   "deficit_thr": 0.0,
+   "found": true
+  }
+ ],
+ "agg": {
+  "n_flows": 5,
+  "deficit_mean": 0.00079,
+  "deficit_thr_mean": 0.0,
+  "goodput_sum_mbps": 2.4998,
+  "delay_ms_mean": 8.97108,
+  "jitter_ms_mean": 0.205,
+  "frame_loss_mean": 0.00078,
+  "thr_sum_mbps": 2.5691,
+  "req_sum_mbps": 2.5,
+  "all_flows_found": true
+ },
+ "wall_s": 49.43,
+ "rss_mb": 859,
+ "source": "ns3_eval"
+}

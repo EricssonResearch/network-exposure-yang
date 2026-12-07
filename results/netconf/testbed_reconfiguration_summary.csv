@@ -1,0 +1,13 @@
+phase,direction,n_trials,mean_ms,std_ms
+Link-state detection,Ethernet to 5G,10,285,24
+NETCONF edit-config (network),Ethernet to 5G,10,46,5
+PDU session setup,Ethernet to 5G,10,198,34
+NETCONF edit-config (camera),Ethernet to 5G,10,48,6
+Camera stream restart,Ethernet to 5G,10,2201,193
+Total,Ethernet to 5G,10,2778,219
+Link-state detection,5G to Ethernet,10,271,19
+NETCONF edit-config (network),5G to Ethernet,10,43,5
+PDU session teardown,5G to Ethernet,10,89,16
+NETCONF edit-config (camera),5G to Ethernet,10,51,7
+Camera stream restart,5G to Ethernet,10,2188,204
+Total,5G to Ethernet,10,2642,228

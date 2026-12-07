@@ -1,0 +1,2201 @@
+sweep,x,n_nodes,n_flows,cache,rep,metric,value
+flows,1,26,1,cold,0,analysis (routing + max-min),19.35
+flows,1,26,1,cold,0,graph isomorphism,3.72
+flows,1,26,1,cold,0,parameter extraction,0.2
+flows,1,26,1,cold,0,API payload construction,0.05
+flows,1,26,1,cold,0,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,0,local pipeline total (no HTTP),23.32
+flows,1,26,1,cold,0,wall-clock orchestrate(execute=False),96.69481500168331
+flows,1,26,1,cold,0,tracemalloc peak MiB,0.21444034576416016
+flows,1,26,1,cold,0,model size MiB,0.47508716583251953
+flows,1,26,1,cold,0,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,1,analysis (routing + max-min),13.41
+flows,1,26,1,cold,1,graph isomorphism,3.58
+flows,1,26,1,cold,1,parameter extraction,0.16
+flows,1,26,1,cold,1,API payload construction,0.05
+flows,1,26,1,cold,1,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,1,local pipeline total (no HTTP),17.2
+flows,1,26,1,cold,1,wall-clock orchestrate(execute=False),88.78081699367613
+flows,1,26,1,cold,1,tracemalloc peak MiB,0.16869640350341797
+flows,1,26,1,cold,1,model size MiB,0.47508716583251953
+flows,1,26,1,cold,1,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,2,analysis (routing + max-min),13.04
+flows,1,26,1,cold,2,graph isomorphism,3.52
+flows,1,26,1,cold,2,parameter extraction,0.21
+flows,1,26,1,cold,2,API payload construction,0.06
+flows,1,26,1,cold,2,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,2,local pipeline total (no HTTP),16.83
+flows,1,26,1,cold,2,wall-clock orchestrate(execute=False),89.22740898560733
+flows,1,26,1,cold,2,tracemalloc peak MiB,0.16726207733154297
+flows,1,26,1,cold,2,model size MiB,0.47508716583251953
+flows,1,26,1,cold,2,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,3,analysis (routing + max-min),13.03
+flows,1,26,1,cold,3,graph isomorphism,3.49
+flows,1,26,1,cold,3,parameter extraction,0.17
+flows,1,26,1,cold,3,API payload construction,0.05
+flows,1,26,1,cold,3,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,3,local pipeline total (no HTTP),16.74
+flows,1,26,1,cold,3,wall-clock orchestrate(execute=False),88.69327401043847
+flows,1,26,1,cold,3,tracemalloc peak MiB,0.16718578338623047
+flows,1,26,1,cold,3,model size MiB,0.47508716583251953
+flows,1,26,1,cold,3,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,4,analysis (routing + max-min),12.92
+flows,1,26,1,cold,4,graph isomorphism,3.6
+flows,1,26,1,cold,4,parameter extraction,0.18
+flows,1,26,1,cold,4,API payload construction,0.06
+flows,1,26,1,cold,4,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,4,local pipeline total (no HTTP),16.76
+flows,1,26,1,cold,4,wall-clock orchestrate(execute=False),88.8626610103529
+flows,1,26,1,cold,4,tracemalloc peak MiB,0.16711711883544922
+flows,1,26,1,cold,4,model size MiB,0.47508716583251953
+flows,1,26,1,cold,4,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,5,analysis (routing + max-min),13.04
+flows,1,26,1,cold,5,graph isomorphism,3.62
+flows,1,26,1,cold,5,parameter extraction,0.17
+flows,1,26,1,cold,5,API payload construction,0.05
+flows,1,26,1,cold,5,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,5,local pipeline total (no HTTP),16.88
+flows,1,26,1,cold,5,wall-clock orchestrate(execute=False),89.10065301461145
+flows,1,26,1,cold,5,tracemalloc peak MiB,0.16720867156982422
+flows,1,26,1,cold,5,model size MiB,0.47508716583251953
+flows,1,26,1,cold,5,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,6,analysis (routing + max-min),13.01
+flows,1,26,1,cold,6,graph isomorphism,3.56
+flows,1,26,1,cold,6,parameter extraction,0.17
+flows,1,26,1,cold,6,API payload construction,0.05
+flows,1,26,1,cold,6,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,6,local pipeline total (no HTTP),16.79
+flows,1,26,1,cold,6,wall-clock orchestrate(execute=False),88.86571897892281
+flows,1,26,1,cold,6,tracemalloc peak MiB,0.16698741912841797
+flows,1,26,1,cold,6,model size MiB,0.47508716583251953
+flows,1,26,1,cold,6,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,7,analysis (routing + max-min),13.12
+flows,1,26,1,cold,7,graph isomorphism,3.6
+flows,1,26,1,cold,7,parameter extraction,0.23
+flows,1,26,1,cold,7,API payload construction,0.05
+flows,1,26,1,cold,7,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,7,local pipeline total (no HTTP),17.0
+flows,1,26,1,cold,7,wall-clock orchestrate(execute=False),89.31630599545315
+flows,1,26,1,cold,7,tracemalloc peak MiB,0.16688060760498047
+flows,1,26,1,cold,7,model size MiB,0.47508716583251953
+flows,1,26,1,cold,7,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,8,analysis (routing + max-min),13.0
+flows,1,26,1,cold,8,graph isomorphism,3.61
+flows,1,26,1,cold,8,parameter extraction,0.16
+flows,1,26,1,cold,8,API payload construction,0.05
+flows,1,26,1,cold,8,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,8,local pipeline total (no HTTP),16.82
+flows,1,26,1,cold,8,wall-clock orchestrate(execute=False),88.88085698708892
+flows,1,26,1,cold,8,tracemalloc peak MiB,0.16681957244873047
+flows,1,26,1,cold,8,model size MiB,0.47508716583251953
+flows,1,26,1,cold,8,xml size MiB,0.060011863708496094
+flows,1,26,1,cold,9,analysis (routing + max-min),12.96
+flows,1,26,1,cold,9,graph isomorphism,3.61
+flows,1,26,1,cold,9,parameter extraction,0.17
+flows,1,26,1,cold,9,API payload construction,0.05
+flows,1,26,1,cold,9,HTTP round-trip (concurrent),0.0
+flows,1,26,1,cold,9,local pipeline total (no HTTP),16.79
+flows,1,26,1,cold,9,wall-clock orchestrate(execute=False),89.12625699304044
+flows,1,26,1,cold,9,tracemalloc peak MiB,0.16675853729248047
+flows,1,26,1,cold,9,model size MiB,0.47508716583251953
+flows,1,26,1,cold,9,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,0,analysis (routing + max-min),9.89
+flows,1,26,1,warm,0,graph isomorphism,0.35
+flows,1,26,1,warm,0,parameter extraction,0.17
+flows,1,26,1,warm,0,API payload construction,0.05
+flows,1,26,1,warm,0,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,0,local pipeline total (no HTTP),10.46
+flows,1,26,1,warm,0,wall-clock orchestrate(execute=False),83.45833298517391
+flows,1,26,1,warm,0,tracemalloc peak MiB,0.13001060485839844
+flows,1,26,1,warm,0,model size MiB,0.47508716583251953
+flows,1,26,1,warm,0,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,1,analysis (routing + max-min),9.67
+flows,1,26,1,warm,1,graph isomorphism,0.35
+flows,1,26,1,warm,1,parameter extraction,0.17
+flows,1,26,1,warm,1,API payload construction,0.04
+flows,1,26,1,warm,1,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,1,local pipeline total (no HTTP),10.23
+flows,1,26,1,warm,1,wall-clock orchestrate(execute=False),82.32789699104615
+flows,1,26,1,warm,1,tracemalloc peak MiB,0.12976646423339844
+flows,1,26,1,warm,1,model size MiB,0.47508716583251953
+flows,1,26,1,warm,1,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,2,analysis (routing + max-min),9.66
+flows,1,26,1,warm,2,graph isomorphism,0.35
+flows,1,26,1,warm,2,parameter extraction,0.17
+flows,1,26,1,warm,2,API payload construction,0.04
+flows,1,26,1,warm,2,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,2,local pipeline total (no HTTP),10.22
+flows,1,26,1,warm,2,wall-clock orchestrate(execute=False),82.27431098930538
+flows,1,26,1,warm,2,tracemalloc peak MiB,0.1297435760498047
+flows,1,26,1,warm,2,model size MiB,0.47508716583251953
+flows,1,26,1,warm,2,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,3,analysis (routing + max-min),9.61
+flows,1,26,1,warm,3,graph isomorphism,0.34
+flows,1,26,1,warm,3,parameter extraction,0.16
+flows,1,26,1,warm,3,API payload construction,0.04
+flows,1,26,1,warm,3,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,3,local pipeline total (no HTTP),10.149999999999999
+flows,1,26,1,warm,3,wall-clock orchestrate(execute=False),82.04998500877991
+flows,1,26,1,warm,3,tracemalloc peak MiB,0.1294689178466797
+flows,1,26,1,warm,3,model size MiB,0.47508716583251953
+flows,1,26,1,warm,3,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,4,analysis (routing + max-min),9.56
+flows,1,26,1,warm,4,graph isomorphism,0.36
+flows,1,26,1,warm,4,parameter extraction,0.17
+flows,1,26,1,warm,4,API payload construction,0.05
+flows,1,26,1,warm,4,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,4,local pipeline total (no HTTP),10.14
+flows,1,26,1,warm,4,wall-clock orchestrate(execute=False),82.10548499482684
+flows,1,26,1,warm,4,tracemalloc peak MiB,0.12938499450683594
+flows,1,26,1,warm,4,model size MiB,0.47508716583251953
+flows,1,26,1,warm,4,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,5,analysis (routing + max-min),9.75
+flows,1,26,1,warm,5,graph isomorphism,0.35
+flows,1,26,1,warm,5,parameter extraction,0.17
+flows,1,26,1,warm,5,API payload construction,0.05
+flows,1,26,1,warm,5,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,5,local pipeline total (no HTTP),10.32
+flows,1,26,1,warm,5,wall-clock orchestrate(execute=False),82.45860700844787
+flows,1,26,1,warm,5,tracemalloc peak MiB,0.12916851043701172
+flows,1,26,1,warm,5,model size MiB,0.47508716583251953
+flows,1,26,1,warm,5,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,6,analysis (routing + max-min),9.64
+flows,1,26,1,warm,6,graph isomorphism,0.35
+flows,1,26,1,warm,6,parameter extraction,0.16
+flows,1,26,1,warm,6,API payload construction,0.04
+flows,1,26,1,warm,6,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,6,local pipeline total (no HTTP),10.190000000000001
+flows,1,26,1,warm,6,wall-clock orchestrate(execute=False),82.1346910088323
+flows,1,26,1,warm,6,tracemalloc peak MiB,0.12911033630371094
+flows,1,26,1,warm,6,model size MiB,0.47508716583251953
+flows,1,26,1,warm,6,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,7,analysis (routing + max-min),9.67
+flows,1,26,1,warm,7,graph isomorphism,0.35
+flows,1,26,1,warm,7,parameter extraction,0.17
+flows,1,26,1,warm,7,API payload construction,0.04
+flows,1,26,1,warm,7,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,7,local pipeline total (no HTTP),10.23
+flows,1,26,1,warm,7,wall-clock orchestrate(execute=False),82.33598800143227
+flows,1,26,1,warm,7,tracemalloc peak MiB,0.12923240661621094
+flows,1,26,1,warm,7,model size MiB,0.47508716583251953
+flows,1,26,1,warm,7,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,8,analysis (routing + max-min),9.58
+flows,1,26,1,warm,8,graph isomorphism,0.34
+flows,1,26,1,warm,8,parameter extraction,0.16
+flows,1,26,1,warm,8,API payload construction,0.04
+flows,1,26,1,warm,8,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,8,local pipeline total (no HTTP),10.12
+flows,1,26,1,warm,8,wall-clock orchestrate(execute=False),81.86698600184172
+flows,1,26,1,warm,8,tracemalloc peak MiB,0.12906455993652344
+flows,1,26,1,warm,8,model size MiB,0.47508716583251953
+flows,1,26,1,warm,8,xml size MiB,0.060011863708496094
+flows,1,26,1,warm,9,analysis (routing + max-min),9.59
+flows,1,26,1,warm,9,graph isomorphism,0.34
+flows,1,26,1,warm,9,parameter extraction,0.18
+flows,1,26,1,warm,9,API payload construction,0.05
+flows,1,26,1,warm,9,HTTP round-trip (concurrent),0.0
+flows,1,26,1,warm,9,local pipeline total (no HTTP),10.16
+flows,1,26,1,warm,9,wall-clock orchestrate(execute=False),81.95626598899253
+flows,1,26,1,warm,9,tracemalloc peak MiB,0.12906455993652344
+flows,1,26,1,warm,9,model size MiB,0.47508716583251953
+flows,1,26,1,warm,9,xml size MiB,0.060011863708496094
+flows,10,47,10,cold,0,analysis (routing + max-min),33.59
+flows,10,47,10,cold,0,graph isomorphism,9.55
+flows,10,47,10,cold,0,parameter extraction,0.61
+flows,10,47,10,cold,0,API payload construction,0.45
+flows,10,47,10,cold,0,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,0,local pipeline total (no HTTP),44.2
+flows,10,47,10,cold,0,wall-clock orchestrate(execute=False),117.5576160021592
+flows,10,47,10,cold,0,tracemalloc peak MiB,0.2888021469116211
+flows,10,47,10,cold,0,model size MiB,0.864466667175293
+flows,10,47,10,cold,0,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,1,analysis (routing + max-min),30.56
+flows,10,47,10,cold,1,graph isomorphism,9.54
+flows,10,47,10,cold,1,parameter extraction,0.6
+flows,10,47,10,cold,1,API payload construction,0.46
+flows,10,47,10,cold,1,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,1,local pipeline total (no HTTP),41.16
+flows,10,47,10,cold,1,wall-clock orchestrate(execute=False),114.45029199239798
+flows,10,47,10,cold,1,tracemalloc peak MiB,0.25852394104003906
+flows,10,47,10,cold,1,model size MiB,0.864466667175293
+flows,10,47,10,cold,1,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,2,analysis (routing + max-min),30.66
+flows,10,47,10,cold,2,graph isomorphism,9.57
+flows,10,47,10,cold,2,parameter extraction,0.59
+flows,10,47,10,cold,2,API payload construction,0.45
+flows,10,47,10,cold,2,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,2,local pipeline total (no HTTP),41.27
+flows,10,47,10,cold,2,wall-clock orchestrate(execute=False),114.88961300347
+flows,10,47,10,cold,2,tracemalloc peak MiB,0.25858020782470703
+flows,10,47,10,cold,2,model size MiB,0.864466667175293
+flows,10,47,10,cold,2,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,3,analysis (routing + max-min),30.63
+flows,10,47,10,cold,3,graph isomorphism,9.52
+flows,10,47,10,cold,3,parameter extraction,0.59
+flows,10,47,10,cold,3,API payload construction,0.46
+flows,10,47,10,cold,3,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,3,local pipeline total (no HTTP),41.199999999999996
+flows,10,47,10,cold,3,wall-clock orchestrate(execute=False),114.60291899857111
+flows,10,47,10,cold,3,tracemalloc peak MiB,0.25852394104003906
+flows,10,47,10,cold,3,model size MiB,0.864466667175293
+flows,10,47,10,cold,3,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,4,analysis (routing + max-min),30.84
+flows,10,47,10,cold,4,graph isomorphism,9.58
+flows,10,47,10,cold,4,parameter extraction,0.6
+flows,10,47,10,cold,4,API payload construction,0.45
+flows,10,47,10,cold,4,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,4,local pipeline total (no HTTP),41.47
+flows,10,47,10,cold,4,wall-clock orchestrate(execute=False),115.71520697907545
+flows,10,47,10,cold,4,tracemalloc peak MiB,0.25858020782470703
+flows,10,47,10,cold,4,model size MiB,0.864466667175293
+flows,10,47,10,cold,4,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,5,analysis (routing + max-min),30.5
+flows,10,47,10,cold,5,graph isomorphism,9.53
+flows,10,47,10,cold,5,parameter extraction,0.6
+flows,10,47,10,cold,5,API payload construction,0.46
+flows,10,47,10,cold,5,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,5,local pipeline total (no HTTP),41.089999999999996
+flows,10,47,10,cold,5,wall-clock orchestrate(execute=False),114.62596000637859
+flows,10,47,10,cold,5,tracemalloc peak MiB,0.25867652893066406
+flows,10,47,10,cold,5,model size MiB,0.864466667175293
+flows,10,47,10,cold,5,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,6,analysis (routing + max-min),30.59
+flows,10,47,10,cold,6,graph isomorphism,9.53
+flows,10,47,10,cold,6,parameter extraction,0.62
+flows,10,47,10,cold,6,API payload construction,0.44
+flows,10,47,10,cold,6,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,6,local pipeline total (no HTTP),41.18
+flows,10,47,10,cold,6,wall-clock orchestrate(execute=False),115.1628389779944
+flows,10,47,10,cold,6,tracemalloc peak MiB,0.25858020782470703
+flows,10,47,10,cold,6,model size MiB,0.864466667175293
+flows,10,47,10,cold,6,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,7,analysis (routing + max-min),30.55
+flows,10,47,10,cold,7,graph isomorphism,9.57
+flows,10,47,10,cold,7,parameter extraction,0.62
+flows,10,47,10,cold,7,API payload construction,0.44
+flows,10,47,10,cold,7,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,7,local pipeline total (no HTTP),41.18
+flows,10,47,10,cold,7,wall-clock orchestrate(execute=False),114.87576499348506
+flows,10,47,10,cold,7,tracemalloc peak MiB,0.2584676742553711
+flows,10,47,10,cold,7,model size MiB,0.864466667175293
+flows,10,47,10,cold,7,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,8,analysis (routing + max-min),30.69
+flows,10,47,10,cold,8,graph isomorphism,9.55
+flows,10,47,10,cold,8,parameter extraction,0.62
+flows,10,47,10,cold,8,API payload construction,0.46
+flows,10,47,10,cold,8,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,8,local pipeline total (no HTTP),41.32
+flows,10,47,10,cold,8,wall-clock orchestrate(execute=False),115.83001201506704
+flows,10,47,10,cold,8,tracemalloc peak MiB,0.25858020782470703
+flows,10,47,10,cold,8,model size MiB,0.864466667175293
+flows,10,47,10,cold,8,xml size MiB,0.11190414428710938
+flows,10,47,10,cold,9,analysis (routing + max-min),30.53
+flows,10,47,10,cold,9,graph isomorphism,9.53
+flows,10,47,10,cold,9,parameter extraction,0.58
+flows,10,47,10,cold,9,API payload construction,0.44
+flows,10,47,10,cold,9,HTTP round-trip (concurrent),0.0
+flows,10,47,10,cold,9,local pipeline total (no HTTP),41.08
+flows,10,47,10,cold,9,wall-clock orchestrate(execute=False),114.8369470029138
+flows,10,47,10,cold,9,tracemalloc peak MiB,0.25858020782470703
+flows,10,47,10,cold,9,model size MiB,0.864466667175293
+flows,10,47,10,cold,9,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,0,analysis (routing + max-min),21.97
+flows,10,47,10,warm,0,graph isomorphism,0.57
+flows,10,47,10,warm,0,parameter extraction,0.56
+flows,10,47,10,warm,0,API payload construction,0.4
+flows,10,47,10,warm,0,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,0,local pipeline total (no HTTP),23.5
+flows,10,47,10,warm,0,wall-clock orchestrate(execute=False),96.46899401559494
+flows,10,47,10,warm,0,tracemalloc peak MiB,0.19873428344726562
+flows,10,47,10,warm,0,model size MiB,0.864466667175293
+flows,10,47,10,warm,0,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,1,analysis (routing + max-min),21.4
+flows,10,47,10,warm,1,graph isomorphism,0.58
+flows,10,47,10,warm,1,parameter extraction,0.58
+flows,10,47,10,warm,1,API payload construction,0.39
+flows,10,47,10,warm,1,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,1,local pipeline total (no HTTP),22.95
+flows,10,47,10,warm,1,wall-clock orchestrate(execute=False),95.84001600160263
+flows,10,47,10,warm,1,tracemalloc peak MiB,0.19948196411132812
+flows,10,47,10,warm,1,model size MiB,0.864466667175293
+flows,10,47,10,warm,1,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,2,analysis (routing + max-min),21.65
+flows,10,47,10,warm,2,graph isomorphism,0.55
+flows,10,47,10,warm,2,parameter extraction,0.56
+flows,10,47,10,warm,2,API payload construction,0.39
+flows,10,47,10,warm,2,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,2,local pipeline total (no HTTP),23.15
+flows,10,47,10,warm,2,wall-clock orchestrate(execute=False),96.18584197596647
+flows,10,47,10,warm,2,tracemalloc peak MiB,0.19963455200195312
+flows,10,47,10,warm,2,model size MiB,0.864466667175293
+flows,10,47,10,warm,2,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,3,analysis (routing + max-min),21.41
+flows,10,47,10,warm,3,graph isomorphism,0.57
+flows,10,47,10,warm,3,parameter extraction,0.57
+flows,10,47,10,warm,3,API payload construction,0.39
+flows,10,47,10,warm,3,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,3,local pipeline total (no HTTP),22.94
+flows,10,47,10,warm,3,wall-clock orchestrate(execute=False),95.36825100076385
+flows,10,47,10,warm,3,tracemalloc peak MiB,0.19948196411132812
+flows,10,47,10,warm,3,model size MiB,0.864466667175293
+flows,10,47,10,warm,3,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,4,analysis (routing + max-min),21.51
+flows,10,47,10,warm,4,graph isomorphism,0.59
+flows,10,47,10,warm,4,parameter extraction,0.58
+flows,10,47,10,warm,4,API payload construction,0.41
+flows,10,47,10,warm,4,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,4,local pipeline total (no HTTP),23.09
+flows,10,47,10,warm,4,wall-clock orchestrate(execute=False),95.825911994325
+flows,10,47,10,warm,4,tracemalloc peak MiB,0.19948196411132812
+flows,10,47,10,warm,4,model size MiB,0.864466667175293
+flows,10,47,10,warm,4,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,5,analysis (routing + max-min),21.38
+flows,10,47,10,warm,5,graph isomorphism,0.57
+flows,10,47,10,warm,5,parameter extraction,0.58
+flows,10,47,10,warm,5,API payload construction,0.39
+flows,10,47,10,warm,5,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,5,local pipeline total (no HTTP),22.919999999999998
+flows,10,47,10,warm,5,wall-clock orchestrate(execute=False),95.69283601013012
+flows,10,47,10,warm,5,tracemalloc peak MiB,0.19942569732666016
+flows,10,47,10,warm,5,model size MiB,0.864466667175293
+flows,10,47,10,warm,5,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,6,analysis (routing + max-min),21.64
+flows,10,47,10,warm,6,graph isomorphism,0.57
+flows,10,47,10,warm,6,parameter extraction,0.58
+flows,10,47,10,warm,6,API payload construction,0.39
+flows,10,47,10,warm,6,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,6,local pipeline total (no HTTP),23.18
+flows,10,47,10,warm,6,wall-clock orchestrate(execute=False),96.99073698720895
+flows,10,47,10,warm,6,tracemalloc peak MiB,0.19942569732666016
+flows,10,47,10,warm,6,model size MiB,0.864466667175293
+flows,10,47,10,warm,6,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,7,analysis (routing + max-min),21.46
+flows,10,47,10,warm,7,graph isomorphism,0.59
+flows,10,47,10,warm,7,parameter extraction,0.56
+flows,10,47,10,warm,7,API payload construction,0.39
+flows,10,47,10,warm,7,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,7,local pipeline total (no HTTP),23.0
+flows,10,47,10,warm,7,wall-clock orchestrate(execute=False),95.529793004971
+flows,10,47,10,warm,7,tracemalloc peak MiB,0.19963455200195312
+flows,10,47,10,warm,7,model size MiB,0.864466667175293
+flows,10,47,10,warm,7,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,8,analysis (routing + max-min),21.39
+flows,10,47,10,warm,8,graph isomorphism,0.57
+flows,10,47,10,warm,8,parameter extraction,0.57
+flows,10,47,10,warm,8,API payload construction,0.39
+flows,10,47,10,warm,8,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,8,local pipeline total (no HTTP),22.92
+flows,10,47,10,warm,8,wall-clock orchestrate(execute=False),95.35275198868476
+flows,10,47,10,warm,8,tracemalloc peak MiB,0.19948196411132812
+flows,10,47,10,warm,8,model size MiB,0.864466667175293
+flows,10,47,10,warm,8,xml size MiB,0.11190414428710938
+flows,10,47,10,warm,9,analysis (routing + max-min),21.42
+flows,10,47,10,warm,9,graph isomorphism,0.57
+flows,10,47,10,warm,9,parameter extraction,0.57
+flows,10,47,10,warm,9,API payload construction,0.39
+flows,10,47,10,warm,9,HTTP round-trip (concurrent),0.0
+flows,10,47,10,warm,9,local pipeline total (no HTTP),22.950000000000003
+flows,10,47,10,warm,9,wall-clock orchestrate(execute=False),95.46857999521308
+flows,10,47,10,warm,9,tracemalloc peak MiB,0.19948196411132812
+flows,10,47,10,warm,9,model size MiB,0.864466667175293
+flows,10,47,10,warm,9,xml size MiB,0.11190414428710938
+flows,50,167,50,cold,0,analysis (routing + max-min),266.96
+flows,50,167,50,cold,0,graph isomorphism,88.9
+flows,50,167,50,cold,0,parameter extraction,3.4
+flows,50,167,50,cold,0,API payload construction,2.21
+flows,50,167,50,cold,0,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,0,local pipeline total (no HTTP),361.46999999999997
+flows,50,167,50,cold,0,wall-clock orchestrate(execute=False),438.1057449791115
+flows,50,167,50,cold,0,tracemalloc peak MiB,0.7999515533447266
+flows,50,167,50,cold,0,model size MiB,3.114499092102051
+flows,50,167,50,cold,0,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,1,analysis (routing + max-min),253.62
+flows,50,167,50,cold,1,graph isomorphism,89.31
+flows,50,167,50,cold,1,parameter extraction,3.39
+flows,50,167,50,cold,1,API payload construction,2.18
+flows,50,167,50,cold,1,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,1,local pipeline total (no HTTP),348.5
+flows,50,167,50,cold,1,wall-clock orchestrate(execute=False),427.15014700661413
+flows,50,167,50,cold,1,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,1,model size MiB,3.114499092102051
+flows,50,167,50,cold,1,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,2,analysis (routing + max-min),252.86
+flows,50,167,50,cold,2,graph isomorphism,89.57
+flows,50,167,50,cold,2,parameter extraction,3.54
+flows,50,167,50,cold,2,API payload construction,2.2
+flows,50,167,50,cold,2,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,2,local pipeline total (no HTTP),348.17
+flows,50,167,50,cold,2,wall-clock orchestrate(execute=False),433.26908399467357
+flows,50,167,50,cold,2,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,2,model size MiB,3.114499092102051
+flows,50,167,50,cold,2,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,3,analysis (routing + max-min),269.07
+flows,50,167,50,cold,3,graph isomorphism,89.49
+flows,50,167,50,cold,3,parameter extraction,3.45
+flows,50,167,50,cold,3,API payload construction,2.2
+flows,50,167,50,cold,3,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,3,local pipeline total (no HTTP),364.21
+flows,50,167,50,cold,3,wall-clock orchestrate(execute=False),443.2011829921976
+flows,50,167,50,cold,3,tracemalloc peak MiB,0.8028125762939453
+flows,50,167,50,cold,3,model size MiB,3.114499092102051
+flows,50,167,50,cold,3,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,4,analysis (routing + max-min),252.24
+flows,50,167,50,cold,4,graph isomorphism,89.48
+flows,50,167,50,cold,4,parameter extraction,3.5
+flows,50,167,50,cold,4,API payload construction,2.21
+flows,50,167,50,cold,4,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,4,local pipeline total (no HTTP),347.43
+flows,50,167,50,cold,4,wall-clock orchestrate(execute=False),423.6398310167715
+flows,50,167,50,cold,4,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,4,model size MiB,3.114499092102051
+flows,50,167,50,cold,4,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,5,analysis (routing + max-min),252.93
+flows,50,167,50,cold,5,graph isomorphism,90.81
+flows,50,167,50,cold,5,parameter extraction,3.46
+flows,50,167,50,cold,5,API payload construction,2.21
+flows,50,167,50,cold,5,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,5,local pipeline total (no HTTP),349.41
+flows,50,167,50,cold,5,wall-clock orchestrate(execute=False),425.84390699630603
+flows,50,167,50,cold,5,tracemalloc peak MiB,0.7371768951416016
+flows,50,167,50,cold,5,model size MiB,3.114499092102051
+flows,50,167,50,cold,5,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,6,analysis (routing + max-min),253.75
+flows,50,167,50,cold,6,graph isomorphism,89.56
+flows,50,167,50,cold,6,parameter extraction,3.34
+flows,50,167,50,cold,6,API payload construction,2.21
+flows,50,167,50,cold,6,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,6,local pipeline total (no HTTP),348.86
+flows,50,167,50,cold,6,wall-clock orchestrate(execute=False),425.44884502422065
+flows,50,167,50,cold,6,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,6,model size MiB,3.114499092102051
+flows,50,167,50,cold,6,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,7,analysis (routing + max-min),253.5
+flows,50,167,50,cold,7,graph isomorphism,92.01
+flows,50,167,50,cold,7,parameter extraction,3.56
+flows,50,167,50,cold,7,API payload construction,2.23
+flows,50,167,50,cold,7,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,7,local pipeline total (no HTTP),351.3
+flows,50,167,50,cold,7,wall-clock orchestrate(execute=False),428.07173597975634
+flows,50,167,50,cold,7,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,7,model size MiB,3.114499092102051
+flows,50,167,50,cold,7,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,8,analysis (routing + max-min),253.92
+flows,50,167,50,cold,8,graph isomorphism,90.08
+flows,50,167,50,cold,8,parameter extraction,3.37
+flows,50,167,50,cold,8,API payload construction,2.26
+flows,50,167,50,cold,8,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,8,local pipeline total (no HTTP),349.63
+flows,50,167,50,cold,8,wall-clock orchestrate(execute=False),426.4113270037342
+flows,50,167,50,cold,8,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,8,model size MiB,3.114499092102051
+flows,50,167,50,cold,8,xml size MiB,0.4102621078491211
+flows,50,167,50,cold,9,analysis (routing + max-min),252.89
+flows,50,167,50,cold,9,graph isomorphism,89.91
+flows,50,167,50,cold,9,parameter extraction,3.4
+flows,50,167,50,cold,9,API payload construction,2.23
+flows,50,167,50,cold,9,HTTP round-trip (concurrent),0.0
+flows,50,167,50,cold,9,local pipeline total (no HTTP),348.43
+flows,50,167,50,cold,9,wall-clock orchestrate(execute=False),424.98178902314976
+flows,50,167,50,cold,9,tracemalloc peak MiB,0.7370243072509766
+flows,50,167,50,cold,9,model size MiB,3.114499092102051
+flows,50,167,50,cold,9,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,0,analysis (routing + max-min),183.88
+flows,50,167,50,warm,0,graph isomorphism,2.06
+flows,50,167,50,warm,0,parameter extraction,3.28
+flows,50,167,50,warm,0,API payload construction,2.41
+flows,50,167,50,warm,0,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,0,local pipeline total (no HTTP),191.63
+flows,50,167,50,warm,0,wall-clock orchestrate(execute=False),267.8802419977728
+flows,50,167,50,warm,0,tracemalloc peak MiB,0.6518335342407227
+flows,50,167,50,warm,0,model size MiB,3.114499092102051
+flows,50,167,50,warm,0,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,1,analysis (routing + max-min),164.11
+flows,50,167,50,warm,1,graph isomorphism,1.95
+flows,50,167,50,warm,1,parameter extraction,3.12
+flows,50,167,50,warm,1,API payload construction,2.38
+flows,50,167,50,warm,1,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,1,local pipeline total (no HTTP),171.56
+flows,50,167,50,warm,1,wall-clock orchestrate(execute=False),246.7873179994058
+flows,50,167,50,warm,1,tracemalloc peak MiB,0.6483926773071289
+flows,50,167,50,warm,1,model size MiB,3.114499092102051
+flows,50,167,50,warm,1,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,2,analysis (routing + max-min),168.53
+flows,50,167,50,warm,2,graph isomorphism,2.0
+flows,50,167,50,warm,2,parameter extraction,3.14
+flows,50,167,50,warm,2,API payload construction,2.38
+flows,50,167,50,warm,2,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,2,local pipeline total (no HTTP),176.05
+flows,50,167,50,warm,2,wall-clock orchestrate(execute=False),251.73370901029557
+flows,50,167,50,warm,2,tracemalloc peak MiB,0.6485452651977539
+flows,50,167,50,warm,2,model size MiB,3.114499092102051
+flows,50,167,50,warm,2,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,3,analysis (routing + max-min),164.28
+flows,50,167,50,warm,3,graph isomorphism,2.01
+flows,50,167,50,warm,3,parameter extraction,3.21
+flows,50,167,50,warm,3,API payload construction,2.41
+flows,50,167,50,warm,3,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,3,local pipeline total (no HTTP),171.91
+flows,50,167,50,warm,3,wall-clock orchestrate(execute=False),247.0353789976798
+flows,50,167,50,warm,3,tracemalloc peak MiB,0.6483926773071289
+flows,50,167,50,warm,3,model size MiB,3.114499092102051
+flows,50,167,50,warm,3,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,4,analysis (routing + max-min),163.94
+flows,50,167,50,warm,4,graph isomorphism,2.0
+flows,50,167,50,warm,4,parameter extraction,3.13
+flows,50,167,50,warm,4,API payload construction,2.36
+flows,50,167,50,warm,4,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,4,local pipeline total (no HTTP),171.43
+flows,50,167,50,warm,4,wall-clock orchestrate(execute=False),247.79381600092165
+flows,50,167,50,warm,4,tracemalloc peak MiB,0.6483926773071289
+flows,50,167,50,warm,4,model size MiB,3.114499092102051
+flows,50,167,50,warm,4,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,5,analysis (routing + max-min),163.01
+flows,50,167,50,warm,5,graph isomorphism,1.98
+flows,50,167,50,warm,5,parameter extraction,3.12
+flows,50,167,50,warm,5,API payload construction,2.34
+flows,50,167,50,warm,5,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,5,local pipeline total (no HTTP),170.45
+flows,50,167,50,warm,5,wall-clock orchestrate(execute=False),245.473443006631
+flows,50,167,50,warm,5,tracemalloc peak MiB,0.6483926773071289
+flows,50,167,50,warm,5,model size MiB,3.114499092102051
+flows,50,167,50,warm,5,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,6,analysis (routing + max-min),163.14
+flows,50,167,50,warm,6,graph isomorphism,1.97
+flows,50,167,50,warm,6,parameter extraction,3.13
+flows,50,167,50,warm,6,API payload construction,2.44
+flows,50,167,50,warm,6,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,6,local pipeline total (no HTTP),170.67999999999998
+flows,50,167,50,warm,6,wall-clock orchestrate(execute=False),246.25158100388944
+flows,50,167,50,warm,6,tracemalloc peak MiB,0.6483926773071289
+flows,50,167,50,warm,6,model size MiB,3.114499092102051
+flows,50,167,50,warm,6,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,7,analysis (routing + max-min),165.92
+flows,50,167,50,warm,7,graph isomorphism,1.99
+flows,50,167,50,warm,7,parameter extraction,3.19
+flows,50,167,50,warm,7,API payload construction,2.35
+flows,50,167,50,warm,7,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,7,local pipeline total (no HTTP),173.45
+flows,50,167,50,warm,7,wall-clock orchestrate(execute=False),250.73605898069218
+flows,50,167,50,warm,7,tracemalloc peak MiB,0.6485452651977539
+flows,50,167,50,warm,7,model size MiB,3.114499092102051
+flows,50,167,50,warm,7,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,8,analysis (routing + max-min),164.16
+flows,50,167,50,warm,8,graph isomorphism,1.96
+flows,50,167,50,warm,8,parameter extraction,3.14
+flows,50,167,50,warm,8,API payload construction,2.39
+flows,50,167,50,warm,8,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,8,local pipeline total (no HTTP),171.65
+flows,50,167,50,warm,8,wall-clock orchestrate(execute=False),246.87371600884944
+flows,50,167,50,warm,8,tracemalloc peak MiB,0.6484193801879883
+flows,50,167,50,warm,8,model size MiB,3.114499092102051
+flows,50,167,50,warm,8,xml size MiB,0.4102621078491211
+flows,50,167,50,warm,9,analysis (routing + max-min),164.44
+flows,50,167,50,warm,9,graph isomorphism,1.96
+flows,50,167,50,warm,9,parameter extraction,3.12
+flows,50,167,50,warm,9,API payload construction,2.34
+flows,50,167,50,warm,9,HTTP round-trip (concurrent),0.0
+flows,50,167,50,warm,9,local pipeline total (no HTTP),171.85999999999999
+flows,50,167,50,warm,9,wall-clock orchestrate(execute=False),249.0882730053272
+flows,50,167,50,warm,9,tracemalloc peak MiB,0.6484193801879883
+flows,50,167,50,warm,9,model size MiB,3.114499092102051
+flows,50,167,50,warm,9,xml size MiB,0.4102621078491211
+flows,100,317,100,cold,0,analysis (routing + max-min),881.41
+flows,100,317,100,cold,0,graph isomorphism,310.06
+flows,100,317,100,cold,0,parameter extraction,7.67
+flows,100,317,100,cold,0,API payload construction,4.75
+flows,100,317,100,cold,0,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,0,local pipeline total (no HTTP),1203.8899999999999
+flows,100,317,100,cold,0,wall-clock orchestrate(execute=False),1285.353726008907
+flows,100,317,100,cold,0,tracemalloc peak MiB,1.3327836990356445
+flows,100,317,100,cold,0,model size MiB,5.958322525024414
+flows,100,317,100,cold,0,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,1,analysis (routing + max-min),871.95
+flows,100,317,100,cold,1,graph isomorphism,334.08
+flows,100,317,100,cold,1,parameter extraction,7.65
+flows,100,317,100,cold,1,API payload construction,4.58
+flows,100,317,100,cold,1,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,1,local pipeline total (no HTTP),1218.26
+flows,100,317,100,cold,1,wall-clock orchestrate(execute=False),1297.8544130164664
+flows,100,317,100,cold,1,tracemalloc peak MiB,1.3088579177856445
+flows,100,317,100,cold,1,model size MiB,5.958322525024414
+flows,100,317,100,cold,1,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,2,analysis (routing + max-min),896.93
+flows,100,317,100,cold,2,graph isomorphism,313.43
+flows,100,317,100,cold,2,parameter extraction,8.03
+flows,100,317,100,cold,2,API payload construction,4.61
+flows,100,317,100,cold,2,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,2,local pipeline total (no HTTP),1223.0
+flows,100,317,100,cold,2,wall-clock orchestrate(execute=False),1303.2300939958077
+flows,100,317,100,cold,2,tracemalloc peak MiB,1.3197708129882812
+flows,100,317,100,cold,2,model size MiB,5.958322525024414
+flows,100,317,100,cold,2,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,3,analysis (routing + max-min),875.11
+flows,100,317,100,cold,3,graph isomorphism,300.6
+flows,100,317,100,cold,3,parameter extraction,7.43
+flows,100,317,100,cold,3,API payload construction,4.56
+flows,100,317,100,cold,3,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,3,local pipeline total (no HTTP),1187.7
+flows,100,317,100,cold,3,wall-clock orchestrate(execute=False),1268.0052000214346
+flows,100,317,100,cold,3,tracemalloc peak MiB,1.3907394409179688
+flows,100,317,100,cold,3,model size MiB,5.958322525024414
+flows,100,317,100,cold,3,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,4,analysis (routing + max-min),907.98
+flows,100,317,100,cold,4,graph isomorphism,312.78
+flows,100,317,100,cold,4,parameter extraction,7.62
+flows,100,317,100,cold,4,API payload construction,4.52
+flows,100,317,100,cold,4,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,4,local pipeline total (no HTTP),1232.9
+flows,100,317,100,cold,4,wall-clock orchestrate(execute=False),1313.9633059909102
+flows,100,317,100,cold,4,tracemalloc peak MiB,1.394195556640625
+flows,100,317,100,cold,4,model size MiB,5.958322525024414
+flows,100,317,100,cold,4,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,5,analysis (routing + max-min),890.58
+flows,100,317,100,cold,5,graph isomorphism,312.04
+flows,100,317,100,cold,5,parameter extraction,7.51
+flows,100,317,100,cold,5,API payload construction,4.55
+flows,100,317,100,cold,5,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,5,local pipeline total (no HTTP),1214.68
+flows,100,317,100,cold,5,wall-clock orchestrate(execute=False),1298.1155180023052
+flows,100,317,100,cold,5,tracemalloc peak MiB,1.3914308547973633
+flows,100,317,100,cold,5,model size MiB,5.958322525024414
+flows,100,317,100,cold,5,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,6,analysis (routing + max-min),900.05
+flows,100,317,100,cold,6,graph isomorphism,314.74
+flows,100,317,100,cold,6,parameter extraction,8.1
+flows,100,317,100,cold,6,API payload construction,5.18
+flows,100,317,100,cold,6,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,6,local pipeline total (no HTTP),1228.07
+flows,100,317,100,cold,6,wall-clock orchestrate(execute=False),1311.489432991948
+flows,100,317,100,cold,6,tracemalloc peak MiB,1.391265869140625
+flows,100,317,100,cold,6,model size MiB,5.958322525024414
+flows,100,317,100,cold,6,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,7,analysis (routing + max-min),883.38
+flows,100,317,100,cold,7,graph isomorphism,317.87
+flows,100,317,100,cold,7,parameter extraction,9.14
+flows,100,317,100,cold,7,API payload construction,4.62
+flows,100,317,100,cold,7,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,7,local pipeline total (no HTTP),1215.01
+flows,100,317,100,cold,7,wall-clock orchestrate(execute=False),1297.4129950162023
+flows,100,317,100,cold,7,tracemalloc peak MiB,1.3089141845703125
+flows,100,317,100,cold,7,model size MiB,5.958322525024414
+flows,100,317,100,cold,7,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,8,analysis (routing + max-min),894.68
+flows,100,317,100,cold,8,graph isomorphism,309.63
+flows,100,317,100,cold,8,parameter extraction,7.75
+flows,100,317,100,cold,8,API payload construction,4.63
+flows,100,317,100,cold,8,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,8,local pipeline total (no HTTP),1216.69
+flows,100,317,100,cold,8,wall-clock orchestrate(execute=False),1298.784793005325
+flows,100,317,100,cold,8,tracemalloc peak MiB,1.3197708129882812
+flows,100,317,100,cold,8,model size MiB,5.958322525024414
+flows,100,317,100,cold,8,xml size MiB,0.7832450866699219
+flows,100,317,100,cold,9,analysis (routing + max-min),876.26
+flows,100,317,100,cold,9,graph isomorphism,299.28
+flows,100,317,100,cold,9,parameter extraction,7.46
+flows,100,317,100,cold,9,API payload construction,4.56
+flows,100,317,100,cold,9,HTTP round-trip (concurrent),0.0
+flows,100,317,100,cold,9,local pipeline total (no HTTP),1187.56
+flows,100,317,100,cold,9,wall-clock orchestrate(execute=False),1267.7845849830192
+flows,100,317,100,cold,9,tracemalloc peak MiB,1.3907394409179688
+flows,100,317,100,cold,9,model size MiB,5.958322525024414
+flows,100,317,100,cold,9,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,0,analysis (routing + max-min),555.77
+flows,100,317,100,warm,0,graph isomorphism,4.22
+flows,100,317,100,warm,0,parameter extraction,7.29
+flows,100,317,100,warm,0,API payload construction,4.71
+flows,100,317,100,warm,0,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,0,local pipeline total (no HTTP),571.99
+flows,100,317,100,warm,0,wall-clock orchestrate(execute=False),653.7017140071839
+flows,100,317,100,warm,0,tracemalloc peak MiB,1.2053136825561523
+flows,100,317,100,warm,0,model size MiB,5.958322525024414
+flows,100,317,100,warm,0,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,1,analysis (routing + max-min),537.58
+flows,100,317,100,warm,1,graph isomorphism,3.82
+flows,100,317,100,warm,1,parameter extraction,7.34
+flows,100,317,100,warm,1,API payload construction,4.8
+flows,100,317,100,warm,1,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,1,local pipeline total (no HTTP),553.5400000000001
+flows,100,317,100,warm,1,wall-clock orchestrate(execute=False),634.9462750076782
+flows,100,317,100,warm,1,tracemalloc peak MiB,1.2243337631225586
+flows,100,317,100,warm,1,model size MiB,5.958322525024414
+flows,100,317,100,warm,1,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,2,analysis (routing + max-min),527.79
+flows,100,317,100,warm,2,graph isomorphism,3.88
+flows,100,317,100,warm,2,parameter extraction,7.1
+flows,100,317,100,warm,2,API payload construction,4.71
+flows,100,317,100,warm,2,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,2,local pipeline total (no HTTP),543.48
+flows,100,317,100,warm,2,wall-clock orchestrate(execute=False),622.4375090096146
+flows,100,317,100,warm,2,tracemalloc peak MiB,1.212813377380371
+flows,100,317,100,warm,2,model size MiB,5.958322525024414
+flows,100,317,100,warm,2,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,3,analysis (routing + max-min),520.42
+flows,100,317,100,warm,3,graph isomorphism,3.83
+flows,100,317,100,warm,3,parameter extraction,6.87
+flows,100,317,100,warm,3,API payload construction,4.63
+flows,100,317,100,warm,3,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,3,local pipeline total (no HTTP),535.75
+flows,100,317,100,warm,3,wall-clock orchestrate(execute=False),615.917544986587
+flows,100,317,100,warm,3,tracemalloc peak MiB,1.212660789489746
+flows,100,317,100,warm,3,model size MiB,5.958322525024414
+flows,100,317,100,warm,3,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,4,analysis (routing + max-min),521.11
+flows,100,317,100,warm,4,graph isomorphism,13.1
+flows,100,317,100,warm,4,parameter extraction,6.79
+flows,100,317,100,warm,4,API payload construction,4.43
+flows,100,317,100,warm,4,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,4,local pipeline total (no HTTP),545.4300000000001
+flows,100,317,100,warm,4,wall-clock orchestrate(execute=False),624.0067199978512
+flows,100,317,100,warm,4,tracemalloc peak MiB,1.212660789489746
+flows,100,317,100,warm,4,model size MiB,5.958322525024414
+flows,100,317,100,warm,4,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,5,analysis (routing + max-min),592.26
+flows,100,317,100,warm,5,graph isomorphism,3.97
+flows,100,317,100,warm,5,parameter extraction,7.1
+flows,100,317,100,warm,5,API payload construction,4.56
+flows,100,317,100,warm,5,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,5,local pipeline total (no HTTP),607.89
+flows,100,317,100,warm,5,wall-clock orchestrate(execute=False),686.3194939796813
+flows,100,317,100,warm,5,tracemalloc peak MiB,1.2485008239746094
+flows,100,317,100,warm,5,model size MiB,5.958322525024414
+flows,100,317,100,warm,5,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,6,analysis (routing + max-min),530.08
+flows,100,317,100,warm,6,graph isomorphism,3.8
+flows,100,317,100,warm,6,parameter extraction,7.0
+flows,100,317,100,warm,6,API payload construction,4.56
+flows,100,317,100,warm,6,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,6,local pipeline total (no HTTP),545.44
+flows,100,317,100,warm,6,wall-clock orchestrate(execute=False),628.3438680111431
+flows,100,317,100,warm,6,tracemalloc peak MiB,1.2126045227050781
+flows,100,317,100,warm,6,model size MiB,5.958322525024414
+flows,100,317,100,warm,6,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,7,analysis (routing + max-min),533.97
+flows,100,317,100,warm,7,graph isomorphism,3.76
+flows,100,317,100,warm,7,parameter extraction,6.92
+flows,100,317,100,warm,7,API payload construction,4.62
+flows,100,317,100,warm,7,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,7,local pipeline total (no HTTP),549.27
+flows,100,317,100,warm,7,wall-clock orchestrate(execute=False),628.4477459848858
+flows,100,317,100,warm,7,tracemalloc peak MiB,1.212813377380371
+flows,100,317,100,warm,7,model size MiB,5.958322525024414
+flows,100,317,100,warm,7,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,8,analysis (routing + max-min),520.46
+flows,100,317,100,warm,8,graph isomorphism,13.38
+flows,100,317,100,warm,8,parameter extraction,6.98
+flows,100,317,100,warm,8,API payload construction,4.61
+flows,100,317,100,warm,8,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,8,local pipeline total (no HTTP),545.4300000000001
+flows,100,317,100,warm,8,wall-clock orchestrate(execute=False),624.1010660014581
+flows,100,317,100,warm,8,tracemalloc peak MiB,1.212660789489746
+flows,100,317,100,warm,8,model size MiB,5.958322525024414
+flows,100,317,100,warm,8,xml size MiB,0.7832450866699219
+flows,100,317,100,warm,9,analysis (routing + max-min),580.35
+flows,100,317,100,warm,9,graph isomorphism,3.91
+flows,100,317,100,warm,9,parameter extraction,7.04
+flows,100,317,100,warm,9,API payload construction,4.55
+flows,100,317,100,warm,9,HTTP round-trip (concurrent),0.0
+flows,100,317,100,warm,9,local pipeline total (no HTTP),595.85
+flows,100,317,100,warm,9,wall-clock orchestrate(execute=False),674.6162240160629
+flows,100,317,100,warm,9,tracemalloc peak MiB,1.2485570907592773
+flows,100,317,100,warm,9,model size MiB,5.958322525024414
+flows,100,317,100,warm,9,xml size MiB,0.7832450866699219
+flows,200,617,200,cold,0,analysis (routing + max-min),3140.62
+flows,200,617,200,cold,0,graph isomorphism,1126.93
+flows,200,617,200,cold,0,parameter extraction,16.88
+flows,200,617,200,cold,0,API payload construction,9.55
+flows,200,617,200,cold,0,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,0,local pipeline total (no HTTP),4293.98
+flows,200,617,200,cold,0,wall-clock orchestrate(execute=False),4383.280519978143
+flows,200,617,200,cold,0,tracemalloc peak MiB,2.5889463424682617
+flows,200,617,200,cold,0,model size MiB,11.655391693115234
+flows,200,617,200,cold,0,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,1,analysis (routing + max-min),3143.68
+flows,200,617,200,cold,1,graph isomorphism,1129.65
+flows,200,617,200,cold,1,parameter extraction,16.68
+flows,200,617,200,cold,1,API payload construction,9.25
+flows,200,617,200,cold,1,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,1,local pipeline total (no HTTP),4299.26
+flows,200,617,200,cold,1,wall-clock orchestrate(execute=False),4390.004826011136
+flows,200,617,200,cold,1,tracemalloc peak MiB,2.585810661315918
+flows,200,617,200,cold,1,model size MiB,11.655391693115234
+flows,200,617,200,cold,1,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,2,analysis (routing + max-min),3132.05
+flows,200,617,200,cold,2,graph isomorphism,1128.0
+flows,200,617,200,cold,2,parameter extraction,16.7
+flows,200,617,200,cold,2,API payload construction,20.77
+flows,200,617,200,cold,2,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,2,local pipeline total (no HTTP),4297.52
+flows,200,617,200,cold,2,wall-clock orchestrate(execute=False),4386.151775019243
+flows,200,617,200,cold,2,tracemalloc peak MiB,2.585810661315918
+flows,200,617,200,cold,2,model size MiB,11.655391693115234
+flows,200,617,200,cold,2,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,3,analysis (routing + max-min),3149.51
+flows,200,617,200,cold,3,graph isomorphism,1137.84
+flows,200,617,200,cold,3,parameter extraction,16.69
+flows,200,617,200,cold,3,API payload construction,9.81
+flows,200,617,200,cold,3,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,3,local pipeline total (no HTTP),4313.85
+flows,200,617,200,cold,3,wall-clock orchestrate(execute=False),4401.774486002978
+flows,200,617,200,cold,3,tracemalloc peak MiB,2.5884885787963867
+flows,200,617,200,cold,3,model size MiB,11.655391693115234
+flows,200,617,200,cold,3,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,4,analysis (routing + max-min),3115.94
+flows,200,617,200,cold,4,graph isomorphism,1117.59
+flows,200,617,200,cold,4,parameter extraction,16.93
+flows,200,617,200,cold,4,API payload construction,9.3
+flows,200,617,200,cold,4,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,4,local pipeline total (no HTTP),4259.76
+flows,200,617,200,cold,4,wall-clock orchestrate(execute=False),4349.509940017015
+flows,200,617,200,cold,4,tracemalloc peak MiB,2.585879325866699
+flows,200,617,200,cold,4,model size MiB,11.655391693115234
+flows,200,617,200,cold,4,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,5,analysis (routing + max-min),3126.23
+flows,200,617,200,cold,5,graph isomorphism,1115.3
+flows,200,617,200,cold,5,parameter extraction,16.88
+flows,200,617,200,cold,5,API payload construction,20.79
+flows,200,617,200,cold,5,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,5,local pipeline total (no HTTP),4279.2
+flows,200,617,200,cold,5,wall-clock orchestrate(execute=False),4368.023285991512
+flows,200,617,200,cold,5,tracemalloc peak MiB,2.585906982421875
+flows,200,617,200,cold,5,model size MiB,11.655391693115234
+flows,200,617,200,cold,5,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,6,analysis (routing + max-min),3132.94
+flows,200,617,200,cold,6,graph isomorphism,1128.23
+flows,200,617,200,cold,6,parameter extraction,16.72
+flows,200,617,200,cold,6,API payload construction,9.88
+flows,200,617,200,cold,6,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,6,local pipeline total (no HTTP),4287.77
+flows,200,617,200,cold,6,wall-clock orchestrate(execute=False),4376.0210320178885
+flows,200,617,200,cold,6,tracemalloc peak MiB,2.5884885787963867
+flows,200,617,200,cold,6,model size MiB,11.655391693115234
+flows,200,617,200,cold,6,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,7,analysis (routing + max-min),3117.51
+flows,200,617,200,cold,7,graph isomorphism,1126.16
+flows,200,617,200,cold,7,parameter extraction,17.15
+flows,200,617,200,cold,7,API payload construction,9.45
+flows,200,617,200,cold,7,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,7,local pipeline total (no HTTP),4270.27
+flows,200,617,200,cold,7,wall-clock orchestrate(execute=False),4359.896048990777
+flows,200,617,200,cold,7,tracemalloc peak MiB,2.585879325866699
+flows,200,617,200,cold,7,model size MiB,11.655391693115234
+flows,200,617,200,cold,7,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,8,analysis (routing + max-min),3118.94
+flows,200,617,200,cold,8,graph isomorphism,1119.73
+flows,200,617,200,cold,8,parameter extraction,16.69
+flows,200,617,200,cold,8,API payload construction,20.45
+flows,200,617,200,cold,8,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,8,local pipeline total (no HTTP),4275.81
+flows,200,617,200,cold,8,wall-clock orchestrate(execute=False),4365.4072739882395
+flows,200,617,200,cold,8,tracemalloc peak MiB,2.58575439453125
+flows,200,617,200,cold,8,model size MiB,11.655391693115234
+flows,200,617,200,cold,8,xml size MiB,1.5338544845581055
+flows,200,617,200,cold,9,analysis (routing + max-min),3139.86
+flows,200,617,200,cold,9,graph isomorphism,1126.71
+flows,200,617,200,cold,9,parameter extraction,16.68
+flows,200,617,200,cold,9,API payload construction,9.74
+flows,200,617,200,cold,9,HTTP round-trip (concurrent),0.0
+flows,200,617,200,cold,9,local pipeline total (no HTTP),4292.99
+flows,200,617,200,cold,9,wall-clock orchestrate(execute=False),4381.45802798681
+flows,200,617,200,cold,9,tracemalloc peak MiB,2.588376045227051
+flows,200,617,200,cold,9,model size MiB,11.655391693115234
+flows,200,617,200,cold,9,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,0,analysis (routing + max-min),1943.27
+flows,200,617,200,warm,0,graph isomorphism,7.97
+flows,200,617,200,warm,0,parameter extraction,15.89
+flows,200,617,200,warm,0,API payload construction,9.06
+flows,200,617,200,warm,0,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,0,local pipeline total (no HTTP),1976.19
+flows,200,617,200,warm,0,wall-clock orchestrate(execute=False),2060.271259979345
+flows,200,617,200,warm,0,tracemalloc peak MiB,2.4217777252197266
+flows,200,617,200,warm,0,model size MiB,11.655391693115234
+flows,200,617,200,warm,0,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,1,analysis (routing + max-min),1891.31
+flows,200,617,200,warm,1,graph isomorphism,7.65
+flows,200,617,200,warm,1,parameter extraction,15.84
+flows,200,617,200,warm,1,API payload construction,9.1
+flows,200,617,200,warm,1,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,1,local pipeline total (no HTTP),1923.8999999999999
+flows,200,617,200,warm,1,wall-clock orchestrate(execute=False),2009.2881270102225
+flows,200,617,200,warm,1,tracemalloc peak MiB,2.3508472442626953
+flows,200,617,200,warm,1,model size MiB,11.655391693115234
+flows,200,617,200,warm,1,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,2,analysis (routing + max-min),1939.01
+flows,200,617,200,warm,2,graph isomorphism,7.72
+flows,200,617,200,warm,2,parameter extraction,15.84
+flows,200,617,200,warm,2,API payload construction,9.12
+flows,200,617,200,warm,2,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,2,local pipeline total (no HTTP),1971.69
+flows,200,617,200,warm,2,wall-clock orchestrate(execute=False),2057.018714986043
+flows,200,617,200,warm,2,tracemalloc peak MiB,2.3738698959350586
+flows,200,617,200,warm,2,model size MiB,11.655391693115234
+flows,200,617,200,warm,2,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,3,analysis (routing + max-min),1947.24
+flows,200,617,200,warm,3,graph isomorphism,7.59
+flows,200,617,200,warm,3,parameter extraction,16.26
+flows,200,617,200,warm,3,API payload construction,9.04
+flows,200,617,200,warm,3,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,3,local pipeline total (no HTTP),1980.13
+flows,200,617,200,warm,3,wall-clock orchestrate(execute=False),2065.9784599847626
+flows,200,617,200,warm,3,tracemalloc peak MiB,2.379945755004883
+flows,200,617,200,warm,3,model size MiB,11.655391693115234
+flows,200,617,200,warm,3,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,4,analysis (routing + max-min),1953.43
+flows,200,617,200,warm,4,graph isomorphism,7.73
+flows,200,617,200,warm,4,parameter extraction,15.86
+flows,200,617,200,warm,4,API payload construction,9.12
+flows,200,617,200,warm,4,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,4,local pipeline total (no HTTP),1986.14
+flows,200,617,200,warm,4,wall-clock orchestrate(execute=False),2073.036426998442
+flows,200,617,200,warm,4,tracemalloc peak MiB,2.458681106567383
+flows,200,617,200,warm,4,model size MiB,11.655391693115234
+flows,200,617,200,warm,4,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,5,analysis (routing + max-min),1930.14
+flows,200,617,200,warm,5,graph isomorphism,7.65
+flows,200,617,200,warm,5,parameter extraction,15.91
+flows,200,617,200,warm,5,API payload construction,9.11
+flows,200,617,200,warm,5,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,5,local pipeline total (no HTTP),1962.8100000000002
+flows,200,617,200,warm,5,wall-clock orchestrate(execute=False),2046.6643510153517
+flows,200,617,200,warm,5,tracemalloc peak MiB,2.421297073364258
+flows,200,617,200,warm,5,model size MiB,11.655391693115234
+flows,200,617,200,warm,5,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,6,analysis (routing + max-min),1951.18
+flows,200,617,200,warm,6,graph isomorphism,7.64
+flows,200,617,200,warm,6,parameter extraction,16.48
+flows,200,617,200,warm,6,API payload construction,9.28
+flows,200,617,200,warm,6,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,6,local pipeline total (no HTTP),1984.5800000000002
+flows,200,617,200,warm,6,wall-clock orchestrate(execute=False),2069.6429160016123
+flows,200,617,200,warm,6,tracemalloc peak MiB,2.379945755004883
+flows,200,617,200,warm,6,model size MiB,11.655391693115234
+flows,200,617,200,warm,6,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,7,analysis (routing + max-min),1951.52
+flows,200,617,200,warm,7,graph isomorphism,7.74
+flows,200,617,200,warm,7,parameter extraction,15.89
+flows,200,617,200,warm,7,API payload construction,9.1
+flows,200,617,200,warm,7,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,7,local pipeline total (no HTTP),1984.25
+flows,200,617,200,warm,7,wall-clock orchestrate(execute=False),2071.1909589881543
+flows,200,617,200,warm,7,tracemalloc peak MiB,2.45877742767334
+flows,200,617,200,warm,7,model size MiB,11.655391693115234
+flows,200,617,200,warm,7,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,8,analysis (routing + max-min),1931.57
+flows,200,617,200,warm,8,graph isomorphism,7.66
+flows,200,617,200,warm,8,parameter extraction,15.84
+flows,200,617,200,warm,8,API payload construction,9.08
+flows,200,617,200,warm,8,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,8,local pipeline total (no HTTP),1964.1499999999999
+flows,200,617,200,warm,8,wall-clock orchestrate(execute=False),2048.0843749828637
+flows,200,617,200,warm,8,tracemalloc peak MiB,2.42124080657959
+flows,200,617,200,warm,8,model size MiB,11.655391693115234
+flows,200,617,200,warm,8,xml size MiB,1.5338544845581055
+flows,200,617,200,warm,9,analysis (routing + max-min),1942.1
+flows,200,617,200,warm,9,graph isomorphism,7.58
+flows,200,617,200,warm,9,parameter extraction,16.16
+flows,200,617,200,warm,9,API payload construction,9.14
+flows,200,617,200,warm,9,HTTP round-trip (concurrent),0.0
+flows,200,617,200,warm,9,local pipeline total (no HTTP),1974.98
+flows,200,617,200,warm,9,wall-clock orchestrate(execute=False),2059.7462760051712
+flows,200,617,200,warm,9,tracemalloc peak MiB,2.379945755004883
+flows,200,617,200,warm,9,model size MiB,11.655391693115234
+flows,200,617,200,warm,9,xml size MiB,1.5338544845581055
+flows,500,1517,500,cold,0,analysis (routing + max-min),18048.82
+flows,500,1517,500,cold,0,graph isomorphism,6434.91
+flows,500,1517,500,cold,0,parameter extraction,52.34
+flows,500,1517,500,cold,0,API payload construction,22.65
+flows,500,1517,500,cold,0,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,0,local pipeline total (no HTTP),24558.72
+flows,500,1517,500,cold,0,wall-clock orchestrate(execute=False),24665.396686992608
+flows,500,1517,500,cold,0,tracemalloc peak MiB,6.152529716491699
+flows,500,1517,500,cold,0,model size MiB,27.746862411499023
+flows,500,1517,500,cold,0,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,1,analysis (routing + max-min),17961.34
+flows,500,1517,500,cold,1,graph isomorphism,6436.51
+flows,500,1517,500,cold,1,parameter extraction,50.4
+flows,500,1517,500,cold,1,API payload construction,23.53
+flows,500,1517,500,cold,1,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,1,local pipeline total (no HTTP),24471.78
+flows,500,1517,500,cold,1,wall-clock orchestrate(execute=False),24576.39774499694
+flows,500,1517,500,cold,1,tracemalloc peak MiB,6.26682186126709
+flows,500,1517,500,cold,1,model size MiB,27.746862411499023
+flows,500,1517,500,cold,1,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,2,analysis (routing + max-min),18003.14
+flows,500,1517,500,cold,2,graph isomorphism,6453.02
+flows,500,1517,500,cold,2,parameter extraction,52.08
+flows,500,1517,500,cold,2,API payload construction,22.5
+flows,500,1517,500,cold,2,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,2,local pipeline total (no HTTP),24530.74
+flows,500,1517,500,cold,2,wall-clock orchestrate(execute=False),24634.899324999424
+flows,500,1517,500,cold,2,tracemalloc peak MiB,6.120203971862793
+flows,500,1517,500,cold,2,model size MiB,27.746862411499023
+flows,500,1517,500,cold,2,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,3,analysis (routing + max-min),17932.01
+flows,500,1517,500,cold,3,graph isomorphism,6411.52
+flows,500,1517,500,cold,3,parameter extraction,50.2
+flows,500,1517,500,cold,3,API payload construction,23.6
+flows,500,1517,500,cold,3,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,3,local pipeline total (no HTTP),24417.329999999998
+flows,500,1517,500,cold,3,wall-clock orchestrate(execute=False),24521.671220019925
+flows,500,1517,500,cold,3,tracemalloc peak MiB,6.26682186126709
+flows,500,1517,500,cold,3,model size MiB,27.746862411499023
+flows,500,1517,500,cold,3,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,4,analysis (routing + max-min),17898.19
+flows,500,1517,500,cold,4,graph isomorphism,6458.05
+flows,500,1517,500,cold,4,parameter extraction,51.93
+flows,500,1517,500,cold,4,API payload construction,22.58
+flows,500,1517,500,cold,4,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,4,local pipeline total (no HTTP),24430.75
+flows,500,1517,500,cold,4,wall-clock orchestrate(execute=False),24533.594985026866
+flows,500,1517,500,cold,4,tracemalloc peak MiB,6.120203971862793
+flows,500,1517,500,cold,4,model size MiB,27.746862411499023
+flows,500,1517,500,cold,4,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,5,analysis (routing + max-min),17875.46
+flows,500,1517,500,cold,5,graph isomorphism,6423.37
+flows,500,1517,500,cold,5,parameter extraction,50.15
+flows,500,1517,500,cold,5,API payload construction,22.99
+flows,500,1517,500,cold,5,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,5,local pipeline total (no HTTP),24371.969999999998
+flows,500,1517,500,cold,5,wall-clock orchestrate(execute=False),24476.524875994073
+flows,500,1517,500,cold,5,tracemalloc peak MiB,6.267030715942383
+flows,500,1517,500,cold,5,model size MiB,27.746862411499023
+flows,500,1517,500,cold,5,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,6,analysis (routing + max-min),17805.08
+flows,500,1517,500,cold,6,graph isomorphism,6451.27
+flows,500,1517,500,cold,6,parameter extraction,51.95
+flows,500,1517,500,cold,6,API payload construction,22.38
+flows,500,1517,500,cold,6,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,6,local pipeline total (no HTTP),24330.680000000004
+flows,500,1517,500,cold,6,wall-clock orchestrate(execute=False),24434.701772988774
+flows,500,1517,500,cold,6,tracemalloc peak MiB,6.120203971862793
+flows,500,1517,500,cold,6,model size MiB,27.746862411499023
+flows,500,1517,500,cold,6,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,7,analysis (routing + max-min),17760.12
+flows,500,1517,500,cold,7,graph isomorphism,6393.59
+flows,500,1517,500,cold,7,parameter extraction,50.24
+flows,500,1517,500,cold,7,API payload construction,23.16
+flows,500,1517,500,cold,7,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,7,local pipeline total (no HTTP),24227.11
+flows,500,1517,500,cold,7,wall-clock orchestrate(execute=False),24330.049062991748
+flows,500,1517,500,cold,7,tracemalloc peak MiB,6.266878128051758
+flows,500,1517,500,cold,7,model size MiB,27.746862411499023
+flows,500,1517,500,cold,7,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,8,analysis (routing + max-min),17776.6
+flows,500,1517,500,cold,8,graph isomorphism,6457.91
+flows,500,1517,500,cold,8,parameter extraction,52.04
+flows,500,1517,500,cold,8,API payload construction,22.46
+flows,500,1517,500,cold,8,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,8,local pipeline total (no HTTP),24309.01
+flows,500,1517,500,cold,8,wall-clock orchestrate(execute=False),24412.074002990266
+flows,500,1517,500,cold,8,tracemalloc peak MiB,6.120203971862793
+flows,500,1517,500,cold,8,model size MiB,27.746862411499023
+flows,500,1517,500,cold,8,xml size MiB,3.7856645584106445
+flows,500,1517,500,cold,9,analysis (routing + max-min),17765.56
+flows,500,1517,500,cold,9,graph isomorphism,6476.97
+flows,500,1517,500,cold,9,parameter extraction,50.03
+flows,500,1517,500,cold,9,API payload construction,23.08
+flows,500,1517,500,cold,9,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,cold,9,local pipeline total (no HTTP),24315.640000000003
+flows,500,1517,500,cold,9,wall-clock orchestrate(execute=False),24418.71720299241
+flows,500,1517,500,cold,9,tracemalloc peak MiB,6.266878128051758
+flows,500,1517,500,cold,9,model size MiB,27.746862411499023
+flows,500,1517,500,cold,9,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,0,analysis (routing + max-min),11290.05
+flows,500,1517,500,warm,0,graph isomorphism,19.18
+flows,500,1517,500,warm,0,parameter extraction,50.32
+flows,500,1517,500,warm,0,API payload construction,22.43
+flows,500,1517,500,warm,0,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,0,local pipeline total (no HTTP),11381.98
+flows,500,1517,500,warm,0,wall-clock orchestrate(execute=False),11485.28168600751
+flows,500,1517,500,warm,0,tracemalloc peak MiB,5.706730842590332
+flows,500,1517,500,warm,0,model size MiB,27.746862411499023
+flows,500,1517,500,warm,0,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,1,analysis (routing + max-min),11216.78
+flows,500,1517,500,warm,1,graph isomorphism,35.85
+flows,500,1517,500,warm,1,parameter extraction,50.02
+flows,500,1517,500,warm,1,API payload construction,22.47
+flows,500,1517,500,warm,1,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,1,local pipeline total (no HTTP),11325.12
+flows,500,1517,500,warm,1,wall-clock orchestrate(execute=False),11427.489344991045
+flows,500,1517,500,warm,1,tracemalloc peak MiB,5.912933349609375
+flows,500,1517,500,warm,1,model size MiB,27.746862411499023
+flows,500,1517,500,warm,1,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,2,analysis (routing + max-min),11334.66
+flows,500,1517,500,warm,2,graph isomorphism,19.28
+flows,500,1517,500,warm,2,parameter extraction,50.2
+flows,500,1517,500,warm,2,API payload construction,22.64
+flows,500,1517,500,warm,2,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,2,local pipeline total (no HTTP),11426.78
+flows,500,1517,500,warm,2,wall-clock orchestrate(execute=False),11530.234720994486
+flows,500,1517,500,warm,2,tracemalloc peak MiB,5.827369689941406
+flows,500,1517,500,warm,2,model size MiB,27.746862411499023
+flows,500,1517,500,warm,2,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,3,analysis (routing + max-min),11200.05
+flows,500,1517,500,warm,3,graph isomorphism,35.5
+flows,500,1517,500,warm,3,parameter extraction,49.89
+flows,500,1517,500,warm,3,API payload construction,22.79
+flows,500,1517,500,warm,3,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,3,local pipeline total (no HTTP),11308.23
+flows,500,1517,500,warm,3,wall-clock orchestrate(execute=False),11410.82444199128
+flows,500,1517,500,warm,3,tracemalloc peak MiB,5.912933349609375
+flows,500,1517,500,warm,3,model size MiB,27.746862411499023
+flows,500,1517,500,warm,3,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,4,analysis (routing + max-min),11364.69
+flows,500,1517,500,warm,4,graph isomorphism,19.43
+flows,500,1517,500,warm,4,parameter extraction,50.4
+flows,500,1517,500,warm,4,API payload construction,22.47
+flows,500,1517,500,warm,4,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,4,local pipeline total (no HTTP),11456.99
+flows,500,1517,500,warm,4,wall-clock orchestrate(execute=False),11560.065786994528
+flows,500,1517,500,warm,4,tracemalloc peak MiB,5.827217102050781
+flows,500,1517,500,warm,4,model size MiB,27.746862411499023
+flows,500,1517,500,warm,4,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,5,analysis (routing + max-min),11259.58
+flows,500,1517,500,warm,5,graph isomorphism,35.98
+flows,500,1517,500,warm,5,parameter extraction,50.21
+flows,500,1517,500,warm,5,API payload construction,22.6
+flows,500,1517,500,warm,5,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,5,local pipeline total (no HTTP),11368.37
+flows,500,1517,500,warm,5,wall-clock orchestrate(execute=False),11470.47501799534
+flows,500,1517,500,warm,5,tracemalloc peak MiB,5.912933349609375
+flows,500,1517,500,warm,5,model size MiB,27.746862411499023
+flows,500,1517,500,warm,5,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,6,analysis (routing + max-min),11334.3
+flows,500,1517,500,warm,6,graph isomorphism,19.38
+flows,500,1517,500,warm,6,parameter extraction,50.31
+flows,500,1517,500,warm,6,API payload construction,22.75
+flows,500,1517,500,warm,6,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,6,local pipeline total (no HTTP),11426.74
+flows,500,1517,500,warm,6,wall-clock orchestrate(execute=False),11530.21492701373
+flows,500,1517,500,warm,6,tracemalloc peak MiB,5.827217102050781
+flows,500,1517,500,warm,6,model size MiB,27.746862411499023
+flows,500,1517,500,warm,6,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,7,analysis (routing + max-min),11219.36
+flows,500,1517,500,warm,7,graph isomorphism,37.22
+flows,500,1517,500,warm,7,parameter extraction,49.78
+flows,500,1517,500,warm,7,API payload construction,22.49
+flows,500,1517,500,warm,7,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,7,local pipeline total (no HTTP),11328.85
+flows,500,1517,500,warm,7,wall-clock orchestrate(execute=False),11432.061308005359
+flows,500,1517,500,warm,7,tracemalloc peak MiB,5.9130859375
+flows,500,1517,500,warm,7,model size MiB,27.746862411499023
+flows,500,1517,500,warm,7,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,8,analysis (routing + max-min),11362.16
+flows,500,1517,500,warm,8,graph isomorphism,19.65
+flows,500,1517,500,warm,8,parameter extraction,50.35
+flows,500,1517,500,warm,8,API payload construction,22.66
+flows,500,1517,500,warm,8,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,8,local pipeline total (no HTTP),11454.82
+flows,500,1517,500,warm,8,wall-clock orchestrate(execute=False),11560.996290994808
+flows,500,1517,500,warm,8,tracemalloc peak MiB,5.827160835266113
+flows,500,1517,500,warm,8,model size MiB,27.746862411499023
+flows,500,1517,500,warm,8,xml size MiB,3.7856645584106445
+flows,500,1517,500,warm,9,analysis (routing + max-min),11197.46
+flows,500,1517,500,warm,9,graph isomorphism,37.37
+flows,500,1517,500,warm,9,parameter extraction,49.38
+flows,500,1517,500,warm,9,API payload construction,22.55
+flows,500,1517,500,warm,9,HTTP round-trip (concurrent),0.0
+flows,500,1517,500,warm,9,local pipeline total (no HTTP),11306.759999999998
+flows,500,1517,500,warm,9,wall-clock orchestrate(execute=False),11408.562231983524
+flows,500,1517,500,warm,9,tracemalloc peak MiB,5.912933349609375
+flows,500,1517,500,warm,9,model size MiB,27.746862411499023
+flows,500,1517,500,warm,9,xml size MiB,3.7856645584106445
+nodes,26,26,3,cold,0,analysis (routing + max-min),12.87
+nodes,26,26,3,cold,0,graph isomorphism,3.52
+nodes,26,26,3,cold,0,parameter extraction,0.22
+nodes,26,26,3,cold,0,API payload construction,0.12
+nodes,26,26,3,cold,0,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,0,local pipeline total (no HTTP),16.73
+nodes,26,26,3,cold,0,wall-clock orchestrate(execute=False),87.60882599744946
+nodes,26,26,3,cold,0,tracemalloc peak MiB,0.16588306427001953
+nodes,26,26,3,cold,0,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,0,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,1,analysis (routing + max-min),12.81
+nodes,26,26,3,cold,1,graph isomorphism,3.47
+nodes,26,26,3,cold,1,parameter extraction,0.2
+nodes,26,26,3,cold,1,API payload construction,0.13
+nodes,26,26,3,cold,1,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,1,local pipeline total (no HTTP),16.61
+nodes,26,26,3,cold,1,wall-clock orchestrate(execute=False),87.17496300232597
+nodes,26,26,3,cold,1,tracemalloc peak MiB,0.16549396514892578
+nodes,26,26,3,cold,1,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,1,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,2,analysis (routing + max-min),12.9
+nodes,26,26,3,cold,2,graph isomorphism,3.46
+nodes,26,26,3,cold,2,parameter extraction,0.2
+nodes,26,26,3,cold,2,API payload construction,0.13
+nodes,26,26,3,cold,2,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,2,local pipeline total (no HTTP),16.69
+nodes,26,26,3,cold,2,wall-clock orchestrate(execute=False),87.22340798703954
+nodes,26,26,3,cold,2,tracemalloc peak MiB,0.16555023193359375
+nodes,26,26,3,cold,2,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,2,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,3,analysis (routing + max-min),12.75
+nodes,26,26,3,cold,3,graph isomorphism,3.49
+nodes,26,26,3,cold,3,parameter extraction,0.21
+nodes,26,26,3,cold,3,API payload construction,0.14
+nodes,26,26,3,cold,3,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,3,local pipeline total (no HTTP),16.59
+nodes,26,26,3,cold,3,wall-clock orchestrate(execute=False),87.70133901271038
+nodes,26,26,3,cold,3,tracemalloc peak MiB,0.16555023193359375
+nodes,26,26,3,cold,3,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,3,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,4,analysis (routing + max-min),12.88
+nodes,26,26,3,cold,4,graph isomorphism,3.39
+nodes,26,26,3,cold,4,parameter extraction,0.2
+nodes,26,26,3,cold,4,API payload construction,0.13
+nodes,26,26,3,cold,4,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,4,local pipeline total (no HTTP),16.6
+nodes,26,26,3,cold,4,wall-clock orchestrate(execute=False),87.69890700932592
+nodes,26,26,3,cold,4,tracemalloc peak MiB,0.16577911376953125
+nodes,26,26,3,cold,4,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,4,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,5,analysis (routing + max-min),12.97
+nodes,26,26,3,cold,5,graph isomorphism,3.52
+nodes,26,26,3,cold,5,parameter extraction,0.21
+nodes,26,26,3,cold,5,API payload construction,0.13
+nodes,26,26,3,cold,5,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,5,local pipeline total (no HTTP),16.830000000000002
+nodes,26,26,3,cold,5,wall-clock orchestrate(execute=False),87.49965802417137
+nodes,26,26,3,cold,5,tracemalloc peak MiB,0.16353321075439453
+nodes,26,26,3,cold,5,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,5,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,6,analysis (routing + max-min),12.9
+nodes,26,26,3,cold,6,graph isomorphism,3.51
+nodes,26,26,3,cold,6,parameter extraction,0.2
+nodes,26,26,3,cold,6,API payload construction,0.18
+nodes,26,26,3,cold,6,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,6,local pipeline total (no HTTP),16.79
+nodes,26,26,3,cold,6,wall-clock orchestrate(execute=False),87.09954298683442
+nodes,26,26,3,cold,6,tracemalloc peak MiB,0.16577911376953125
+nodes,26,26,3,cold,6,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,6,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,7,analysis (routing + max-min),12.79
+nodes,26,26,3,cold,7,graph isomorphism,3.49
+nodes,26,26,3,cold,7,parameter extraction,0.2
+nodes,26,26,3,cold,7,API payload construction,0.13
+nodes,26,26,3,cold,7,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,7,local pipeline total (no HTTP),16.61
+nodes,26,26,3,cold,7,wall-clock orchestrate(execute=False),87.58898099767976
+nodes,26,26,3,cold,7,tracemalloc peak MiB,0.16577911376953125
+nodes,26,26,3,cold,7,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,7,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,8,analysis (routing + max-min),12.9
+nodes,26,26,3,cold,8,graph isomorphism,3.51
+nodes,26,26,3,cold,8,parameter extraction,0.21
+nodes,26,26,3,cold,8,API payload construction,0.13
+nodes,26,26,3,cold,8,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,8,local pipeline total (no HTTP),16.75
+nodes,26,26,3,cold,8,wall-clock orchestrate(execute=False),87.90896201389842
+nodes,26,26,3,cold,8,tracemalloc peak MiB,0.16577911376953125
+nodes,26,26,3,cold,8,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,8,xml size MiB,0.0600128173828125
+nodes,26,26,3,cold,9,analysis (routing + max-min),13.05
+nodes,26,26,3,cold,9,graph isomorphism,3.4
+nodes,26,26,3,cold,9,parameter extraction,0.21
+nodes,26,26,3,cold,9,API payload construction,0.13
+nodes,26,26,3,cold,9,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,cold,9,local pipeline total (no HTTP),16.79
+nodes,26,26,3,cold,9,wall-clock orchestrate(execute=False),87.13879398419522
+nodes,26,26,3,cold,9,tracemalloc peak MiB,0.16577911376953125
+nodes,26,26,3,cold,9,model size MiB,0.4741678237915039
+nodes,26,26,3,cold,9,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,0,analysis (routing + max-min),9.48
+nodes,26,26,3,warm,0,graph isomorphism,0.36
+nodes,26,26,3,warm,0,parameter extraction,0.2
+nodes,26,26,3,warm,0,API payload construction,0.12
+nodes,26,26,3,warm,0,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,0,local pipeline total (no HTTP),10.16
+nodes,26,26,3,warm,0,wall-clock orchestrate(execute=False),80.97020801506005
+nodes,26,26,3,warm,0,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,0,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,0,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,1,analysis (routing + max-min),9.5
+nodes,26,26,3,warm,1,graph isomorphism,0.34
+nodes,26,26,3,warm,1,parameter extraction,0.25
+nodes,26,26,3,warm,1,API payload construction,0.11
+nodes,26,26,3,warm,1,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,1,local pipeline total (no HTTP),10.2
+nodes,26,26,3,warm,1,wall-clock orchestrate(execute=False),80.67228700383566
+nodes,26,26,3,warm,1,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,1,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,1,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,2,analysis (routing + max-min),9.43
+nodes,26,26,3,warm,2,graph isomorphism,0.34
+nodes,26,26,3,warm,2,parameter extraction,0.19
+nodes,26,26,3,warm,2,API payload construction,0.11
+nodes,26,26,3,warm,2,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,2,local pipeline total (no HTTP),10.07
+nodes,26,26,3,warm,2,wall-clock orchestrate(execute=False),80.62758500454947
+nodes,26,26,3,warm,2,tracemalloc peak MiB,0.1292438507080078
+nodes,26,26,3,warm,2,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,2,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,3,analysis (routing + max-min),9.49
+nodes,26,26,3,warm,3,graph isomorphism,0.34
+nodes,26,26,3,warm,3,parameter extraction,0.2
+nodes,26,26,3,warm,3,API payload construction,0.11
+nodes,26,26,3,warm,3,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,3,local pipeline total (no HTTP),10.14
+nodes,26,26,3,warm,3,wall-clock orchestrate(execute=False),80.53210499929264
+nodes,26,26,3,warm,3,tracemalloc peak MiB,0.12903499603271484
+nodes,26,26,3,warm,3,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,3,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,4,analysis (routing + max-min),9.59
+nodes,26,26,3,warm,4,graph isomorphism,0.34
+nodes,26,26,3,warm,4,parameter extraction,0.21
+nodes,26,26,3,warm,4,API payload construction,0.11
+nodes,26,26,3,warm,4,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,4,local pipeline total (no HTTP),10.25
+nodes,26,26,3,warm,4,wall-clock orchestrate(execute=False),80.84888500161469
+nodes,26,26,3,warm,4,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,4,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,4,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,5,analysis (routing + max-min),9.44
+nodes,26,26,3,warm,5,graph isomorphism,0.34
+nodes,26,26,3,warm,5,parameter extraction,0.2
+nodes,26,26,3,warm,5,API payload construction,0.11
+nodes,26,26,3,warm,5,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,5,local pipeline total (no HTTP),10.09
+nodes,26,26,3,warm,5,wall-clock orchestrate(execute=False),80.66119501017965
+nodes,26,26,3,warm,5,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,5,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,5,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,6,analysis (routing + max-min),9.41
+nodes,26,26,3,warm,6,graph isomorphism,0.34
+nodes,26,26,3,warm,6,parameter extraction,0.2
+nodes,26,26,3,warm,6,API payload construction,0.11
+nodes,26,26,3,warm,6,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,6,local pipeline total (no HTTP),10.06
+nodes,26,26,3,warm,6,wall-clock orchestrate(execute=False),80.4849450069014
+nodes,26,26,3,warm,6,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,6,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,6,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,7,analysis (routing + max-min),9.48
+nodes,26,26,3,warm,7,graph isomorphism,0.34
+nodes,26,26,3,warm,7,parameter extraction,0.22
+nodes,26,26,3,warm,7,API payload construction,0.12
+nodes,26,26,3,warm,7,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,7,local pipeline total (no HTTP),10.16
+nodes,26,26,3,warm,7,wall-clock orchestrate(execute=False),80.5266120005399
+nodes,26,26,3,warm,7,tracemalloc peak MiB,0.1292438507080078
+nodes,26,26,3,warm,7,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,7,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,8,analysis (routing + max-min),9.54
+nodes,26,26,3,warm,8,graph isomorphism,0.33
+nodes,26,26,3,warm,8,parameter extraction,0.2
+nodes,26,26,3,warm,8,API payload construction,0.11
+nodes,26,26,3,warm,8,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,8,local pipeline total (no HTTP),10.18
+nodes,26,26,3,warm,8,wall-clock orchestrate(execute=False),81.22950300457887
+nodes,26,26,3,warm,8,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,8,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,8,xml size MiB,0.0600128173828125
+nodes,26,26,3,warm,9,analysis (routing + max-min),9.44
+nodes,26,26,3,warm,9,graph isomorphism,0.36
+nodes,26,26,3,warm,9,parameter extraction,0.21
+nodes,26,26,3,warm,9,API payload construction,0.12
+nodes,26,26,3,warm,9,HTTP round-trip (concurrent),0.0
+nodes,26,26,3,warm,9,local pipeline total (no HTTP),10.129999999999999
+nodes,26,26,3,warm,9,wall-clock orchestrate(execute=False),81.27412901376374
+nodes,26,26,3,warm,9,tracemalloc peak MiB,0.1290912628173828
+nodes,26,26,3,warm,9,model size MiB,0.4741678237915039
+nodes,26,26,3,warm,9,xml size MiB,0.0600128173828125
+nodes,50,50,3,cold,0,analysis (routing + max-min),22.7
+nodes,50,50,3,cold,0,graph isomorphism,5.89
+nodes,50,50,3,cold,0,parameter extraction,0.21
+nodes,50,50,3,cold,0,API payload construction,0.14
+nodes,50,50,3,cold,0,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,0,local pipeline total (no HTTP),28.939999999999998
+nodes,50,50,3,cold,0,wall-clock orchestrate(execute=False),100.20978999091312
+nodes,50,50,3,cold,0,tracemalloc peak MiB,0.21047306060791016
+nodes,50,50,3,cold,0,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,0,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,1,analysis (routing + max-min),22.55
+nodes,50,50,3,cold,1,graph isomorphism,5.94
+nodes,50,50,3,cold,1,parameter extraction,0.2
+nodes,50,50,3,cold,1,API payload construction,0.14
+nodes,50,50,3,cold,1,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,1,local pipeline total (no HTTP),28.830000000000002
+nodes,50,50,3,cold,1,wall-clock orchestrate(execute=False),100.20519699901342
+nodes,50,50,3,cold,1,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,1,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,1,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,2,analysis (routing + max-min),22.52
+nodes,50,50,3,cold,2,graph isomorphism,5.9
+nodes,50,50,3,cold,2,parameter extraction,0.21
+nodes,50,50,3,cold,2,API payload construction,0.13
+nodes,50,50,3,cold,2,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,2,local pipeline total (no HTTP),28.76
+nodes,50,50,3,cold,2,wall-clock orchestrate(execute=False),100.4370560112875
+nodes,50,50,3,cold,2,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,2,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,2,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,3,analysis (routing + max-min),22.62
+nodes,50,50,3,cold,3,graph isomorphism,5.88
+nodes,50,50,3,cold,3,parameter extraction,0.21
+nodes,50,50,3,cold,3,API payload construction,0.14
+nodes,50,50,3,cold,3,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,3,local pipeline total (no HTTP),28.85
+nodes,50,50,3,cold,3,wall-clock orchestrate(execute=False),100.3249200002756
+nodes,50,50,3,cold,3,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,3,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,3,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,4,analysis (routing + max-min),22.64
+nodes,50,50,3,cold,4,graph isomorphism,5.96
+nodes,50,50,3,cold,4,parameter extraction,0.2
+nodes,50,50,3,cold,4,API payload construction,0.14
+nodes,50,50,3,cold,4,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,4,local pipeline total (no HTTP),28.94
+nodes,50,50,3,cold,4,wall-clock orchestrate(execute=False),100.38017499027774
+nodes,50,50,3,cold,4,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,4,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,4,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,5,analysis (routing + max-min),22.66
+nodes,50,50,3,cold,5,graph isomorphism,5.9
+nodes,50,50,3,cold,5,parameter extraction,0.2
+nodes,50,50,3,cold,5,API payload construction,0.14
+nodes,50,50,3,cold,5,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,5,local pipeline total (no HTTP),28.900000000000002
+nodes,50,50,3,cold,5,wall-clock orchestrate(execute=False),100.30778698273934
+nodes,50,50,3,cold,5,tracemalloc peak MiB,0.21043777465820312
+nodes,50,50,3,cold,5,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,5,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,6,analysis (routing + max-min),22.67
+nodes,50,50,3,cold,6,graph isomorphism,5.88
+nodes,50,50,3,cold,6,parameter extraction,0.2
+nodes,50,50,3,cold,6,API payload construction,0.14
+nodes,50,50,3,cold,6,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,6,local pipeline total (no HTTP),28.89
+nodes,50,50,3,cold,6,wall-clock orchestrate(execute=False),100.23273099795915
+nodes,50,50,3,cold,6,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,6,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,6,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,7,analysis (routing + max-min),22.88
+nodes,50,50,3,cold,7,graph isomorphism,5.9
+nodes,50,50,3,cold,7,parameter extraction,0.21
+nodes,50,50,3,cold,7,API payload construction,0.14
+nodes,50,50,3,cold,7,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,7,local pipeline total (no HTTP),29.13
+nodes,50,50,3,cold,7,wall-clock orchestrate(execute=False),101.37985300389118
+nodes,50,50,3,cold,7,tracemalloc peak MiB,0.21022891998291016
+nodes,50,50,3,cold,7,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,7,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,8,analysis (routing + max-min),22.63
+nodes,50,50,3,cold,8,graph isomorphism,5.98
+nodes,50,50,3,cold,8,parameter extraction,0.2
+nodes,50,50,3,cold,8,API payload construction,0.14
+nodes,50,50,3,cold,8,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,8,local pipeline total (no HTTP),28.95
+nodes,50,50,3,cold,8,wall-clock orchestrate(execute=False),100.58260598452762
+nodes,50,50,3,cold,8,tracemalloc peak MiB,0.21028518676757812
+nodes,50,50,3,cold,8,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,8,xml size MiB,0.10570144653320312
+nodes,50,50,3,cold,9,analysis (routing + max-min),22.58
+nodes,50,50,3,cold,9,graph isomorphism,5.76
+nodes,50,50,3,cold,9,parameter extraction,0.21
+nodes,50,50,3,cold,9,API payload construction,0.14
+nodes,50,50,3,cold,9,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,cold,9,local pipeline total (no HTTP),28.689999999999998
+nodes,50,50,3,cold,9,wall-clock orchestrate(execute=False),100.18882199074142
+nodes,50,50,3,cold,9,tracemalloc peak MiB,0.21022891998291016
+nodes,50,50,3,cold,9,model size MiB,0.8184442520141602
+nodes,50,50,3,cold,9,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,0,analysis (routing + max-min),16.92
+nodes,50,50,3,warm,0,graph isomorphism,0.43
+nodes,50,50,3,warm,0,parameter extraction,0.21
+nodes,50,50,3,warm,0,API payload construction,0.11
+nodes,50,50,3,warm,0,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,0,local pipeline total (no HTTP),17.67
+nodes,50,50,3,warm,0,wall-clock orchestrate(execute=False),88.7458979850635
+nodes,50,50,3,warm,0,tracemalloc peak MiB,0.1655111312866211
+nodes,50,50,3,warm,0,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,0,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,1,analysis (routing + max-min),16.92
+nodes,50,50,3,warm,1,graph isomorphism,0.41
+nodes,50,50,3,warm,1,parameter extraction,0.2
+nodes,50,50,3,warm,1,API payload construction,0.11
+nodes,50,50,3,warm,1,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,1,local pipeline total (no HTTP),17.64
+nodes,50,50,3,warm,1,wall-clock orchestrate(execute=False),88.49379600724205
+nodes,50,50,3,warm,1,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,1,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,1,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,2,analysis (routing + max-min),16.94
+nodes,50,50,3,warm,2,graph isomorphism,0.43
+nodes,50,50,3,warm,2,parameter extraction,0.21
+nodes,50,50,3,warm,2,API payload construction,0.12
+nodes,50,50,3,warm,2,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,2,local pipeline total (no HTTP),17.700000000000003
+nodes,50,50,3,warm,2,wall-clock orchestrate(execute=False),88.90486598829739
+nodes,50,50,3,warm,2,tracemalloc peak MiB,0.1663351058959961
+nodes,50,50,3,warm,2,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,2,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,3,analysis (routing + max-min),16.73
+nodes,50,50,3,warm,3,graph isomorphism,0.42
+nodes,50,50,3,warm,3,parameter extraction,0.2
+nodes,50,50,3,warm,3,API payload construction,0.11
+nodes,50,50,3,warm,3,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,3,local pipeline total (no HTTP),17.46
+nodes,50,50,3,warm,3,wall-clock orchestrate(execute=False),88.11458098352887
+nodes,50,50,3,warm,3,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,3,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,3,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,4,analysis (routing + max-min),16.78
+nodes,50,50,3,warm,4,graph isomorphism,0.42
+nodes,50,50,3,warm,4,parameter extraction,0.2
+nodes,50,50,3,warm,4,API payload construction,0.11
+nodes,50,50,3,warm,4,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,4,local pipeline total (no HTTP),17.51
+nodes,50,50,3,warm,4,wall-clock orchestrate(execute=False),88.23492401279509
+nodes,50,50,3,warm,4,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,4,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,4,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,5,analysis (routing + max-min),16.81
+nodes,50,50,3,warm,5,graph isomorphism,0.42
+nodes,50,50,3,warm,5,parameter extraction,0.19
+nodes,50,50,3,warm,5,API payload construction,0.11
+nodes,50,50,3,warm,5,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,5,local pipeline total (no HTTP),17.529999999999998
+nodes,50,50,3,warm,5,wall-clock orchestrate(execute=False),88.15644099377096
+nodes,50,50,3,warm,5,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,5,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,5,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,6,analysis (routing + max-min),17.05
+nodes,50,50,3,warm,6,graph isomorphism,0.43
+nodes,50,50,3,warm,6,parameter extraction,0.27
+nodes,50,50,3,warm,6,API payload construction,0.12
+nodes,50,50,3,warm,6,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,6,local pipeline total (no HTTP),17.87
+nodes,50,50,3,warm,6,wall-clock orchestrate(execute=False),88.42558698961511
+nodes,50,50,3,warm,6,tracemalloc peak MiB,0.16612625122070312
+nodes,50,50,3,warm,6,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,6,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,7,analysis (routing + max-min),16.79
+nodes,50,50,3,warm,7,graph isomorphism,0.42
+nodes,50,50,3,warm,7,parameter extraction,0.2
+nodes,50,50,3,warm,7,API payload construction,0.11
+nodes,50,50,3,warm,7,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,7,local pipeline total (no HTTP),17.52
+nodes,50,50,3,warm,7,wall-clock orchestrate(execute=False),88.2273800089024
+nodes,50,50,3,warm,7,tracemalloc peak MiB,0.1663351058959961
+nodes,50,50,3,warm,7,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,7,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,8,analysis (routing + max-min),16.91
+nodes,50,50,3,warm,8,graph isomorphism,0.41
+nodes,50,50,3,warm,8,parameter extraction,0.2
+nodes,50,50,3,warm,8,API payload construction,0.11
+nodes,50,50,3,warm,8,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,8,local pipeline total (no HTTP),17.63
+nodes,50,50,3,warm,8,wall-clock orchestrate(execute=False),88.13141300925054
+nodes,50,50,3,warm,8,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,8,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,8,xml size MiB,0.10570144653320312
+nodes,50,50,3,warm,9,analysis (routing + max-min),16.76
+nodes,50,50,3,warm,9,graph isomorphism,0.43
+nodes,50,50,3,warm,9,parameter extraction,0.21
+nodes,50,50,3,warm,9,API payload construction,0.12
+nodes,50,50,3,warm,9,HTTP round-trip (concurrent),0.0
+nodes,50,50,3,warm,9,local pipeline total (no HTTP),17.520000000000003
+nodes,50,50,3,warm,9,wall-clock orchestrate(execute=False),87.93987799435854
+nodes,50,50,3,warm,9,tracemalloc peak MiB,0.1661825180053711
+nodes,50,50,3,warm,9,model size MiB,0.8184442520141602
+nodes,50,50,3,warm,9,xml size MiB,0.10570144653320312
+nodes,101,101,3,cold,0,analysis (routing + max-min),67.59
+nodes,101,101,3,cold,0,graph isomorphism,15.73
+nodes,101,101,3,cold,0,parameter extraction,0.22
+nodes,101,101,3,cold,0,API payload construction,0.14
+nodes,101,101,3,cold,0,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,0,local pipeline total (no HTTP),83.68
+nodes,101,101,3,cold,0,wall-clock orchestrate(execute=False),155.1119800133165
+nodes,101,101,3,cold,0,tracemalloc peak MiB,0.3140697479248047
+nodes,101,101,3,cold,0,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,0,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,1,analysis (routing + max-min),60.99
+nodes,101,101,3,cold,1,graph isomorphism,15.04
+nodes,101,101,3,cold,1,parameter extraction,0.21
+nodes,101,101,3,cold,1,API payload construction,0.14
+nodes,101,101,3,cold,1,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,1,local pipeline total (no HTTP),76.38
+nodes,101,101,3,cold,1,wall-clock orchestrate(execute=False),147.8796669980511
+nodes,101,101,3,cold,1,tracemalloc peak MiB,0.35250377655029297
+nodes,101,101,3,cold,1,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,1,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,2,analysis (routing + max-min),55.51
+nodes,101,101,3,cold,2,graph isomorphism,15.1
+nodes,101,101,3,cold,2,parameter extraction,0.21
+nodes,101,101,3,cold,2,API payload construction,0.14
+nodes,101,101,3,cold,2,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,2,local pipeline total (no HTTP),70.96
+nodes,101,101,3,cold,2,wall-clock orchestrate(execute=False),142.08397100446746
+nodes,101,101,3,cold,2,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,2,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,2,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,3,analysis (routing + max-min),55.39
+nodes,101,101,3,cold,3,graph isomorphism,15.18
+nodes,101,101,3,cold,3,parameter extraction,0.22
+nodes,101,101,3,cold,3,API payload construction,0.14
+nodes,101,101,3,cold,3,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,3,local pipeline total (no HTTP),70.93
+nodes,101,101,3,cold,3,wall-clock orchestrate(execute=False),142.44791198871098
+nodes,101,101,3,cold,3,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,3,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,3,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,4,analysis (routing + max-min),55.68
+nodes,101,101,3,cold,4,graph isomorphism,15.1
+nodes,101,101,3,cold,4,parameter extraction,0.21
+nodes,101,101,3,cold,4,API payload construction,0.14
+nodes,101,101,3,cold,4,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,4,local pipeline total (no HTTP),71.13
+nodes,101,101,3,cold,4,wall-clock orchestrate(execute=False),142.93597199139185
+nodes,101,101,3,cold,4,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,4,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,4,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,5,analysis (routing + max-min),55.46
+nodes,101,101,3,cold,5,graph isomorphism,15.28
+nodes,101,101,3,cold,5,parameter extraction,0.22
+nodes,101,101,3,cold,5,API payload construction,0.14
+nodes,101,101,3,cold,5,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,5,local pipeline total (no HTTP),71.1
+nodes,101,101,3,cold,5,wall-clock orchestrate(execute=False),142.79784500831738
+nodes,101,101,3,cold,5,tracemalloc peak MiB,0.3091440200805664
+nodes,101,101,3,cold,5,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,5,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,6,analysis (routing + max-min),55.8
+nodes,101,101,3,cold,6,graph isomorphism,15.43
+nodes,101,101,3,cold,6,parameter extraction,0.21
+nodes,101,101,3,cold,6,API payload construction,0.14
+nodes,101,101,3,cold,6,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,6,local pipeline total (no HTTP),71.58
+nodes,101,101,3,cold,6,wall-clock orchestrate(execute=False),143.3962720038835
+nodes,101,101,3,cold,6,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,6,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,6,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,7,analysis (routing + max-min),55.72
+nodes,101,101,3,cold,7,graph isomorphism,15.22
+nodes,101,101,3,cold,7,parameter extraction,0.2
+nodes,101,101,3,cold,7,API payload construction,0.14
+nodes,101,101,3,cold,7,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,7,local pipeline total (no HTTP),71.28
+nodes,101,101,3,cold,7,wall-clock orchestrate(execute=False),143.19985499605536
+nodes,101,101,3,cold,7,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,7,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,7,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,8,analysis (routing + max-min),55.6
+nodes,101,101,3,cold,8,graph isomorphism,15.34
+nodes,101,101,3,cold,8,parameter extraction,0.21
+nodes,101,101,3,cold,8,API payload construction,0.14
+nodes,101,101,3,cold,8,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,8,local pipeline total (no HTTP),71.29
+nodes,101,101,3,cold,8,wall-clock orchestrate(execute=False),142.98011700157076
+nodes,101,101,3,cold,8,tracemalloc peak MiB,0.3090476989746094
+nodes,101,101,3,cold,8,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,8,xml size MiB,0.20336532592773438
+nodes,101,101,3,cold,9,analysis (routing + max-min),55.69
+nodes,101,101,3,cold,9,graph isomorphism,15.41
+nodes,101,101,3,cold,9,parameter extraction,0.21
+nodes,101,101,3,cold,9,API payload construction,0.14
+nodes,101,101,3,cold,9,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,cold,9,local pipeline total (no HTTP),71.45
+nodes,101,101,3,cold,9,wall-clock orchestrate(execute=False),142.9112920013722
+nodes,101,101,3,cold,9,tracemalloc peak MiB,0.3089914321899414
+nodes,101,101,3,cold,9,model size MiB,1.5428800582885742
+nodes,101,101,3,cold,9,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,0,analysis (routing + max-min),40.31
+nodes,101,101,3,warm,0,graph isomorphism,0.55
+nodes,101,101,3,warm,0,parameter extraction,0.2
+nodes,101,101,3,warm,0,API payload construction,0.12
+nodes,101,101,3,warm,0,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,0,local pipeline total (no HTTP),41.18
+nodes,101,101,3,warm,0,wall-clock orchestrate(execute=False),112.95102001167834
+nodes,101,101,3,warm,0,tracemalloc peak MiB,0.2549123764038086
+nodes,101,101,3,warm,0,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,0,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,1,analysis (routing + max-min),39.11
+nodes,101,101,3,warm,1,graph isomorphism,0.57
+nodes,101,101,3,warm,1,parameter extraction,0.21
+nodes,101,101,3,warm,1,API payload construction,0.11
+nodes,101,101,3,warm,1,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,1,local pipeline total (no HTTP),40.0
+nodes,101,101,3,warm,1,wall-clock orchestrate(execute=False),111.16907000541687
+nodes,101,101,3,warm,1,tracemalloc peak MiB,0.2599630355834961
+nodes,101,101,3,warm,1,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,1,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,2,analysis (routing + max-min),39.18
+nodes,101,101,3,warm,2,graph isomorphism,0.57
+nodes,101,101,3,warm,2,parameter extraction,0.2
+nodes,101,101,3,warm,2,API payload construction,0.11
+nodes,101,101,3,warm,2,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,2,local pipeline total (no HTTP),40.06
+nodes,101,101,3,warm,2,wall-clock orchestrate(execute=False),110.97773798974231
+nodes,101,101,3,warm,2,tracemalloc peak MiB,0.2600593566894531
+nodes,101,101,3,warm,2,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,2,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,3,analysis (routing + max-min),38.91
+nodes,101,101,3,warm,3,graph isomorphism,0.56
+nodes,101,101,3,warm,3,parameter extraction,0.2
+nodes,101,101,3,warm,3,API payload construction,0.12
+nodes,101,101,3,warm,3,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,3,local pipeline total (no HTTP),39.79
+nodes,101,101,3,warm,3,wall-clock orchestrate(execute=False),110.2830310119316
+nodes,101,101,3,warm,3,tracemalloc peak MiB,0.2599067687988281
+nodes,101,101,3,warm,3,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,3,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,4,analysis (routing + max-min),42.23
+nodes,101,101,3,warm,4,graph isomorphism,0.57
+nodes,101,101,3,warm,4,parameter extraction,0.21
+nodes,101,101,3,warm,4,API payload construction,0.11
+nodes,101,101,3,warm,4,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,4,local pipeline total (no HTTP),43.12
+nodes,101,101,3,warm,4,wall-clock orchestrate(execute=False),114.2799440131057
+nodes,101,101,3,warm,4,tracemalloc peak MiB,0.2599067687988281
+nodes,101,101,3,warm,4,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,4,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,5,analysis (routing + max-min),39.12
+nodes,101,101,3,warm,5,graph isomorphism,0.56
+nodes,101,101,3,warm,5,parameter extraction,0.21
+nodes,101,101,3,warm,5,API payload construction,0.11
+nodes,101,101,3,warm,5,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,5,local pipeline total (no HTTP),40.0
+nodes,101,101,3,warm,5,wall-clock orchestrate(execute=False),110.99727798136882
+nodes,101,101,3,warm,5,tracemalloc peak MiB,0.2599067687988281
+nodes,101,101,3,warm,5,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,5,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,6,analysis (routing + max-min),38.99
+nodes,101,101,3,warm,6,graph isomorphism,0.55
+nodes,101,101,3,warm,6,parameter extraction,0.2
+nodes,101,101,3,warm,6,API payload construction,0.11
+nodes,101,101,3,warm,6,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,6,local pipeline total (no HTTP),39.85
+nodes,101,101,3,warm,6,wall-clock orchestrate(execute=False),110.56633701082319
+nodes,101,101,3,warm,6,tracemalloc peak MiB,0.2599630355834961
+nodes,101,101,3,warm,6,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,6,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,7,analysis (routing + max-min),39.21
+nodes,101,101,3,warm,7,graph isomorphism,0.56
+nodes,101,101,3,warm,7,parameter extraction,0.21
+nodes,101,101,3,warm,7,API payload construction,0.11
+nodes,101,101,3,warm,7,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,7,local pipeline total (no HTTP),40.09
+nodes,101,101,3,warm,7,wall-clock orchestrate(execute=False),110.85623301914893
+nodes,101,101,3,warm,7,tracemalloc peak MiB,0.2601156234741211
+nodes,101,101,3,warm,7,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,7,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,8,analysis (routing + max-min),39.12
+nodes,101,101,3,warm,8,graph isomorphism,0.56
+nodes,101,101,3,warm,8,parameter extraction,0.21
+nodes,101,101,3,warm,8,API payload construction,0.11
+nodes,101,101,3,warm,8,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,8,local pipeline total (no HTTP),40.0
+nodes,101,101,3,warm,8,wall-clock orchestrate(execute=False),111.27469301573001
+nodes,101,101,3,warm,8,tracemalloc peak MiB,0.2599630355834961
+nodes,101,101,3,warm,8,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,8,xml size MiB,0.20336532592773438
+nodes,101,101,3,warm,9,analysis (routing + max-min),38.97
+nodes,101,101,3,warm,9,graph isomorphism,0.55
+nodes,101,101,3,warm,9,parameter extraction,0.2
+nodes,101,101,3,warm,9,API payload construction,0.11
+nodes,101,101,3,warm,9,HTTP round-trip (concurrent),0.0
+nodes,101,101,3,warm,9,local pipeline total (no HTTP),39.83
+nodes,101,101,3,warm,9,wall-clock orchestrate(execute=False),110.75929400976747
+nodes,101,101,3,warm,9,tracemalloc peak MiB,0.2599630355834961
+nodes,101,101,3,warm,9,model size MiB,1.5428800582885742
+nodes,101,101,3,warm,9,xml size MiB,0.20336532592773438
+nodes,200,200,3,cold,0,analysis (routing + max-min),191.88
+nodes,200,200,3,cold,0,graph isomorphism,50.09
+nodes,200,200,3,cold,0,parameter extraction,0.22
+nodes,200,200,3,cold,0,API payload construction,0.14
+nodes,200,200,3,cold,0,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,0,local pipeline total (no HTTP),242.33
+nodes,200,200,3,cold,0,wall-clock orchestrate(execute=False),314.58188098622486
+nodes,200,200,3,cold,0,tracemalloc peak MiB,0.53607177734375
+nodes,200,200,3,cold,0,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,0,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,1,analysis (routing + max-min),175.66
+nodes,200,200,3,cold,1,graph isomorphism,47.43
+nodes,200,200,3,cold,1,parameter extraction,0.22
+nodes,200,200,3,cold,1,API payload construction,0.14
+nodes,200,200,3,cold,1,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,1,local pipeline total (no HTTP),223.45
+nodes,200,200,3,cold,1,wall-clock orchestrate(execute=False),295.2667339995969
+nodes,200,200,3,cold,1,tracemalloc peak MiB,0.5601425170898438
+nodes,200,200,3,cold,1,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,1,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,2,analysis (routing + max-min),174.79
+nodes,200,200,3,cold,2,graph isomorphism,47.57
+nodes,200,200,3,cold,2,parameter extraction,0.21
+nodes,200,200,3,cold,2,API payload construction,0.14
+nodes,200,200,3,cold,2,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,2,local pipeline total (no HTTP),222.70999999999998
+nodes,200,200,3,cold,2,wall-clock orchestrate(execute=False),295.08740798337385
+nodes,200,200,3,cold,2,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,2,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,2,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,3,analysis (routing + max-min),174.53
+nodes,200,200,3,cold,3,graph isomorphism,47.1
+nodes,200,200,3,cold,3,parameter extraction,0.21
+nodes,200,200,3,cold,3,API payload construction,0.14
+nodes,200,200,3,cold,3,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,3,local pipeline total (no HTTP),221.98
+nodes,200,200,3,cold,3,wall-clock orchestrate(execute=False),293.955494009424
+nodes,200,200,3,cold,3,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,3,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,3,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,4,analysis (routing + max-min),174.68
+nodes,200,200,3,cold,4,graph isomorphism,47.9
+nodes,200,200,3,cold,4,parameter extraction,0.21
+nodes,200,200,3,cold,4,API payload construction,0.14
+nodes,200,200,3,cold,4,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,4,local pipeline total (no HTTP),222.93
+nodes,200,200,3,cold,4,wall-clock orchestrate(execute=False),294.7442260046955
+nodes,200,200,3,cold,4,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,4,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,4,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,5,analysis (routing + max-min),175.05
+nodes,200,200,3,cold,5,graph isomorphism,47.68
+nodes,200,200,3,cold,5,parameter extraction,0.21
+nodes,200,200,3,cold,5,API payload construction,0.14
+nodes,200,200,3,cold,5,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,5,local pipeline total (no HTTP),223.08
+nodes,200,200,3,cold,5,wall-clock orchestrate(execute=False),295.0963459734339
+nodes,200,200,3,cold,5,tracemalloc peak MiB,0.5520524978637695
+nodes,200,200,3,cold,5,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,5,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,6,analysis (routing + max-min),174.11
+nodes,200,200,3,cold,6,graph isomorphism,47.81
+nodes,200,200,3,cold,6,parameter extraction,0.21
+nodes,200,200,3,cold,6,API payload construction,0.14
+nodes,200,200,3,cold,6,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,6,local pipeline total (no HTTP),222.27
+nodes,200,200,3,cold,6,wall-clock orchestrate(execute=False),294.3328230176121
+nodes,200,200,3,cold,6,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,6,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,6,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,7,analysis (routing + max-min),174.21
+nodes,200,200,3,cold,7,graph isomorphism,47.59
+nodes,200,200,3,cold,7,parameter extraction,0.21
+nodes,200,200,3,cold,7,API payload construction,0.14
+nodes,200,200,3,cold,7,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,7,local pipeline total (no HTTP),222.15
+nodes,200,200,3,cold,7,wall-clock orchestrate(execute=False),293.5577020107303
+nodes,200,200,3,cold,7,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,7,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,7,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,8,analysis (routing + max-min),175.37
+nodes,200,200,3,cold,8,graph isomorphism,48.07
+nodes,200,200,3,cold,8,parameter extraction,0.21
+nodes,200,200,3,cold,8,API payload construction,0.14
+nodes,200,200,3,cold,8,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,8,local pipeline total (no HTTP),223.79
+nodes,200,200,3,cold,8,wall-clock orchestrate(execute=False),295.5455180199351
+nodes,200,200,3,cold,8,tracemalloc peak MiB,0.5519561767578125
+nodes,200,200,3,cold,8,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,8,xml size MiB,0.3929481506347656
+nodes,200,200,3,cold,9,analysis (routing + max-min),174.8
+nodes,200,200,3,cold,9,graph isomorphism,47.94
+nodes,200,200,3,cold,9,parameter extraction,0.22
+nodes,200,200,3,cold,9,API payload construction,0.14
+nodes,200,200,3,cold,9,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,cold,9,local pipeline total (no HTTP),223.10000000000002
+nodes,200,200,3,cold,9,wall-clock orchestrate(execute=False),294.7842749999836
+nodes,200,200,3,cold,9,tracemalloc peak MiB,0.5518999099731445
+nodes,200,200,3,cold,9,model size MiB,2.9562501907348633
+nodes,200,200,3,cold,9,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,0,analysis (routing + max-min),117.18
+nodes,200,200,3,warm,0,graph isomorphism,0.95
+nodes,200,200,3,warm,0,parameter extraction,0.2
+nodes,200,200,3,warm,0,API payload construction,0.12
+nodes,200,200,3,warm,0,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,0,local pipeline total (no HTTP),118.45
+nodes,200,200,3,warm,0,wall-clock orchestrate(execute=False),189.69235999975353
+nodes,200,200,3,warm,0,tracemalloc peak MiB,0.46350765228271484
+nodes,200,200,3,warm,0,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,0,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,1,analysis (routing + max-min),118.15
+nodes,200,200,3,warm,1,graph isomorphism,0.99
+nodes,200,200,3,warm,1,parameter extraction,0.21
+nodes,200,200,3,warm,1,API payload construction,0.12
+nodes,200,200,3,warm,1,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,1,local pipeline total (no HTTP),119.47
+nodes,200,200,3,warm,1,wall-clock orchestrate(execute=False),190.46254002023488
+nodes,200,200,3,warm,1,tracemalloc peak MiB,0.47742366790771484
+nodes,200,200,3,warm,1,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,1,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,2,analysis (routing + max-min),117.7
+nodes,200,200,3,warm,2,graph isomorphism,0.95
+nodes,200,200,3,warm,2,parameter extraction,0.21
+nodes,200,200,3,warm,2,API payload construction,0.12
+nodes,200,200,3,warm,2,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,2,local pipeline total (no HTTP),118.98
+nodes,200,200,3,warm,2,wall-clock orchestrate(execute=False),189.9977880239021
+nodes,200,200,3,warm,2,tracemalloc peak MiB,0.47757625579833984
+nodes,200,200,3,warm,2,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,2,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,3,analysis (routing + max-min),117.8
+nodes,200,200,3,warm,3,graph isomorphism,0.96
+nodes,200,200,3,warm,3,parameter extraction,0.21
+nodes,200,200,3,warm,3,API payload construction,0.12
+nodes,200,200,3,warm,3,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,3,local pipeline total (no HTTP),119.09
+nodes,200,200,3,warm,3,wall-clock orchestrate(execute=False),190.1482010143809
+nodes,200,200,3,warm,3,tracemalloc peak MiB,0.47742366790771484
+nodes,200,200,3,warm,3,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,3,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,4,analysis (routing + max-min),117.79
+nodes,200,200,3,warm,4,graph isomorphism,0.93
+nodes,200,200,3,warm,4,parameter extraction,0.22
+nodes,200,200,3,warm,4,API payload construction,0.13
+nodes,200,200,3,warm,4,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,4,local pipeline total (no HTTP),119.07000000000001
+nodes,200,200,3,warm,4,wall-clock orchestrate(execute=False),190.0966580142267
+nodes,200,200,3,warm,4,tracemalloc peak MiB,0.4773674011230469
+nodes,200,200,3,warm,4,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,4,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,5,analysis (routing + max-min),117.34
+nodes,200,200,3,warm,5,graph isomorphism,0.95
+nodes,200,200,3,warm,5,parameter extraction,0.21
+nodes,200,200,3,warm,5,API payload construction,0.12
+nodes,200,200,3,warm,5,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,5,local pipeline total (no HTTP),118.62
+nodes,200,200,3,warm,5,wall-clock orchestrate(execute=False),189.80975201702677
+nodes,200,200,3,warm,5,tracemalloc peak MiB,0.47742366790771484
+nodes,200,200,3,warm,5,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,5,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,6,analysis (routing + max-min),117.44
+nodes,200,200,3,warm,6,graph isomorphism,0.97
+nodes,200,200,3,warm,6,parameter extraction,0.2
+nodes,200,200,3,warm,6,API payload construction,0.12
+nodes,200,200,3,warm,6,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,6,local pipeline total (no HTTP),118.73
+nodes,200,200,3,warm,6,wall-clock orchestrate(execute=False),189.9592210247647
+nodes,200,200,3,warm,6,tracemalloc peak MiB,0.47742366790771484
+nodes,200,200,3,warm,6,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,6,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,7,analysis (routing + max-min),116.87
+nodes,200,200,3,warm,7,graph isomorphism,0.95
+nodes,200,200,3,warm,7,parameter extraction,0.21
+nodes,200,200,3,warm,7,API payload construction,0.12
+nodes,200,200,3,warm,7,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,7,local pipeline total (no HTTP),118.15
+nodes,200,200,3,warm,7,wall-clock orchestrate(execute=False),189.57641199813224
+nodes,200,200,3,warm,7,tracemalloc peak MiB,0.47757625579833984
+nodes,200,200,3,warm,7,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,7,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,8,analysis (routing + max-min),117.24
+nodes,200,200,3,warm,8,graph isomorphism,0.95
+nodes,200,200,3,warm,8,parameter extraction,0.21
+nodes,200,200,3,warm,8,API payload construction,0.12
+nodes,200,200,3,warm,8,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,8,local pipeline total (no HTTP),118.52
+nodes,200,200,3,warm,8,wall-clock orchestrate(execute=False),190.25566699565388
+nodes,200,200,3,warm,8,tracemalloc peak MiB,0.4775199890136719
+nodes,200,200,3,warm,8,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,8,xml size MiB,0.3929481506347656
+nodes,200,200,3,warm,9,analysis (routing + max-min),116.96
+nodes,200,200,3,warm,9,graph isomorphism,0.96
+nodes,200,200,3,warm,9,parameter extraction,0.21
+nodes,200,200,3,warm,9,API payload construction,0.12
+nodes,200,200,3,warm,9,HTTP round-trip (concurrent),0.0
+nodes,200,200,3,warm,9,local pipeline total (no HTTP),118.25
+nodes,200,200,3,warm,9,wall-clock orchestrate(execute=False),189.23908998840488
+nodes,200,200,3,warm,9,tracemalloc peak MiB,0.47742366790771484
+nodes,200,200,3,warm,9,model size MiB,2.9562501907348633
+nodes,200,200,3,warm,9,xml size MiB,0.3929481506347656
+nodes,500,500,3,cold,0,analysis (routing + max-min),986.78
+nodes,500,500,3,cold,0,graph isomorphism,312.2
+nodes,500,500,3,cold,0,parameter extraction,0.24
+nodes,500,500,3,cold,0,API payload construction,0.15
+nodes,500,500,3,cold,0,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,0,local pipeline total (no HTTP),1299.37
+nodes,500,500,3,cold,0,wall-clock orchestrate(execute=False),1371.6755509958602
+nodes,500,500,3,cold,0,tracemalloc peak MiB,1.1830816268920898
+nodes,500,500,3,cold,0,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,0,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,1,analysis (routing + max-min),965.77
+nodes,500,500,3,cold,1,graph isomorphism,298.36
+nodes,500,500,3,cold,1,parameter extraction,0.22
+nodes,500,500,3,cold,1,API payload construction,0.21
+nodes,500,500,3,cold,1,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,1,local pipeline total (no HTTP),1264.56
+nodes,500,500,3,cold,1,wall-clock orchestrate(execute=False),1336.9034600036684
+nodes,500,500,3,cold,1,tracemalloc peak MiB,1.2068777084350586
+nodes,500,500,3,cold,1,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,1,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,2,analysis (routing + max-min),1003.06
+nodes,500,500,3,cold,2,graph isomorphism,313.34
+nodes,500,500,3,cold,2,parameter extraction,0.23
+nodes,500,500,3,cold,2,API payload construction,0.14
+nodes,500,500,3,cold,2,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,2,local pipeline total (no HTTP),1316.77
+nodes,500,500,3,cold,2,wall-clock orchestrate(execute=False),1391.9803129974753
+nodes,500,500,3,cold,2,tracemalloc peak MiB,1.2074041366577148
+nodes,500,500,3,cold,2,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,2,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,3,analysis (routing + max-min),929.94
+nodes,500,500,3,cold,3,graph isomorphism,298.03
+nodes,500,500,3,cold,3,parameter extraction,0.23
+nodes,500,500,3,cold,3,API payload construction,0.14
+nodes,500,500,3,cold,3,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,3,local pipeline total (no HTTP),1228.34
+nodes,500,500,3,cold,3,wall-clock orchestrate(execute=False),1301.3469190045726
+nodes,500,500,3,cold,3,tracemalloc peak MiB,1.1251564025878906
+nodes,500,500,3,cold,3,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,3,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,4,analysis (routing + max-min),955.98
+nodes,500,500,3,cold,4,graph isomorphism,298.88
+nodes,500,500,3,cold,4,parameter extraction,0.24
+nodes,500,500,3,cold,4,API payload construction,0.15
+nodes,500,500,3,cold,4,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,4,local pipeline total (no HTTP),1255.25
+nodes,500,500,3,cold,4,wall-clock orchestrate(execute=False),1336.0995900002308
+nodes,500,500,3,cold,4,tracemalloc peak MiB,1.2108221054077148
+nodes,500,500,3,cold,4,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,4,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,5,analysis (routing + max-min),1001.09
+nodes,500,500,3,cold,5,graph isomorphism,312.55
+nodes,500,500,3,cold,5,parameter extraction,0.27
+nodes,500,500,3,cold,5,API payload construction,0.17
+nodes,500,500,3,cold,5,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,5,local pipeline total (no HTTP),1314.0800000000002
+nodes,500,500,3,cold,5,wall-clock orchestrate(execute=False),1388.7829989835154
+nodes,500,500,3,cold,5,tracemalloc peak MiB,1.207625389099121
+nodes,500,500,3,cold,5,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,5,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,6,analysis (routing + max-min),1004.32
+nodes,500,500,3,cold,6,graph isomorphism,311.18
+nodes,500,500,3,cold,6,parameter extraction,0.24
+nodes,500,500,3,cold,6,API payload construction,0.15
+nodes,500,500,3,cold,6,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,6,local pipeline total (no HTTP),1315.89
+nodes,500,500,3,cold,6,wall-clock orchestrate(execute=False),1390.9873200173024
+nodes,500,500,3,cold,6,tracemalloc peak MiB,1.207472801208496
+nodes,500,500,3,cold,6,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,6,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,7,analysis (routing + max-min),998.46
+nodes,500,500,3,cold,7,graph isomorphism,309.83
+nodes,500,500,3,cold,7,parameter extraction,0.22
+nodes,500,500,3,cold,7,API payload construction,0.14
+nodes,500,500,3,cold,7,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,7,local pipeline total (no HTTP),1308.65
+nodes,500,500,3,cold,7,wall-clock orchestrate(execute=False),1383.2174169947393
+nodes,500,500,3,cold,7,tracemalloc peak MiB,1.2073478698730469
+nodes,500,500,3,cold,7,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,7,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,8,analysis (routing + max-min),1003.27
+nodes,500,500,3,cold,8,graph isomorphism,309.29
+nodes,500,500,3,cold,8,parameter extraction,0.23
+nodes,500,500,3,cold,8,API payload construction,0.14
+nodes,500,500,3,cold,8,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,8,local pipeline total (no HTTP),1312.93
+nodes,500,500,3,cold,8,wall-clock orchestrate(execute=False),1388.0723899928853
+nodes,500,500,3,cold,8,tracemalloc peak MiB,1.2074041366577148
+nodes,500,500,3,cold,8,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,8,xml size MiB,0.969635009765625
+nodes,500,500,3,cold,9,analysis (routing + max-min),1005.52
+nodes,500,500,3,cold,9,graph isomorphism,314.07
+nodes,500,500,3,cold,9,parameter extraction,0.24
+nodes,500,500,3,cold,9,API payload construction,0.15
+nodes,500,500,3,cold,9,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,cold,9,local pipeline total (no HTTP),1319.98
+nodes,500,500,3,cold,9,wall-clock orchestrate(execute=False),1395.2132280101068
+nodes,500,500,3,cold,9,tracemalloc peak MiB,1.2074041366577148
+nodes,500,500,3,cold,9,model size MiB,6.9858293533325195
+nodes,500,500,3,cold,9,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,0,analysis (routing + max-min),628.12
+nodes,500,500,3,warm,0,graph isomorphism,2.1
+nodes,500,500,3,warm,0,parameter extraction,0.21
+nodes,500,500,3,warm,0,API payload construction,0.12
+nodes,500,500,3,warm,0,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,0,local pipeline total (no HTTP),630.55
+nodes,500,500,3,warm,0,wall-clock orchestrate(execute=False),701.7178960086312
+nodes,500,500,3,warm,0,tracemalloc peak MiB,1.0732641220092773
+nodes,500,500,3,warm,0,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,0,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,1,analysis (routing + max-min),610.8
+nodes,500,500,3,warm,1,graph isomorphism,1.95
+nodes,500,500,3,warm,1,parameter extraction,0.2
+nodes,500,500,3,warm,1,API payload construction,0.12
+nodes,500,500,3,warm,1,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,1,local pipeline total (no HTTP),613.0699999999999
+nodes,500,500,3,warm,1,wall-clock orchestrate(execute=False),685.3802770201582
+nodes,500,500,3,warm,1,tracemalloc peak MiB,1.0665397644042969
+nodes,500,500,3,warm,1,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,1,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,2,analysis (routing + max-min),630.1
+nodes,500,500,3,warm,2,graph isomorphism,2.11
+nodes,500,500,3,warm,2,parameter extraction,0.22
+nodes,500,500,3,warm,2,API payload construction,0.12
+nodes,500,500,3,warm,2,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,2,local pipeline total (no HTTP),632.5500000000001
+nodes,500,500,3,warm,2,wall-clock orchestrate(execute=False),704.0992800029926
+nodes,500,500,3,warm,2,tracemalloc peak MiB,1.0874547958374023
+nodes,500,500,3,warm,2,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,2,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,3,analysis (routing + max-min),608.42
+nodes,500,500,3,warm,3,graph isomorphism,1.97
+nodes,500,500,3,warm,3,parameter extraction,0.21
+nodes,500,500,3,warm,3,API payload construction,0.12
+nodes,500,500,3,warm,3,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,3,local pipeline total (no HTTP),610.7199999999999
+nodes,500,500,3,warm,3,wall-clock orchestrate(execute=False),682.8409949957859
+nodes,500,500,3,warm,3,tracemalloc peak MiB,1.0665397644042969
+nodes,500,500,3,warm,3,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,3,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,4,analysis (routing + max-min),627.09
+nodes,500,500,3,warm,4,graph isomorphism,2.04
+nodes,500,500,3,warm,4,parameter extraction,0.22
+nodes,500,500,3,warm,4,API payload construction,0.18
+nodes,500,500,3,warm,4,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,4,local pipeline total (no HTTP),629.5300000000001
+nodes,500,500,3,warm,4,wall-clock orchestrate(execute=False),700.5014820024371
+nodes,500,500,3,warm,4,tracemalloc peak MiB,1.0873022079467773
+nodes,500,500,3,warm,4,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,4,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,5,analysis (routing + max-min),608.24
+nodes,500,500,3,warm,5,graph isomorphism,2.04
+nodes,500,500,3,warm,5,parameter extraction,0.21
+nodes,500,500,3,warm,5,API payload construction,0.12
+nodes,500,500,3,warm,5,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,5,local pipeline total (no HTTP),610.61
+nodes,500,500,3,warm,5,wall-clock orchestrate(execute=False),682.7913820161484
+nodes,500,500,3,warm,5,tracemalloc peak MiB,1.0665960311889648
+nodes,500,500,3,warm,5,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,5,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,6,analysis (routing + max-min),630.2
+nodes,500,500,3,warm,6,graph isomorphism,2.04
+nodes,500,500,3,warm,6,parameter extraction,0.22
+nodes,500,500,3,warm,6,API payload construction,0.12
+nodes,500,500,3,warm,6,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,6,local pipeline total (no HTTP),632.58
+nodes,500,500,3,warm,6,wall-clock orchestrate(execute=False),704.1645360004622
+nodes,500,500,3,warm,6,tracemalloc peak MiB,1.0873022079467773
+nodes,500,500,3,warm,6,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,6,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,7,analysis (routing + max-min),609.9
+nodes,500,500,3,warm,7,graph isomorphism,2.02
+nodes,500,500,3,warm,7,parameter extraction,0.21
+nodes,500,500,3,warm,7,API payload construction,0.19
+nodes,500,500,3,warm,7,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,7,local pipeline total (no HTTP),612.3199999999999
+nodes,500,500,3,warm,7,wall-clock orchestrate(execute=False),684.6984629810322
+nodes,500,500,3,warm,7,tracemalloc peak MiB,1.0667486190795898
+nodes,500,500,3,warm,7,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,7,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,8,analysis (routing + max-min),625.91
+nodes,500,500,3,warm,8,graph isomorphism,2.03
+nodes,500,500,3,warm,8,parameter extraction,0.21
+nodes,500,500,3,warm,8,API payload construction,0.15
+nodes,500,500,3,warm,8,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,8,local pipeline total (no HTTP),628.3
+nodes,500,500,3,warm,8,wall-clock orchestrate(execute=False),700.1217530050781
+nodes,500,500,3,warm,8,tracemalloc peak MiB,1.0827856063842773
+nodes,500,500,3,warm,8,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,8,xml size MiB,0.969635009765625
+nodes,500,500,3,warm,9,analysis (routing + max-min),612.78
+nodes,500,500,3,warm,9,graph isomorphism,2.01
+nodes,500,500,3,warm,9,parameter extraction,0.21
+nodes,500,500,3,warm,9,API payload construction,0.12
+nodes,500,500,3,warm,9,HTTP round-trip (concurrent),0.0
+nodes,500,500,3,warm,9,local pipeline total (no HTTP),615.12
+nodes,500,500,3,warm,9,wall-clock orchestrate(execute=False),687.472933990648
+nodes,500,500,3,warm,9,tracemalloc peak MiB,1.0665397644042969
+nodes,500,500,3,warm,9,model size MiB,6.9858293533325195
+nodes,500,500,3,warm,9,xml size MiB,0.969635009765625

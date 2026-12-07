@@ -1,0 +1,658 @@
+tier,variant,method,allowed_ms,success_within,lo,hi
+base,agent,RL agent,10,0.10800000000000001,0.08666666666666667,0.13066666666666665
+base,agent,RL agent,30,0.4613333333333333,0.42529999999999996,0.49866666666666665
+base,agent,RL agent,100,0.9773333333333334,0.9640000000000001,0.9880000000000001
+base,agent,RL agent,300,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent,RL agent,1000,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent,RL agent,3000,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent,RL agent,10000,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent,RL agent,30000,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent,RL agent,120000,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent_r3,"RL agent, up to three rollouts",10,0.10800000000000001,0.08666666666666667,0.13066666666666665
+base,agent_r3,"RL agent, up to three rollouts",30,0.4613333333333333,0.42529999999999996,0.49866666666666665
+base,agent_r3,"RL agent, up to three rollouts",100,0.9773333333333334,0.9640000000000001,0.9880000000000001
+base,agent_r3,"RL agent, up to three rollouts",300,0.9880000000000001,0.9773333333333334,0.9973333333333333
+base,agent_r3,"RL agent, up to three rollouts",1000,0.9986666666666666,0.9946666666666666,1.0
+base,agent_r3,"RL agent, up to three rollouts",3000,0.9986666666666666,0.9946666666666666,1.0
+base,agent_r3,"RL agent, up to three rollouts",10000,0.9986666666666666,0.9946666666666666,1.0
+base,agent_r3,"RL agent, up to three rollouts",30000,0.9986666666666666,0.9946666666666666,1.0
+base,agent_r3,"RL agent, up to three rollouts",120000,0.9986666666666666,0.9946666666666666,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,10,0.10666666666666667,0.06,0.16
+base,agent_solver_120,Exact solver seeded by the RL agent,30,0.46,0.38,0.54
+base,agent_solver_120,Exact solver seeded by the RL agent,100,0.9866666666666667,0.9666666666666667,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,300,1.0,1.0,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,1000,1.0,1.0,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,3000,1.0,1.0,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,10000,1.0,1.0,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,30000,1.0,1.0,1.0
+base,agent_solver_120,Exact solver seeded by the RL agent,120000,1.0,1.0,1.0
+base,exact_120,Exact solver,10,0.05333333333333334,0.02,0.09333333333333334
+base,exact_120,Exact solver,30,0.12666666666666668,0.07333333333333333,0.18016666666666423
+base,exact_120,Exact solver,100,0.4666666666666667,0.38666666666666666,0.5466666666666666
+base,exact_120,Exact solver,300,0.8866666666666667,0.8333333333333334,0.9333333333333333
+base,exact_120,Exact solver,1000,0.98,0.9533333333333334,1.0
+base,exact_120,Exact solver,3000,1.0,1.0,1.0
+base,exact_120,Exact solver,10000,1.0,1.0,1.0
+base,exact_120,Exact solver,30000,1.0,1.0,1.0
+base,exact_120,Exact solver,120000,1.0,1.0,1.0
+base,rule,Rule table,10,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,30,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,100,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,300,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,1000,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,3000,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,10000,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,30000,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule,Rule table,120000,0.5933333333333334,0.5133333333333333,0.6733333333333333
+base,rule_load,Rule table + capacity rule,10,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,30,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,100,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,300,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,1000,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,3000,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,10000,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,30000,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load,Rule table + capacity rule,120000,0.6466666666666666,0.5733333333333334,0.7266666666666667
+base,rule_load_a1,Rule table + capacity rule + authored fixes,10,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,30,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,100,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,300,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,1000,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,3000,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,10000,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,30000,0.9866666666666667,0.9666666666666667,1.0
+base,rule_load_a1,Rule table + capacity rule + authored fixes,120000,0.9866666666666667,0.9666666666666667,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10,0.9866666666666667,0.9666666666666667,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30,0.9866666666666667,0.9666666666666667,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,100,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,300,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,1000,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,3000,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10000,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30000,1.0,1.0,1.0
+base,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,120000,1.0,1.0,1.0
+base,search,Catalogue search,10,0.62,0.5465,0.7
+base,search,Catalogue search,30,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,100,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,300,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,1000,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,3000,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,10000,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,30000,0.6933333333333334,0.62,0.7666666666666667
+base,search,Catalogue search,120000,0.6933333333333334,0.62,0.7666666666666667
+base,wo_finetune,w/o RL fine-tuning,10,0.009333333333333334,0.002666666666666667,0.018666666666666668
+base,wo_finetune,w/o RL fine-tuning,30,0.07866666666666668,0.055999999999999994,0.10400000000000001
+base,wo_finetune,w/o RL fine-tuning,100,0.35866666666666663,0.30666666666666664,0.4093333333333334
+base,wo_finetune,w/o RL fine-tuning,300,0.8186666666666668,0.756,0.8720000000000001
+base,wo_finetune,w/o RL fine-tuning,1000,0.892,0.8640000000000001,0.9186666666666667
+base,wo_finetune,w/o RL fine-tuning,3000,0.8933333333333333,0.8640000000000001,0.9213333333333333
+base,wo_finetune,w/o RL fine-tuning,10000,0.8933333333333333,0.8640000000000001,0.9213333333333333
+base,wo_finetune,w/o RL fine-tuning,30000,0.8933333333333333,0.8640000000000001,0.9213333333333333
+base,wo_finetune,w/o RL fine-tuning,120000,0.8933333333333333,0.8640000000000001,0.9213333333333333
+large,agent,RL agent,10,0.0,0.0,0.0
+large,agent,RL agent,30,0.0,0.0,0.0
+large,agent,RL agent,100,0.0,0.0,0.0
+large,agent,RL agent,300,0.4694444444444444,0.4138888888888889,0.5222222222222223
+large,agent,RL agent,1000,0.8194444444444443,0.7722222222222221,0.8638888888888889
+large,agent,RL agent,3000,0.8416666666666667,0.7861111111111111,0.888888888888889
+large,agent,RL agent,10000,0.8416666666666667,0.7861111111111111,0.888888888888889
+large,agent,RL agent,30000,0.8416666666666667,0.7861111111111111,0.888888888888889
+large,agent,RL agent,120000,0.8416666666666667,0.7861111111111111,0.888888888888889
+large,agent_r3,"RL agent, up to three rollouts",10,0.0,0.0,0.0
+large,agent_r3,"RL agent, up to three rollouts",30,0.0,0.0,0.0
+large,agent_r3,"RL agent, up to three rollouts",100,0.0,0.0,0.0
+large,agent_r3,"RL agent, up to three rollouts",300,0.0,0.0,0.0
+large,agent_r3,"RL agent, up to three rollouts",1000,0.7305555555555555,0.6666666666666666,0.7888888888888889
+large,agent_r3,"RL agent, up to three rollouts",3000,0.8277777777777778,0.775,0.875
+large,agent_r3,"RL agent, up to three rollouts",10000,0.9583333333333334,0.9333333333333335,0.9777777777777779
+large,agent_r3,"RL agent, up to three rollouts",30000,0.9638888888888889,0.9361111111111112,0.9861111111111112
+large,agent_r3,"RL agent, up to three rollouts",120000,0.9638888888888889,0.9361111111111112,0.9861111111111112
+large,agent_rules,RL agent + construction rules in the mask,10,0.0,0.0,0.0
+large,agent_rules,RL agent + construction rules in the mask,30,0.0,0.0,0.0
+large,agent_rules,RL agent + construction rules in the mask,100,0.0,0.0,0.0
+large,agent_rules,RL agent + construction rules in the mask,300,0.01388888888888889,0.0,0.03333333333333333
+large,agent_rules,RL agent + construction rules in the mask,1000,0.8972222222222221,0.8583333333333334,0.9305555555555557
+large,agent_rules,RL agent + construction rules in the mask,3000,0.9027777777777778,0.8694444444444445,0.9333333333333332
+large,agent_rules,RL agent + construction rules in the mask,10000,0.9027777777777778,0.8694444444444445,0.9333333333333332
+large,agent_rules,RL agent + construction rules in the mask,30000,0.9027777777777778,0.8694444444444445,0.9333333333333332
+large,agent_rules,RL agent + construction rules in the mask,120000,0.9027777777777778,0.8694444444444445,0.9333333333333332
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",100,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",300,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",1000,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",3000,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10000,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30000,0.0,0.0,0.0
+large,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",120000,0.0,0.0,0.0
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10,0.0,0.0,0.0
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30,0.0,0.0,0.0
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",100,0.0,0.0,0.0
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",300,0.022222222222222223,0.0,0.06111111111111111
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",1000,0.9027777777777778,0.8694444444444445,0.9333333333333332
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",3000,0.9527777777777778,0.9277777777777777,0.975
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10000,0.9694444444444444,0.9472222222222223,0.9888888888888889
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30000,0.9694444444444444,0.9472222222222223,0.9888888888888889
+large,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",120000,0.9694444444444444,0.9472222222222223,0.9888888888888889
+large,cheapest_masked,Cheapest valid action under the construction rules,10,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,30,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,100,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,300,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,1000,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,3000,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,10000,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,30000,0.0,0.0,0.0
+large,cheapest_masked,Cheapest valid action under the construction rules,120000,0.0,0.0,0.0
+large,exact_120,Exact solver,10,0.0,0.0,0.0
+large,exact_120,Exact solver,30,0.0,0.0,0.0
+large,exact_120,Exact solver,100,0.0,0.0,0.0
+large,exact_120,Exact solver,300,0.0,0.0,0.0
+large,exact_120,Exact solver,1000,0.0,0.0,0.0
+large,exact_120,Exact solver,3000,0.4,0.30833333333333335,0.49166666666666664
+large,exact_120,Exact solver,10000,1.0,1.0,1.0
+large,exact_120,Exact solver,30000,1.0,1.0,1.0
+large,exact_120,Exact solver,120000,1.0,1.0,1.0
+large,first_masked,First valid action under the construction rules,10,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,30,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,100,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,300,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,1000,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,3000,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,10000,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,30000,0.0,0.0,0.0
+large,first_masked,First valid action under the construction rules,120000,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,10,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,30,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,100,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,300,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,1000,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,3000,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,10000,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,30000,0.0,0.0,0.0
+large,need_masked,Largest need per cost under the construction rules,120000,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,10,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,30,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,100,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,300,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,1000,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,3000,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,10000,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,30000,0.0,0.0,0.0
+large,random_masked,Random valid actions under the construction rules,120000,0.0,0.0,0.0
+large,rule,Rule table,10,0.475,0.38333333333333336,0.5666666666666667
+large,rule,Rule table,30,0.5416666666666666,0.45,0.625
+large,rule,Rule table,100,0.5416666666666666,0.45,0.625
+large,rule,Rule table,300,0.5416666666666666,0.45,0.625
+large,rule,Rule table,1000,0.5416666666666666,0.45,0.625
+large,rule,Rule table,3000,0.5416666666666666,0.45,0.625
+large,rule,Rule table,10000,0.5416666666666666,0.45,0.625
+large,rule,Rule table,30000,0.5416666666666666,0.45,0.625
+large,rule,Rule table,120000,0.5416666666666666,0.45,0.625
+large,rule_load,Rule table + capacity rule,10,0.8,0.725,0.8666666666666667
+large,rule_load,Rule table + capacity rule,30,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,100,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,300,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,1000,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,3000,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,10000,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,30000,1.0,1.0,1.0
+large,rule_load,Rule table + capacity rule,120000,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,10,0.8083333333333333,0.7333333333333333,0.875
+large,rule_load_a1,Rule table + capacity rule + authored fixes,30,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,100,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,300,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,1000,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,3000,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,10000,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,30000,1.0,1.0,1.0
+large,rule_load_a1,Rule table + capacity rule + authored fixes,120000,1.0,1.0,1.0
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),10,0.08333333333333333,0.041666666666666664,0.13333333333333333
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),30,0.43333333333333335,0.35,0.525
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),100,0.5416666666666666,0.45,0.625
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),300,0.5416666666666666,0.45,0.625
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),1000,0.5416666666666666,0.45,0.625
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),3000,0.5416666666666666,0.45,0.625
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),10000,0.7583333333333333,0.675,0.8333333333333334
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),30000,1.0,1.0,1.0
+large,rule_solver_20,Exact solver seeded by the Rule table (20 s),120000,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10,0.8333333333333334,0.7666666666666667,0.9
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,100,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,300,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,1000,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,3000,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10000,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30000,1.0,1.0,1.0
+large,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,120000,1.0,1.0,1.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10,0.0,0.0,0.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30,0.0,0.0,0.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,100,0.0,0.0,0.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,300,0.008333333333333333,0.0,0.025
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,1000,0.925,0.875,0.9666666666666667
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,3000,0.975,0.9416666666666667,1.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10000,1.0,1.0,1.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30000,1.0,1.0,1.0
+large,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,120000,1.0,1.0,1.0
+large,search,Catalogue search,10,0.0,0.0,0.0
+large,search,Catalogue search,30,0.0,0.0,0.0
+large,search,Catalogue search,100,0.0,0.0,0.0
+large,search,Catalogue search,300,0.0,0.0,0.0
+large,search,Catalogue search,1000,0.058333333333333334,0.025,0.1
+large,search,Catalogue search,3000,0.08333333333333333,0.041666666666666664,0.13333333333333333
+large,search,Catalogue search,10000,0.08333333333333333,0.041666666666666664,0.13333333333333333
+large,search,Catalogue search,30000,0.08333333333333333,0.041666666666666664,0.13333333333333333
+large,search,Catalogue search,120000,0.08333333333333333,0.041666666666666664,0.13333333333333333
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10,0.0,0.0,0.0
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30,0.0,0.0,0.0
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),100,0.0,0.0,0.0
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),300,0.0,0.0,0.0
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),1000,0.016666666666666666,0.0,0.041666666666666664
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),3000,0.11666666666666667,0.058333333333333334,0.175
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10000,0.48333333333333334,0.39166666666666666,0.575
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30000,0.9083333333333333,0.8583333333333333,0.9583333333333334
+large,search_solver_20,Exact solver seeded by the Catalogue search (20 s),120000,0.9083333333333333,0.8583333333333333,0.9583333333333334
+large,wo_finetune,w/o RL fine-tuning,10,0.0,0.0,0.0
+large,wo_finetune,w/o RL fine-tuning,30,0.0,0.0,0.0
+large,wo_finetune,w/o RL fine-tuning,100,0.0,0.0,0.0
+large,wo_finetune,w/o RL fine-tuning,300,0.002777777777777778,0.0,0.011111111111111112
+large,wo_finetune,w/o RL fine-tuning,1000,0.3333333333333333,0.24722222222222223,0.4083333333333334
+large,wo_finetune,w/o RL fine-tuning,3000,0.3527777777777778,0.25833333333333336,0.43333333333333335
+large,wo_finetune,w/o RL fine-tuning,10000,0.3666666666666667,0.28611111111111115,0.4388888888888889
+large,wo_finetune,w/o RL fine-tuning,30000,0.3666666666666667,0.28611111111111115,0.4388888888888889
+large,wo_finetune,w/o RL fine-tuning,120000,0.3666666666666667,0.28611111111111115,0.4388888888888889
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10,0.0,0.0,0.0
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30,0.0,0.0,0.0
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",100,0.0,0.0,0.0
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",300,0.008333333333333333,0.0,0.019444444444444445
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",1000,0.563888888888889,0.3665972222222223,0.7027777777777778
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",3000,0.5666666666666668,0.375,0.7027777777777778
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10000,0.5666666666666668,0.375,0.7027777777777778
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30000,0.5666666666666668,0.375,0.7027777777777778
+large,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",120000,0.5666666666666668,0.375,0.7027777777777778
+large,zero_shot_base,RL agent trained at base scale only,10,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,30,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,100,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,300,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,1000,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,3000,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,10000,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,30000,0.0,0.0,0.0
+large,zero_shot_base,RL agent trained at base scale only,120000,0.0,0.0,0.0
+medium,agent,RL agent,10,0.0,0.0,0.0
+medium,agent,RL agent,30,0.0,0.0,0.0
+medium,agent,RL agent,100,0.3083333333333333,0.25277777777777777,0.36944444444444446
+medium,agent,RL agent,300,0.9083333333333332,0.8611111111111112,0.9500000000000001
+medium,agent,RL agent,1000,0.9333333333333335,0.8833333333333333,0.9722222222222223
+medium,agent,RL agent,3000,0.9333333333333335,0.8833333333333333,0.9722222222222223
+medium,agent,RL agent,10000,0.9333333333333335,0.8833333333333333,0.9722222222222223
+medium,agent,RL agent,30000,0.9333333333333335,0.8833333333333333,0.9722222222222223
+medium,agent,RL agent,120000,0.9333333333333335,0.8833333333333333,0.9722222222222223
+medium,agent_r3,"RL agent, up to three rollouts",10,0.0,0.0,0.0
+medium,agent_r3,"RL agent, up to three rollouts",30,0.0,0.0,0.0
+medium,agent_r3,"RL agent, up to three rollouts",100,0.0,0.0,0.0
+medium,agent_r3,"RL agent, up to three rollouts",300,0.6888888888888888,0.5694444444444445,0.8194444444444445
+medium,agent_r3,"RL agent, up to three rollouts",1000,0.9222222222222222,0.875,0.9638888888888889
+medium,agent_r3,"RL agent, up to three rollouts",3000,0.9972222222222222,0.9888888888888889,1.0
+medium,agent_r3,"RL agent, up to three rollouts",10000,0.9972222222222222,0.9888888888888889,1.0
+medium,agent_r3,"RL agent, up to three rollouts",30000,0.9972222222222222,0.9888888888888889,1.0
+medium,agent_r3,"RL agent, up to three rollouts",120000,0.9972222222222222,0.9888888888888889,1.0
+medium,agent_rules,RL agent + construction rules in the mask,10,0.0,0.0,0.0
+medium,agent_rules,RL agent + construction rules in the mask,30,0.0,0.0,0.0
+medium,agent_rules,RL agent + construction rules in the mask,100,0.005555555555555556,0.0,0.016666666666666666
+medium,agent_rules,RL agent + construction rules in the mask,300,0.9611111111111111,0.9277777777777777,0.9861111111111112
+medium,agent_rules,RL agent + construction rules in the mask,1000,0.9694444444444444,0.9416666666666668,0.9888888888888889
+medium,agent_rules,RL agent + construction rules in the mask,3000,0.9694444444444444,0.9416666666666668,0.9888888888888889
+medium,agent_rules,RL agent + construction rules in the mask,10000,0.9694444444444444,0.9416666666666668,0.9888888888888889
+medium,agent_rules,RL agent + construction rules in the mask,30000,0.9694444444444444,0.9416666666666668,0.9888888888888889
+medium,agent_rules,RL agent + construction rules in the mask,120000,0.9694444444444444,0.9416666666666668,0.9888888888888889
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",100,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",300,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",1000,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",3000,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10000,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30000,0.0,0.0,0.0
+medium,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",120000,0.0,0.0,0.0
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10,0.0,0.0,0.0
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30,0.0,0.0,0.0
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",100,0.0,0.0,0.0
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",300,0.6722222222222222,0.6083333333333334,0.7333333333333334
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",1000,0.9833333333333334,0.9611111111111111,0.9972222222222222
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",3000,0.9833333333333334,0.9611111111111111,0.9972222222222222
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10000,0.9833333333333334,0.9611111111111111,0.9972222222222222
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30000,0.9833333333333334,0.9611111111111111,0.9972222222222222
+medium,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",120000,0.9833333333333334,0.9611111111111111,0.9972222222222222
+medium,cheapest_masked,Cheapest valid action under the construction rules,10,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,30,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,100,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,300,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,1000,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,3000,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,10000,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,30000,0.0,0.0,0.0
+medium,cheapest_masked,Cheapest valid action under the construction rules,120000,0.0,0.0,0.0
+medium,exact_120,Exact solver,10,0.0,0.0,0.0
+medium,exact_120,Exact solver,30,0.0,0.0,0.0
+medium,exact_120,Exact solver,100,0.0,0.0,0.0
+medium,exact_120,Exact solver,300,0.05,0.016666666666666666,0.09166666666666666
+medium,exact_120,Exact solver,1000,0.4666666666666667,0.38333333333333336,0.5583333333333333
+medium,exact_120,Exact solver,3000,1.0,1.0,1.0
+medium,exact_120,Exact solver,10000,1.0,1.0,1.0
+medium,exact_120,Exact solver,30000,1.0,1.0,1.0
+medium,exact_120,Exact solver,120000,1.0,1.0,1.0
+medium,first_masked,First valid action under the construction rules,10,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,30,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,100,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,300,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,1000,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,3000,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,10000,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,30000,0.0,0.0,0.0
+medium,first_masked,First valid action under the construction rules,120000,0.0,0.0,0.0
+medium,need_masked,Largest need per cost under the construction rules,10,0.0,0.0,0.0
+medium,need_masked,Largest need per cost under the construction rules,30,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,100,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,300,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,1000,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,3000,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,10000,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,30000,0.008333333333333333,0.0,0.025
+medium,need_masked,Largest need per cost under the construction rules,120000,0.008333333333333333,0.0,0.025
+medium,random_masked,Random valid actions under the construction rules,10,0.0,0.0,0.0
+medium,random_masked,Random valid actions under the construction rules,30,0.0,0.0,0.0
+medium,random_masked,Random valid actions under the construction rules,100,0.0,0.0,0.0
+medium,random_masked,Random valid actions under the construction rules,300,0.016666666666666666,0.0,0.041666666666666664
+medium,random_masked,Random valid actions under the construction rules,1000,0.016666666666666666,0.0,0.041666666666666664
+medium,random_masked,Random valid actions under the construction rules,3000,0.016666666666666666,0.0,0.041666666666666664
+medium,random_masked,Random valid actions under the construction rules,10000,0.016666666666666666,0.0,0.041666666666666664
+medium,random_masked,Random valid actions under the construction rules,30000,0.016666666666666666,0.0,0.041666666666666664
+medium,random_masked,Random valid actions under the construction rules,120000,0.016666666666666666,0.0,0.041666666666666664
+medium,rule,Rule table,10,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,30,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,100,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,300,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,1000,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,3000,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,10000,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,30000,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule,Rule table,120000,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule_load,Rule table + capacity rule,10,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,30,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,100,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,300,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,1000,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,3000,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,10000,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,30000,1.0,1.0,1.0
+medium,rule_load,Rule table + capacity rule,120000,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,10,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,30,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,100,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,300,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,1000,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,3000,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,10000,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,30000,1.0,1.0,1.0
+medium,rule_load_a1,Rule table + capacity rule + authored fixes,120000,1.0,1.0,1.0
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),10,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),30,0.7333333333333333,0.6583333333333333,0.8083333333333333
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),100,0.75,0.675,0.825
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),300,0.75,0.675,0.825
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),1000,0.7583333333333333,0.6833333333333333,0.8333333333333334
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),3000,0.85,0.7833333333333333,0.9083333333333333
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),10000,1.0,1.0,1.0
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),30000,1.0,1.0,1.0
+medium,rule_solver_20,Exact solver seeded by the Rule table (20 s),120000,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,100,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,300,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,1000,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,3000,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10000,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30000,1.0,1.0,1.0
+medium,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,120000,1.0,1.0,1.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10,0.0,0.0,0.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30,0.0,0.0,0.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,100,0.008333333333333333,0.0,0.025
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,300,0.9083333333333333,0.85,0.9583333333333334
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,1000,0.9583333333333334,0.9166666666666666,0.9916666666666667
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,3000,1.0,1.0,1.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10000,1.0,1.0,1.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30000,1.0,1.0,1.0
+medium,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,120000,1.0,1.0,1.0
+medium,search,Catalogue search,10,0.0,0.0,0.0
+medium,search,Catalogue search,30,0.025,0.0,0.058333333333333334
+medium,search,Catalogue search,100,0.2916666666666667,0.21666666666666667,0.375
+medium,search,Catalogue search,300,0.5166666666666667,0.425,0.6083333333333333
+medium,search,Catalogue search,1000,0.5416666666666666,0.45,0.6333333333333333
+medium,search,Catalogue search,3000,0.5416666666666666,0.45,0.6333333333333333
+medium,search,Catalogue search,10000,0.5416666666666666,0.45,0.6333333333333333
+medium,search,Catalogue search,30000,0.5416666666666666,0.45,0.6333333333333333
+medium,search,Catalogue search,120000,0.5416666666666666,0.45,0.6333333333333333
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10,0.0,0.0,0.0
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30,0.0,0.0,0.0
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),100,0.075,0.03333333333333333,0.125
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),300,0.44166666666666665,0.35,0.5333333333333333
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),1000,0.6,0.5166666666666667,0.6833333333333333
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),3000,0.7583333333333333,0.6833333333333333,0.8333333333333334
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10000,1.0,1.0,1.0
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30000,1.0,1.0,1.0
+medium,search_solver_20,Exact solver seeded by the Catalogue search (20 s),120000,1.0,1.0,1.0
+medium,wo_finetune,w/o RL fine-tuning,10,0.0,0.0,0.0
+medium,wo_finetune,w/o RL fine-tuning,30,0.0,0.0,0.0
+medium,wo_finetune,w/o RL fine-tuning,100,0.0,0.0,0.0
+medium,wo_finetune,w/o RL fine-tuning,300,0.6805555555555557,0.6277777777777778,0.7333333333333334
+medium,wo_finetune,w/o RL fine-tuning,1000,0.7833333333333333,0.7277777777777777,0.8333333333333334
+medium,wo_finetune,w/o RL fine-tuning,3000,0.7888888888888889,0.7333333333333334,0.8388888888888889
+medium,wo_finetune,w/o RL fine-tuning,10000,0.7888888888888889,0.7333333333333334,0.8388888888888889
+medium,wo_finetune,w/o RL fine-tuning,30000,0.7888888888888889,0.7333333333333334,0.8388888888888889
+medium,wo_finetune,w/o RL fine-tuning,120000,0.7888888888888889,0.7333333333333334,0.8388888888888889
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10,0.0,0.0,0.0
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30,0.0,0.0,0.0
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",100,0.002777777777777778,0.0,0.011111111111111112
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",300,0.8388888888888889,0.7638888888888888,0.8972222222222223
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",1000,0.8583333333333334,0.7944444444444444,0.9111111111111111
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",3000,0.8583333333333334,0.7944444444444444,0.9111111111111111
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10000,0.8583333333333334,0.7944444444444444,0.9111111111111111
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30000,0.8583333333333334,0.7944444444444444,0.9111111111111111
+medium,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",120000,0.8583333333333334,0.7944444444444444,0.9111111111111111
+medium,zero_shot_base,RL agent trained at base scale only,10,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,30,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,100,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,300,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,1000,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,3000,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,10000,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,30000,0.0,0.0,0.0
+medium,zero_shot_base,RL agent trained at base scale only,120000,0.0,0.0,0.0
+xlarge,agent,RL agent,10,0.0,0.0,0.0
+xlarge,agent,RL agent,30,0.0,0.0,0.0
+xlarge,agent,RL agent,100,0.0,0.0,0.0
+xlarge,agent,RL agent,300,0.0,0.0,0.0
+xlarge,agent,RL agent,1000,0.21666666666666667,0.15555555555555556,0.2833333333333333
+xlarge,agent,RL agent,3000,0.5222222222222223,0.41652777777777783,0.6444444444444445
+xlarge,agent,RL agent,10000,0.6111111111111112,0.5055555555555555,0.7055555555555556
+xlarge,agent,RL agent,30000,0.6111111111111112,0.5055555555555555,0.7055555555555556
+xlarge,agent,RL agent,120000,0.6111111111111112,0.5055555555555555,0.7055555555555556
+xlarge,agent_r3,"RL agent, up to three rollouts",10,0.0,0.0,0.0
+xlarge,agent_r3,"RL agent, up to three rollouts",30,0.0,0.0,0.0
+xlarge,agent_r3,"RL agent, up to three rollouts",100,0.0,0.0,0.0
+xlarge,agent_r3,"RL agent, up to three rollouts",300,0.0,0.0,0.0
+xlarge,agent_r3,"RL agent, up to three rollouts",1000,0.0,0.0,0.0
+xlarge,agent_r3,"RL agent, up to three rollouts",3000,0.45,0.3055555555555555,0.6111111111111112
+xlarge,agent_r3,"RL agent, up to three rollouts",10000,0.5777777777777778,0.48888888888888893,0.6666666666666666
+xlarge,agent_r3,"RL agent, up to three rollouts",30000,0.9,0.8166666666666668,0.9833333333333333
+xlarge,agent_r3,"RL agent, up to three rollouts",120000,0.9111111111111111,0.8333333333333334,1.0
+xlarge,agent_rules,RL agent + construction rules in the mask,10,0.0,0.0,0.0
+xlarge,agent_rules,RL agent + construction rules in the mask,30,0.0,0.0,0.0
+xlarge,agent_rules,RL agent + construction rules in the mask,100,0.0,0.0,0.0
+xlarge,agent_rules,RL agent + construction rules in the mask,300,0.0,0.0,0.0
+xlarge,agent_rules,RL agent + construction rules in the mask,1000,0.0,0.0,0.0
+xlarge,agent_rules,RL agent + construction rules in the mask,3000,0.6277777777777778,0.5388888888888889,0.7166666666666667
+xlarge,agent_rules,RL agent + construction rules in the mask,10000,0.6444444444444445,0.5555555555555556,0.7277777777777777
+xlarge,agent_rules,RL agent + construction rules in the mask,30000,0.6444444444444445,0.5555555555555556,0.7277777777777777
+xlarge,agent_rules,RL agent + construction rules in the mask,120000,0.6444444444444445,0.5555555555555556,0.7277777777777777
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",100,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",300,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",1000,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",3000,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",10000,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",30000,0.0,0.0,0.0
+xlarge,agent_rules_nomask_eval,"RL agent + construction rules in the mask, rules removed at evaluation",120000,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",100,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",300,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",1000,0.0,0.0,0.0
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",3000,0.6333333333333334,0.5388888888888889,0.7166666666666668
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",10000,0.7222222222222223,0.6333333333333333,0.8166666666666668
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",30000,0.7888888888888889,0.7055555555555556,0.8666666666666667
+xlarge,agent_rules_r3,"RL agent + construction rules in the mask, up to three rollouts",120000,0.7888888888888889,0.7055555555555556,0.8666666666666667
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,10,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,30,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,100,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,300,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,1000,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,3000,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,10000,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,30000,0.0,0.0,0.0
+xlarge,cheapest_masked,Cheapest valid action under the construction rules,120000,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,10,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,30,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,100,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,300,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,1000,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,3000,0.0,0.0,0.0
+xlarge,exact_120,Exact solver,10000,0.8166666666666667,0.7166666666666667,0.9
+xlarge,exact_120,Exact solver,30000,1.0,1.0,1.0
+xlarge,exact_120,Exact solver,120000,1.0,1.0,1.0
+xlarge,first_masked,First valid action under the construction rules,10,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,30,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,100,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,300,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,1000,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,3000,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,10000,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,30000,0.0,0.0,0.0
+xlarge,first_masked,First valid action under the construction rules,120000,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,10,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,30,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,100,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,300,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,1000,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,3000,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,10000,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,30000,0.0,0.0,0.0
+xlarge,need_masked,Largest need per cost under the construction rules,120000,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,10,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,30,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,100,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,300,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,1000,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,3000,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,10000,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,30000,0.0,0.0,0.0
+xlarge,random_masked,Random valid actions under the construction rules,120000,0.0,0.0,0.0
+xlarge,rule,Rule table,10,0.0,0.0,0.0
+xlarge,rule,Rule table,30,0.0,0.0,0.0
+xlarge,rule,Rule table,100,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,300,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,1000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,3000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,10000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,30000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule,Rule table,120000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule_load,Rule table + capacity rule,10,0.0,0.0,0.0
+xlarge,rule_load,Rule table + capacity rule,30,0.06666666666666667,0.016666666666666666,0.13333333333333333
+xlarge,rule_load,Rule table + capacity rule,100,0.9666666666666667,0.9166666666666666,1.0
+xlarge,rule_load,Rule table + capacity rule,300,1.0,1.0,1.0
+xlarge,rule_load,Rule table + capacity rule,1000,1.0,1.0,1.0
+xlarge,rule_load,Rule table + capacity rule,3000,1.0,1.0,1.0
+xlarge,rule_load,Rule table + capacity rule,10000,1.0,1.0,1.0
+xlarge,rule_load,Rule table + capacity rule,30000,1.0,1.0,1.0
+xlarge,rule_load,Rule table + capacity rule,120000,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,10,0.0,0.0,0.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,30,0.06666666666666667,0.016666666666666666,0.13333333333333333
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,100,0.9666666666666667,0.9166666666666666,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,300,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,1000,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,3000,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,10000,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,30000,1.0,1.0,1.0
+xlarge,rule_load_a1,Rule table + capacity rule + authored fixes,120000,1.0,1.0,1.0
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),10,0.0,0.0,0.0
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),30,0.0,0.0,0.0
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),100,0.016666666666666666,0.0,0.05
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),300,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),1000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),3000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),10000,0.16666666666666666,0.08333333333333333,0.26666666666666666
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),30000,0.4666666666666667,0.3333333333333333,0.6
+xlarge,rule_solver_20,Exact solver seeded by the Rule table (20 s),120000,0.4666666666666667,0.3333333333333333,0.6
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10,0.0,0.0,0.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30,0.1,0.03333333333333333,0.18333333333333332
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,100,0.9666666666666667,0.9166666666666666,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,300,1.0,1.0,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,1000,1.0,1.0,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,3000,1.0,1.0,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,10000,1.0,1.0,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,30000,1.0,1.0,1.0
+xlarge,ruleload_solver_120,Exact solver seeded by the Rule table + capacity rule,120000,1.0,1.0,1.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10,0.0,0.0,0.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30,0.0,0.0,0.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,100,0.0,0.0,0.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,300,0.0,0.0,0.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,1000,0.0,0.0,0.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,3000,0.6,0.4829166666666668,0.7166666666666667
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,10000,0.9166666666666666,0.85,0.9833333333333333
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,30000,1.0,1.0,1.0
+xlarge,rulesagent_solver_120,Exact solver seeded by the RL agent with construction rules,120000,1.0,1.0,1.0
+xlarge,search,Catalogue search,10,0.0,0.0,0.0
+xlarge,search,Catalogue search,30,0.0,0.0,0.0
+xlarge,search,Catalogue search,100,0.0,0.0,0.0
+xlarge,search,Catalogue search,300,0.0,0.0,0.0
+xlarge,search,Catalogue search,1000,0.0,0.0,0.0
+xlarge,search,Catalogue search,3000,0.0,0.0,0.0
+xlarge,search,Catalogue search,10000,0.0,0.0,0.0
+xlarge,search,Catalogue search,30000,0.0,0.0,0.0
+xlarge,search,Catalogue search,120000,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),100,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),300,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),1000,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),3000,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),10000,0.0,0.0,0.0
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),30000,0.016666666666666666,0.0,0.05
+xlarge,search_solver_20,Exact solver seeded by the Catalogue search (20 s),120000,0.016666666666666666,0.0,0.05
+xlarge,wo_finetune,w/o RL fine-tuning,10,0.0,0.0,0.0
+xlarge,wo_finetune,w/o RL fine-tuning,30,0.0,0.0,0.0
+xlarge,wo_finetune,w/o RL fine-tuning,100,0.0,0.0,0.0
+xlarge,wo_finetune,w/o RL fine-tuning,300,0.0,0.0,0.0
+xlarge,wo_finetune,w/o RL fine-tuning,1000,0.0,0.0,0.0
+xlarge,wo_finetune,w/o RL fine-tuning,3000,0.06666666666666667,0.016666666666666666,0.12222222222222223
+xlarge,wo_finetune,w/o RL fine-tuning,10000,0.07222222222222223,0.016666666666666666,0.13333333333333333
+xlarge,wo_finetune,w/o RL fine-tuning,30000,0.07777777777777778,0.016666666666666666,0.14444444444444446
+xlarge,wo_finetune,w/o RL fine-tuning,120000,0.07777777777777778,0.016666666666666666,0.14444444444444446
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10,0.0,0.0,0.0
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30,0.0,0.0,0.0
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",100,0.0,0.0,0.0
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",300,0.0,0.0,0.0
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",1000,0.0,0.0,0.0
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",3000,0.35000000000000003,0.11111111111111112,0.5333333333333333
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",10000,0.35000000000000003,0.11111111111111112,0.5333333333333333
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",30000,0.35000000000000003,0.11111111111111112,0.5333333333333333
+xlarge,wo_finetune_rules,"w/o RL fine-tuning, + construction rules in the mask",120000,0.35000000000000003,0.11111111111111112,0.5333333333333333
+xlarge,zero_shot_base,RL agent trained at base scale only,10,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,30,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,100,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,300,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,1000,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,3000,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,10000,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,30000,0.0,0.0,0.0
+xlarge,zero_shot_base,RL agent trained at base scale only,120000,0.0,0.0,0.0

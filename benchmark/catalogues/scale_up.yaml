@@ -1,0 +1,637 @@
+port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_ue_ll
+- nr_ue_ull
+- nr_cell
+- nr_cell_n2
+- nr_cell_n3
+- rj45
+- usb
+- n3
+- lora_node
+- lora_gw
+- tsn
+compatibility:
+  wifi_sta:
+  - wifi_ap
+  wifi_ap:
+  - wifi_sta
+  nr_ue:
+  - nr_cell
+  - nr_cell_n2
+  - nr_cell_n3
+  nr_ue_ll:
+  - nr_cell_n2
+  - nr_cell_n3
+  nr_ue_ull:
+  - nr_cell_n3
+  nr_cell:
+  - nr_ue
+  nr_cell_n2:
+  - nr_ue
+  - nr_ue_ll
+  nr_cell_n3:
+  - nr_ue
+  - nr_ue_ll
+  - nr_ue_ull
+  rj45:
+  - rj45
+  usb:
+  - usb
+  n3:
+  - n3
+  lora_node:
+  - lora_gw
+  lora_gw:
+  - lora_node
+  tsn:
+  - tsn
+wireless_port_types:
+- wifi_sta
+- wifi_ap
+- nr_ue
+- nr_ue_ll
+- nr_ue_ull
+- nr_cell
+- nr_cell_n2
+- nr_cell_n3
+- lora_node
+- lora_gw
+mobility_forbidden_port_types:
+- wifi_sta
+- wifi_ap
+templates:
+  camera_wifi:
+    role: end
+    kind: camera
+    ports:
+    - name: radio-0
+      type: wifi_sta
+      capacity: 72
+  camera_wifi6:
+    role: end
+    kind: camera
+    ports:
+    - name: radio-0
+      type: wifi_sta
+      capacity: 600
+  camera_wired:
+    role: end
+    kind: camera
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+  camera_5g:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+  drone_5g:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+  agv_5g_ll:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue_ll
+      capacity: 1000
+  robot_5g_ull:
+    role: end
+    kind: camera
+    ports:
+    - name: nr-ue-0
+      type: nr_ue_ull
+      capacity: 1000
+  plc_tsn:
+    role: end
+    kind: camera
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+  sensor_lora:
+    role: end
+    kind: camera
+    ports:
+    - name: lora-0
+      type: lora_node
+      capacity: 0.05
+  raspi_sensor:
+    role: end
+    kind: camera
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: wifi-0
+      type: wifi_sta
+      capacity: 600
+  nuc:
+    role: end
+    kind: viewer
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 5000
+  edge_server:
+    role: end
+    kind: viewer
+    ports:
+    - name: eth-0
+      type: rj45
+      capacity: 10000
+  laptop:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-0
+      type: wifi_sta
+      capacity: 2400
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  phone:
+    role: end
+    kind: viewer
+    ports:
+    - name: wifi-sta-0
+      type: wifi_sta
+      capacity: 2400
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 3000
+  ar_headset_ll:
+    role: end
+    kind: viewer
+    ports:
+    - name: nr-ue-0
+      type: nr_ue_ll
+      capacity: 1000
+  hmi_tsn:
+    role: end
+    kind: viewer
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  wifi4_ap:
+    role: infra
+    cost: 0.5
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 72
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  wifi5_ap:
+    role: infra
+    cost: 1.0
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  wifi6_ap:
+    role: infra
+    cost: 1.6
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 600
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  wifi6e_ap:
+    role: infra
+    cost: 2.4
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 1200
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 10000
+  wifi5_router:
+    role: infra
+    cost: 1.5
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 300
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000
+  wifi6_router:
+    role: infra
+    cost: 2.3
+    ports:
+    - name: wlan-0
+      type: wifi_ap
+      capacity: 600
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000
+  switch_5p:
+    role: infra
+    cost: 0.4
+    ports_n:
+      type: rj45
+      capacity: 1000
+      n: 5
+  switch_8p:
+    role: infra
+    cost: 0.6
+    ports_n:
+      type: rj45
+      capacity: 1000
+      n: 8
+  switch_16p:
+    role: infra
+    cost: 1.0
+    ports_n:
+      type: rj45
+      capacity: 1000
+      n: 16
+  switch_24p:
+    role: infra
+    cost: 1.4
+    ports_n:
+      type: rj45
+      capacity: 1000
+      n: 24
+  switch_8p_10g:
+    role: infra
+    cost: 1.8
+    ports_n:
+      type: rj45
+      capacity: 10000
+      n: 8
+  tsn_bridge_4p:
+    role: infra
+    cost: 1.5
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+    - name: tsn-1
+      type: tsn
+      capacity: 1000
+    - name: tsn-2
+      type: tsn
+      capacity: 1000
+    - name: tsn-3
+      type: tsn
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  tsn_switch_8p:
+    role: infra
+    cost: 2.5
+    ports:
+    - name: tsn-0
+      type: tsn
+      capacity: 1000
+    - name: tsn-1
+      type: tsn
+      capacity: 1000
+    - name: tsn-2
+      type: tsn
+      capacity: 1000
+    - name: tsn-3
+      type: tsn
+      capacity: 1000
+    - name: tsn-4
+      type: tsn
+      capacity: 1000
+    - name: tsn-5
+      type: tsn
+      capacity: 1000
+    - name: tsn-6
+      type: tsn
+      capacity: 1000
+    - name: tsn-7
+      type: tsn
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+  lora_gateway:
+    role: infra
+    cost: 0.8
+    ports:
+    - name: lora-gw-0
+      type: lora_gw
+      capacity: 1
+      shared: true
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  gnb_b07_n1:
+    role: infra
+    cost: 5.0
+    coverage: site
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 25
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b07_n2:
+    role: infra
+    cost: 6.5
+    coverage: site
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n2
+      capacity: 65
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b07_n3:
+    role: infra
+    cost: 8.0
+    coverage: site
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n3
+      capacity: 105
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b21_n1:
+    role: infra
+    cost: 3.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 50
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b21_n2:
+    role: infra
+    cost: 4.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n2
+      capacity: 90
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b21_n3:
+    role: infra
+    cost: 5.0
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n3
+      capacity: 110
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b35_n1:
+    role: infra
+    cost: 3.5
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell
+      capacity: 65
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b35_n2:
+    role: infra
+    cost: 4.5
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n2
+      capacity: 95
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  gnb_b35_n3:
+    role: infra
+    cost: 5.5
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n3
+      capacity: 110
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  small_cell_n2:
+    role: infra
+    cost: 2.2
+    requires:
+      port: n3
+      template: core
+    ports:
+    - name: nr-cell-0
+      type: nr_cell_n2
+      capacity: 60
+      shared: true
+    - name: n3-0
+      type: n3
+      capacity: 10000
+  core_small:
+    role: infra
+    cost: 2.0
+    ports:
+    - name: n3-0
+      type: n3
+      capacity: 10000
+    - name: n3-1
+      type: n3
+      capacity: 10000
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+  core_medium:
+    role: infra
+    cost: 3.0
+    ports:
+    - name: n3-0
+      type: n3
+      capacity: 10000
+    - name: n3-1
+      type: n3
+      capacity: 10000
+    - name: n3-2
+      type: n3
+      capacity: 10000
+    - name: n3-3
+      type: n3
+      capacity: 10000
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+    - name: n6-1
+      type: rj45
+      capacity: 10000
+  core_large:
+    role: infra
+    cost: 4.5
+    ports:
+    - name: n3-0
+      type: n3
+      capacity: 10000
+    - name: n3-1
+      type: n3
+      capacity: 10000
+    - name: n3-2
+      type: n3
+      capacity: 10000
+    - name: n3-3
+      type: n3
+      capacity: 10000
+    - name: n3-4
+      type: n3
+      capacity: 10000
+    - name: n3-5
+      type: n3
+      capacity: 10000
+    - name: n3-6
+      type: n3
+      capacity: 10000
+    - name: n3-7
+      type: n3
+      capacity: 10000
+    - name: n6-0
+      type: rj45
+      capacity: 10000
+    - name: n6-1
+      type: rj45
+      capacity: 10000
+  ue_5g_modem:
+    role: infra
+    cost: 0.6
+    attachable: true
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  modem_5g_ll:
+    role: infra
+    cost: 0.9
+    attachable: true
+    ports:
+    - name: nr-ue-0
+      type: nr_ue_ll
+      capacity: 1000
+    - name: usb-0
+      type: usb
+      capacity: 480
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+  cpe_5g_router:
+    role: infra
+    cost: 1.2
+    ports:
+    - name: nr-ue-0
+      type: nr_ue
+      capacity: 1000
+    - name: eth-0
+      type: rj45
+      capacity: 1000
+    - name: eth-1
+      type: rj45
+      capacity: 1000
+    - name: eth-2
+      type: rj45
+      capacity: 1000
+    - name: eth-3
+      type: rj45
+      capacity: 1000

@@ -1,0 +1,55 @@
+use_case,units,search,expanded,states,mem_mb,finished,stopped,requests,seconds
+drone,1,ucs,31,36,0.0,True,,8,0.0
+drone,1,astar,16,32,0.0,True,,8,0.0
+drone,1,quotient,31,36,0.0,True,,8,
+drone,4,ucs,50001,76322,127.2,False,expansion cap,,1.394
+drone,4,astar,20740,69124,115.1,True,,17,1.453
+drone,4,quotient,31,36,0.0,True,,17,
+drone,16,ucs,8451,177523,300.0,False,memory cap,,1.794
+drone,16,astar,3927,63677,300.0,False,memory cap,,2.259
+drone,16,quotient,31,36,0.0,True,,53,
+camera,1,ucs,31,36,0.0,True,,8,0.0
+camera,1,astar,16,32,0.0,True,,8,0.0
+camera,1,quotient,31,36,0.0,True,,8,
+camera,4,ucs,15169,16064,26.5,True,,14,0.284
+camera,4,astar,2596,8644,14.0,True,,14,0.132
+camera,4,quotient,30,36,0.0,True,,14,
+camera,16,ucs,12450,177530,300.0,False,memory cap,,1.992
+camera,16,astar,4192,63438,300.0,False,memory cap,,1.218
+camera,16,quotient,30,36,0.0,True,,38,
+remote,1,ucs,9,10,0.0,True,,3,0.0
+remote,1,astar,3,8,0.0,True,,3,0.0
+remote,1,quotient,9,10,0.0,True,,3,
+remote,4,ucs,6561,6562,11.4,True,,9,0.186
+remote,4,astar,9,74,0.1,True,,9,0.002
+remote,4,quotient,9,10,0.0,True,,9,
+remote,16,ucs,5387,110558,300.1,False,memory cap,,1.508
+remote,16,astar,33,1058,4.5,True,,33,0.086
+remote,16,quotient,9,10,0.0,True,,33,
+alternatives-k1,1,ucs,19,20,0.0,True,,8,0.0
+alternatives-k1,1,astar,12,20,0.0,True,,8,0.0
+alternatives-k1,1,quotient,19,20,0.0,True,,8,
+alternatives-k1,4,ucs,8195,8196,13.3,True,,17,0.148
+alternatives-k1,4,astar,4100,8196,13.3,True,,17,0.191
+alternatives-k1,4,quotient,19,20,0.0,True,,17,
+alternatives-k1,16,ucs,12864,177525,300.0,False,memory cap,,1.959
+alternatives-k1,16,astar,31212,63475,300.0,False,memory cap,,3.375
+alternatives-k1,16,quotient,19,20,0.0,True,,53,
+alternatives-k2,1,ucs,26,60,0.1,True,,6,0.0
+alternatives-k2,1,astar,8,27,0.0,True,,6,0.0
+alternatives-k2,1,quotient,26,60,0.1,True,,6,
+alternatives-k2,4,ucs,49197,179823,300.0,False,memory cap,,2.927
+alternatives-k2,4,astar,1652,18481,30.6,True,,12,0.316
+alternatives-k2,4,quotient,26,60,0.1,True,,12,
+alternatives-k2,16,ucs,5313,177163,300.1,False,memory cap,,1.876
+alternatives-k2,16,astar,1333,63745,300.1,False,memory cap,,2.352
+alternatives-k2,16,quotient,26,60,0.1,True,,36,
+alternatives-k3,1,ucs,51,121,0.1,True,,6,0.001
+alternatives-k3,1,astar,22,49,0.0,True,,6,0.0
+alternatives-k3,1,quotient,51,121,0.1,True,,6,
+alternatives-k3,4,ucs,36060,182509,300.0,False,memory cap,,2.701
+alternatives-k3,4,astar,2419,21152,34.7,True,,12,0.377
+alternatives-k3,4,quotient,59,148,0.2,True,,12,
+alternatives-k3,16,ucs,23941,177518,300.0,False,memory cap,,2.481
+alternatives-k3,16,astar,8778,110630,300.0,False,memory cap,,7.809
+alternatives-k3,16,quotient,59,148,0.2,True,,36,

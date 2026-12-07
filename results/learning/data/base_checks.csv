@@ -1,0 +1,39 @@
+check,test_set,method,runs,instances,note
+instances with pre-existing infrastructure,in-distribution,,,67,of 150
+Exact solver (120 s) removes at least one existing asset,in-distribution,,,36,45 of 87 existing assets removed
+reference solution: kept existing link renumbered,in-distribution,,,0,
+reference solution: new link on the slots and ports of a removed existing link,in-distribution,,,4,
+20 s and 120 s solver runs both report a proof,in-distribution,,,146,of 150
+... and differ in cost,in-distribution,,,0,
+120 s solver run more expensive than the 20 s run,in-distribution,,,1,0 with a proof of the 120 s run
+instances with pre-existing infrastructure,unseen procedure family,,,50,of 150
+Exact solver (120 s) removes at least one existing asset,unseen procedure family,,,27,28 of 64 existing assets removed
+reference solution: kept existing link renumbered,unseen procedure family,,,0,
+reference solution: new link on the slots and ports of a removed existing link,unseen procedure family,,,0,
+20 s and 120 s solver runs both report a proof,unseen procedure family,,,144,of 150
+... and differ in cost,unseen procedure family,,,0,
+120 s solver run more expensive than the 20 s run,unseen procedure family,,,1,0 with a proof of the 120 s run
+instances with pre-existing infrastructure,unseen layouts,,,55,of 150
+Exact solver (120 s) removes at least one existing asset,unseen layouts,,,33,45 of 73 existing assets removed
+reference solution: kept existing link renumbered,unseen layouts,,,0,
+reference solution: new link on the slots and ports of a removed existing link,unseen layouts,,,0,
+20 s and 120 s solver runs both report a proof,unseen layouts,,,142,of 150
+... and differ in cost,unseen layouts,,,0,
+120 s solver run more expensive than the 20 s run,unseen layouts,,,4,0 with a proof of the 120 s run
+instances with pre-existing infrastructure,real scenarios,,,0,of 4
+Exact solver (120 s) removes at least one existing asset,real scenarios,,,0,0 of 0 existing assets removed
+reference solution: kept existing link renumbered,real scenarios,,,0,
+reference solution: new link on the slots and ports of a removed existing link,real scenarios,,,0,
+20 s and 120 s solver runs both report a proof,real scenarios,,,4,of 4
+... and differ in cost,real scenarios,,,0,
+120 s solver run more expensive than the 20 s run,real scenarios,,,0,0 with a proof of the 120 s run
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,RL agent [agent],8.0,2,syn-0-00079: 16.0 vs 17.8; syn-0-00112: 16.0 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,RL agent [agent_pool],3.0,1,syn-0-00112: 16.0 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,"RL agent, up to three rollouts [agent_pool_r3]",5.0,2,syn-0-00079: 16.6 vs 17.8; syn-0-00112: 16.0 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,"RL agent, up to three rollouts [agent_r3]",8.0,2,syn-0-00079: 16.0 vs 17.8; syn-0-00112: 16.0 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",in-distribution,Exact solver (20 s) [exact_20],1.0,1,syn-0-00313: 11.6 vs 12.9
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,Exact solver (20 s) [exact_20],4.0,4,syn-0-00103: 12.2 vs 12.3; syn-0-00112: 12.8 vs 18.2; syn-0-00142: 12.8 vs 12.9; syn-0-00313: 11.6 vs 12.3
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen procedure family,Exact solver (20 s) [exact_20],1.0,1,syn-0-01076: 12.2 vs 12.3
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,Rule table + capacity rule + authored fixes [rule_zone_load_a1],1.0,1,syn-0-00112: 16.4 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,w/o RL fine-tuning [wo_finetune],5.0,1,syn-0-00112: 16.0 vs 18.2
+"runs cheaper than the Exact solver (120 s) solution, solution not proven",unseen layouts,w/o RL fine-tuning [wo_finetune_pool],1.0,1,syn-0-00112: 16.0 vs 18.2

@@ -1,0 +1,104 @@
+{
+ "schema": 2,
+ "key": "a3b1e20a14cbaa39e8ab557e21c982d910d394f3",
+ "spec": {
+  "access": "5g",
+  "sim_time": 8.0,
+  "band_hz": 2600000000.0,
+  "numerology": 1,
+  "direction": "tangential",
+  "observer_mobility": "static",
+  "scheduler": "TdmaPF",
+  "bandwidth_hz": 50000000.0,
+  "ues": [
+   {
+    "rate_mbps": 25.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   },
+   {
+    "rate_mbps": 25.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   },
+   {
+    "rate_mbps": 25.0,
+    "kind": "xr-video",
+    "mobility": "cv10"
+   }
+  ],
+  "geometry": "all_around"
+ },
+ "seed": 0,
+ "flows": [
+  {
+   "ue": 0,
+   "node": 2,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 25.0,
+   "goodput_mbps": 15.5832,
+   "thr_mbps": 15.6493,
+   "delay_ms": 280.0514,
+   "jitter_ms": 6.6038,
+   "frame_loss": 0.37874,
+   "tx_frames": 301,
+   "rx_frames": 187,
+   "fragments_per_frame": 36,
+   "deficit": 0.37667,
+   "deficit_thr": 0.37403,
+   "found": true
+  },
+  {
+   "ue": 1,
+   "node": 3,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 25.0,
+   "goodput_mbps": 15.0004,
+   "thr_mbps": 15.0959,
+   "delay_ms": 281.8819,
+   "jitter_ms": 7.3525,
+   "frame_loss": 0.39799,
+   "tx_frames": 299,
+   "rx_frames": 180,
+   "fragments_per_frame": 36,
+   "deficit": 0.39999,
+   "deficit_thr": 0.39616,
+   "found": true
+  },
+  {
+   "ue": 2,
+   "node": 4,
+   "kind": "xr-video",
+   "mobility": "cv10",
+   "rate_mbps": 25.0,
+   "goodput_mbps": 14.4165,
+   "thr_mbps": 14.4899,
+   "delay_ms": 278.8563,
+   "jitter_ms": 6.9614,
+   "frame_loss": 0.42525,
+   "tx_frames": 301,
+   "rx_frames": 173,
+   "fragments_per_frame": 36,
+   "deficit": 0.42334,
+   "deficit_thr": 0.4204,
+   "found": true
+  }
+ ],
+ "agg": {
+  "n_flows": 3,
+  "deficit_mean": 0.4,
+  "deficit_thr_mean": 0.39686,
+  "goodput_sum_mbps": 45.0001,
+  "delay_ms_mean": 280.2632,
+  "jitter_ms_mean": 6.97257,
+  "frame_loss_mean": 0.40066,
+  "thr_sum_mbps": 45.2351,
+  "req_sum_mbps": 75.0,
+  "all_flows_found": true
+ },
+ "wall_s": 50.36,
+ "rss_mb": 863,
+ "source": "ns3_eval"
+}

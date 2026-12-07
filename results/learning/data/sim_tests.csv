@@ -1,0 +1,33 @@
+variant,method,agent_satisfied,method_satisfied,only_agent,only_method,p_mcnemar_max,run_pairs
+rule_table,Rule table (cheapest compatible variant),0.9803921568627451,0.20588235294117646,25,0,5.960464477539063e-08,3
+rule_highest_numerology,Fixed rule: always the most capable cell,0.9803921568627451,1.0,0,0,1.0,3
+rule_capacity_nominal,Rule table + capacity rule,0.9803921568627451,0.20588235294117646,25,0,5.960464477539063e-08,3
+catalogue_search_nominal,Catalogue search,0.9803921568627451,0.20588235294117646,25,0,5.960464477539063e-08,3
+exact_solver_nominal,Exact solver,0.9803921568627451,0.20588235294117646,25,0,5.960464477539063e-08,3
+agent_pretrained_nominal,"RL agent, capacity model only",0.9803921568627451,0.2058823529411765,25,0,5.960464477539063e-08,3
+agent_sim_nominal,"RL agent, simulator in the loop",0.9803921568627451,0.29411764705882354,23,0,2.384185791015625e-07,3
+agent_sim_nominal_dropout,"RL agent, simulator in the loop with catalogue dropout",0.9803921568627451,0.2745098039215686,20,0,1.9073486328125e-06,3
+agent_sim_scratch,"RL agent, simulator in the loop, w/o pre-training",0.9803921568627451,0.0,32,0,4.656612873077393e-10,3
+rule_capacity,Rule table + capacity rule,0.9803921568627451,0.9411764705882353,1,1,1.0,3
+catalogue_search,Catalogue search,0.9803921568627451,0.9411764705882353,1,1,1.0,3
+exact_solver,Exact solver,0.9803921568627451,0.9411764705882353,1,1,1.0,3
+agent_capacity,"RL agent, capacity model only",0.9803921568627451,0.9901960784313726,0,0,1.0,3
+agent_sim,"RL agent, simulator in the loop",0.9803921568627451,0.9705882352941176,0,0,1.0,3
+rule_capacity_est,"Rule table + capacity rule, values estimated per variant",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+catalogue_search_est,"Catalogue search, values estimated per variant",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+exact_solver_est,"Exact solver, values estimated per variant",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+rule_capacity_est_mob,"Rule table + capacity rule, values estimated per variant and mobility",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+catalogue_search_est_mob,catalogue_search_est_mob,0.9803921568627451,0.9411764705882353,1,1,1.0,3
+exact_solver_est_mob,"Exact solver, values estimated per variant and mobility",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+lookup_closest,Lookup rule: cheapest variant that satisfied the closest dominating training class,0.9803921568627451,1.0,0,0,1.0,3
+lookup_any,Lookup rule: cheapest variant that satisfied any dominating training class,0.9803921568627451,1.0,0,0,1.0,3
+rule_capacity_est_d16,"Rule table + capacity rule, values estimated (designed 16)",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+catalogue_search_est_d16,catalogue_search_est_d16,0.9803921568627451,0.9411764705882353,1,1,1.0,3
+exact_solver_est_d16,"Exact solver, values estimated (designed 16)",0.9803921568627451,0.9411764705882353,1,1,1.0,3
+lookup_closest_d16,"Lookup rule, closest dominating class (designed 16)",0.9803921568627451,1.0,0,0,1.0,3
+lookup_any_d16,"Lookup rule, any dominating class (designed 16)",0.9803921568627451,1.0,0,0,1.0,3
+rule_capacity_est_r16,"Rule table + capacity rule, values estimated (random 16, 20 draws)",0.9803921568627451,0.9411764705882352,0,0,1.0,60
+exact_solver_est_r16,"Exact solver, values estimated (random 16, 20 draws)",0.9803921568627451,0.9411764705882352,0,0,1.0,60
+lookup_closest_r16,"Lookup rule, closest dominating class (random 16, 20 draws)",0.9803921568627451,1.0,0,0,1.0,60
+lookup_any_r16,"Lookup rule, any dominating class (random 16, 20 draws)",0.9803921568627451,1.0,0,0,1.0,60
+best_by_exhaustive_simulation,Best option by exhaustive simulation,0.9803921568627451,1.0,0,0,1.0,3

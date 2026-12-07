@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<networks xmlns="urn:ietf:params:xml:ns:yang:ietf-network" xmlns:al="urn:ietf:params:xml:ns:yang:application-layer" xmlns:dl="urn:ietf:params:xml:ns:yang:device-layer" xmlns:ncl="urn:ietf:params:xml:ns:yang:network-control-loop" xmlns:nl="urn:ietf:params:xml:ns:yang:network-layer" xmlns:nt="urn:ietf:params:xml:ns:yang:ietf-network-topology"><ncl:network-control-loops><ncl:id>cl-1</ncl:id><ncl:controller><ncl:link-id>c-app-pos</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c-app-pos</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>pos-app</ncl:source-node>
+          <ncl:source-tp>pos-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>api-gateway</ncl:dest-node>
+          <ncl:dest-tp>api-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:controller><ncl:link-id>c-app-inventory</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>c-app-inventory</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>inventory-app</ncl:source-node>
+          <ncl:source-tp>inventory-app-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>api-gateway</ncl:dest-node>
+          <ncl:dest-tp>api-gw-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:controller><ncl:feedback><ncl:link-id>f-apigw-posapp</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f-apigw-posapp</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>api-gateway</ncl:source-node>
+          <ncl:source-tp>api-gw-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>pos-app</ncl:dest-node>
+          <ncl:dest-tp>pos-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback><ncl:feedback><ncl:link-id>f-apigw-inventoryapp</ncl:link-id>
+<ncl:link>
+        <ncl:link-id>f-apigw-inventoryapp</ncl:link-id>
+        <ncl:source>
+          <ncl:source-node>api-gateway</ncl:source-node>
+          <ncl:source-tp>api-gw-interface</ncl:source-tp>
+        </ncl:source>
+        <ncl:destination>
+          <ncl:dest-node>inventory-app</ncl:dest-node>
+          <ncl:dest-tp>inventory-app-interface</ncl:dest-tp>
+        </ncl:destination>
+      </ncl:link>
+    </ncl:feedback></ncl:network-control-loops><network><network-id>device-layer</network-id><network-types><dl:device-layer-topology/></network-types><node>
+      <node-id>edge-box-1</node-id>
+      <nt:termination-point>
+        <nt:tp-id>edge-box-1-eth-0</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    
+    </network><network><network-id>network-layer</network-id><network-types><nl:network-layer-topology/></network-types><supporting-network><network-ref>device-layer</network-ref></supporting-network><node>
+      <node-id>api-gateway</node-id>
+      <supporting-node>
+        <network-ref>device-layer</network-ref>
+        <node-ref>edge-box-1</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>api-gw-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network><network><network-id>application-layer</network-id><network-types><al:application-layer-topology/></network-types><supporting-network><network-ref>network-layer</network-ref></supporting-network><node>
+      <node-id>pos-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>api-gateway</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>pos-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    <node>
+      <node-id>inventory-app</node-id>
+      <supporting-node>
+        <network-ref>network-layer</network-ref>
+        <node-ref>api-gateway</node-ref>
+      </supporting-node>
+      <nt:termination-point>
+        <nt:tp-id>inventory-app-interface</nt:tp-id>
+      </nt:termination-point>
+    </node>
+
+    </network></networks>

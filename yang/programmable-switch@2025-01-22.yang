@@ -1,0 +1,94 @@
+module programmable-switch {
+  yang-version 1.1;
+  namespace "urn:ietf:params:xml:ns:yang:programmable-switch";
+  prefix pr-sw;
+
+  import ietf-network {
+    prefix nw;
+  }
+  import ietf-network-topology {
+    prefix nt;
+  }
+  import device-layer {
+    prefix dl;
+  }
+  import application-layer {
+    prefix al;
+  }
+
+  organization
+    "Ericsson Research Hungary";
+  contact
+    "Editor:     Karoly Kecskemeti
+     <mailto:karoly.kecskemeti@ericsson.com>";
+  description
+    "This module defines a generic programmable switch.";
+
+  revision 2025-01-22 {
+    description
+      "Initial revision.";
+  }
+
+  augment "/nw:networks/nw:network/nw:node/nt:termination-point/dl:device-layer-termination-point-attributes" {
+    when "/nw:networks/nw:network/nw:node/dl:device-layer-node-attributes/dl:device-type = 'programmable-switch'";
+    leaf architecture {
+      type enumeration {
+        enum "tna";
+        enum "pna";
+        enum "psa";
+        enum "v1model";
+      }
+      description
+        "Underlying architecture of the device.";
+    }
+    leaf number-of-pipelines {
+      type uint32;
+      description
+        "The number of pipelines in the device.";
+    }
+    leaf frame-processing-rate {
+      type uint32;
+      units "pps";
+      description
+        "The amount of packets processed by the device per second.";
+    }
+    list pipelines {
+      key "id";
+      description
+        "A list of pipelines, where each pipeline has a list of ports and a string describing the deployed application.";
+      leaf id {
+        type uint32;
+        description
+          "The unique identifier for the pipeline.";
+      }
+      list ports {
+        key "port-number";
+        description
+          "The ports that belong to the pipeline.";
+        leaf port-number {
+          type uint32;
+          description
+            "Unique identifier for the port.";
+        }
+      }
+    }
+  }
+  augment "/nw:networks/nw:network/nw:node/al:application-layer-node-attributes" {
+    when "/nw:networks/nw:network/nw:node/dl:device-layer-node-attributes/dl:device-type = 'programmable-switch'";
+    list deployed-applications {
+      key "pipeline-id";
+      description
+        "A list maintaining what application is deployed to which pipeline.";
+      leaf pipeline-id {
+        type uint32;
+        description
+          "Unique identifier of the pipeline.";
+      }
+      leaf application-name {
+        type string;
+        description
+          "The name of the deployed application";
+      }
+    }
+  }
+}
